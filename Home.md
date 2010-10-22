@@ -2,7 +2,7 @@
 
 This is the OrangeFS Wiki
 
-\[trac:Trac Start Page\]
+\[TracStartPage\]
 
 # Welcome to Trac 0.11.7
 
