@@ -2,45 +2,50 @@
 
 This is the OrangeFS Wiki
 
+Orange File System is a branch of the Parallel Virtual File System. Like
+PVFS, Orange is a parallel file system designed for use on high end
+computing (HEC) systems that provides very high performance access to
+disk storage for parallel applications. OrangeFS is different from PVFS
+in that we have developed features for OrangeFS that are not presently
+available in the PVFS main distribution. While PVFS development tends to
+focus on specific very large systems, Orange considers a number of areas
+that have not been well supported by PVFS in the past. OrangeFS
+development tends to be driven by input from users with specific needs.
+To become one of these users open a dialog with the OrangeFS development
+team. PVFS design characteristics that are common with OrangeFS include:
+
+  - Performance
+  - Reliability
+  - Optimized MPI-IO support
+  - Hardware Independence
+  - Painless Deployment
+  - Research Platform
+
+See the PVFS Home Page for further details on these characteristics.
+
+There are a number of specific areas where Orange development has been
+focused over the last couple of years including: Metadata operations
+OrangeFS uses server-to-server collective communication to improve the
+scalability of metadata operations. OrangsFS is implementing distributed
+directories to make directory operations more scalable. Another project
+is developing the ability to search metadata as an alternative to
+traditional path lookup. Small, unaligned accesses OrangeFS is
+developing middleware driven caching on the client side including
+configurable semantics that provide a tradeoff between performance and
+consistency management. Cross-server redundancy Hardware failover
+provides a invaluable services for large storage systems. Some
+installations want additional redundancy, and smaller installations want
+redundancy without the high cost of hardware solutions. OrangeFS is
+developing configurable redundancy and fail-over mechanisms into the
+file system. These allow different files to have difference levels of
+redundancy as required by the application and also allow FS redundancy
+to the turned off for maximum performance. Secure access control
+OrangeFS has developed an access control method based on signed
+credentials and capabilities that works with federated authentication
+mechanisms and yet maintains performance characteristics. Current
+research is working on flexible access control schemas beyond simple
+userid based permissions. Improved documentation The OrangeFS project is
+working to be production ready including improving the documentation
+base for all of PVFS.
+
 \[wiki:TracStartPage\]
-
-# Welcome to Trac 0.11.7
-
-Trac is a '''minimalistic''' approach to '''web-based''' management of
-'''software projects'''. Its goal is to simplify effective tracking and
-handling of software issues, enhancements and overall progress.
-
-All aspects of Trac have been designed with the single goal to '''help
-developers write great software''' while '''staying out of the way'''
-and imposing as little as possible on a team's established process and
-culture.
-
-As all Wiki pages, this page is editable, this means that you can modify
-the contents of this page simply by using your web-browser. Simply click
-on the "Edit this page" link at the bottom of the page. WikiFormatting
-will give you a detailed description of available Wiki formatting
-commands.
-
-"\[wiki:TracAdmin trac-admin\] ''yourenvdir'' initenv" created a new
-Trac environment, containing a default set of wiki pages and some sample
-data. This newly created environment also contains \[wiki:TracGuide
-documentation\] to help you get started with your project.
-
-You can use \[wiki:TracAdmin trac-admin\] to configure
-\[<http://trac.edgewall.org/> Trac\] to better fit your project,
-especially in regard to ''components'', ''versions'' and ''milestones''.
-
-TracGuide is a good place to start.
-
-Enjoy\! [BR](BR) ''The Trac Team''
-
-## Starting Points
-
-  - TracGuide -- Built-in Documentation
-  - \[<http://trac.edgewall.org/> The Trac project\] -- Trac Open Source
-    Project
-  - \[<http://trac.edgewall.org/wiki/TracFaq> Trac FAQ\] -- Frequently
-    Asked Questions
-  - TracSupport -- Trac Support
-
-For a complete list of local wiki pages, see TitleIndex.
