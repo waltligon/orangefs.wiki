@@ -31,5 +31,4 @@ currently under development at Clemson
 
 This wiki is driven by Trac - to find out more about Trac, including
 documentation for the wiki, see the Trac Start Page:
-
 \[wiki:TracStartPage\]
