@@ -63,7 +63,7 @@ userid based permissions.
 The OrangeFS project is working to be production ready including
 improving the documentation base for all of PVFS.
 
-The OrangeFS {wiki:"Projects Page"} has descriptions of the project
+The OrangeFS \[wiki:"Projects Page"\] has descriptions of the project
 currently under development at Clemson
 
 This wiki is driven by Trac - to find out more about Trac, including
