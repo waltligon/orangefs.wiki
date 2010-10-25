@@ -26,7 +26,7 @@ See the PVFS Home Page for further details on these characteristics.
 See the \[wiki:"OrangeFS Overview"\] page for more information about the
 philosophy and development of Orange.
 
-The OrangeFS \[wiki:"Projects Page"\] has descriptions of the project
+The \[wiki:"OrangeFS Projects"\] page has descriptions of the project
 currently under development at Clemson
 
 This wiki is driven by Trac - to find out more about Trac, including
