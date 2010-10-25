@@ -23,6 +23,9 @@ team. PVFS design characteristics that are common with OrangeFS include:
 
 See the PVFS Home Page for further details on these characteristics.
 
+See the \[wiki:"OrangeFS Overview"\] page for more information about the
+philosophy and development of Orange.
+
 There are a number of specific areas where Orange development has been
 focused over the last couple of years including:
 
