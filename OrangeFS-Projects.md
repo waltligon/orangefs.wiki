@@ -10,10 +10,10 @@ email one of the developers.
 Projects:
 
   - Server to server communication?
-  - Access control using strong encryption?
+  - \[wiki:"Access control using strong encryption"\]
   - Distributed directories?
   - Data mirroring - on immutable?
   - Metadata mirroring and migration?
-  - Searchable metadata?
+  - \[wiki:"Searchable metadata"\]
   - Distributed server-supported data indexing?
   - High performance user interface?
