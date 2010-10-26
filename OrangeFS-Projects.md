@@ -9,11 +9,11 @@ email one of the developers.
 
 Projects:
 
-  - Server to server communication?
-  - \[wiki:"Access control using strong encryption"\]
-  - Distributed directories?
-  - Data mirroring - on immutable?
-  - Metadata mirroring and migration?
+  - \[wiki:"Server to server communication"\]
+  - \[wiki:"Access control"\]
+  - \[wiki:"Distributed directories"\]
+  - \[wiki:"Data mirroring - on immutable"\]
+  - \[wiki:"Metadata mirroring and migration"\]
   - \[wiki:"Searchable metadata"\]
-  - Distributed server-supported data indexing?
-  - High performance user interface?
+  - \[wiki:"Distributed server-supported data indexing"\]
+  - \[wiki:"High performance user interface"\]
