@@ -5,7 +5,7 @@ design and development this is a great project to contribute to\!
 
 ### Project Ideas
 
-For now, look at the \[<http://www.orangefs.org/trac/orangefs/report>,
+For now, look at the \[<http://www.orangefs.org/trac/orangefs/report>
 open tickets\] in Trac. We'll have more general listed here soon.
 
 ### Getting Started
