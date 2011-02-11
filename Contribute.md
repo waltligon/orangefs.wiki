@@ -1,7 +1,7 @@
 ## Contribute to OrangeFS
 
 This is an open source project\! If you're interested in filesystem
-design and development this is a great project to contribute to\!
+design and development this is a great project to get involved with\!
 
 ### Project Ideas
 
@@ -13,13 +13,14 @@ active tickets\] in Trac. We'll have more general listed here soon.
 Source code is available for download in release format at
 <http://www.orangefs.org/download/>
 
-You can also access the source code via CVS: cvs -d
-:pserver:anonymous@cvs.parl.clemson.edu:/anoncvs login (use any
-password) cvs -d :pserver:anonymous@cvs.parl.clemson.edu:/anoncvs co -r
-Orange-Branch pvfs2 cvs -d
-:pserver:anonymous@cvs.parl.clemson.edu:/anoncvs logout
+You can also access the source code via CVS:
 
-OrangeFS is currently maintained in the "Orange-Branch" revision.
+    cvs -d :pserver:anonymous@cvs.parl.clemson.edu:/anoncvs login
+    (use any password)
+    cvs -d :pserver:anonymous@cvs.parl.clemson.edu:/anoncvs co -r Orange-Branch pvfs2
+    cvs -d :pserver:anonymous@cvs.parl.clemson.edu:/anoncvs logout 
+
+OrangeFS is currently maintained in the =Orange-Branch= revision in CVS.
 
 ### How to Contribute
 
