@@ -20,7 +20,8 @@ You can also access the source code via CVS:
     cvs -d :pserver:anonymous@cvs.parl.clemson.edu:/anoncvs co -r Orange-Branch pvfs2
     cvs -d :pserver:anonymous@cvs.parl.clemson.edu:/anoncvs logout 
 
-OrangeFS is currently maintained in the =Orange-Branch= revision in CVS.
+OrangeFS is currently maintained in the \`Orange-Branch\` revision in
+CVS.
 
 ### How to Contribute
 
