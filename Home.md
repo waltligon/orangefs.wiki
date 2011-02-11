@@ -28,7 +28,7 @@ See the \[wiki:"OrangeFS Overview"\] page for more information about the
 philosophy and development of Orange.
 
 See the \[wiki:"Contribute"\] page for more information about how you
-can contribute to the development OrangeFS.
+can contribute to the development of OrangeFS.
 
 The \[wiki:"OrangeFS Projects"\] page has descriptions of the project
 currently under development at Clemson
