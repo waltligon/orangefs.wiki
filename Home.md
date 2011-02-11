@@ -27,8 +27,9 @@ these characteristics.
 See the \[wiki:"OrangeFS Overview"\] page for more information about the
 philosophy and development of Orange.
 
-The \[wiki:"OrangeFS Projects"\] page has descriptions of the project
-currently under development at Clemson
+See the \[wiki:"Contribute"\] page for more information about how you
+can contribute to OrangeFS. The \[wiki:"OrangeFS Projects"\] page has
+descriptions of the project currently under development at Clemson
 
 This wiki is driven by Trac - to find out more about Trac, including
 documentation for the wiki, see the Trac Start Page:
