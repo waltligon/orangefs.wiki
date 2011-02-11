@@ -25,8 +25,6 @@ CVS.
 
 ### How to Contribute
 
-OrangeFS developers are available via the PVFS developers list. You can
-subscribe to that list at
+Patches and questions regarding OrangeFS can be directed to the
+PVFS2-Developers list. You can subscribe to that list at
 <http://beowulf-underground.org/mailman/listinfo/pvfs2-developers>
-
-Any patches or questions can be sent to the list.
