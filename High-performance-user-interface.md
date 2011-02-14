@@ -45,3 +45,26 @@ This new would not replace the existing kernel level interface for all
 users, but would supplement it, proving a wider range of choices.
 Projects are also under way to improve this interface, focusing on the
 experimental FUSE interface.
+
+## Developments
+
+This code has been added to the OrangeFS source tree under
+src/client/usrint and currently consists of the following files:
+
+  - stdio.c/stdio.h - implementation of stdio library functions
+    primarily to add special features and bind to the lower-level
+    libraries
+  - posix.c/posix.h - implements wrappers for all of the Posix IO system
+    calls - these calls use a method table to select the proper
+    implementation to call (either PVFS or not)
+  - posix-pvfs.c/posix-pvfs.h - implements all of the Posix IO system
+    calls using a descriptor table in user space and directs all IO
+    through PVFS
+  - filetable-util.c - implements user space file descriptor and stream
+    functions
+  - iocommon.c - implememnts IO operations using PVFS sysint calls -
+    supports both Posix and MPI-IO
+
+In addition there is an MPI-IO implementation that can be used with
+either MPICH or OpenMPI on top of the iocommon.c routines. This is not
+yet installed into the source tree.
