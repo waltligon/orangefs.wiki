@@ -7,7 +7,13 @@ for developers to share ideas and users to both learn about developments
 to come and provide input. To suggest a post on the developer's list or
 email one of the developers.
 
-Projects:
+## Current Projects
+
+These projects are currently in development. These pages describe the
+motivation behind the project, and highlight some of the design issues
+as they are encountered. It is hoped these will also serve as a basis
+for documenting the development effort and producing future detailed
+documentation.
 
   - \[wiki:"Server to server communication"\]
   - \[wiki:"Access control"\]
@@ -17,3 +23,15 @@ Projects:
   - \[wiki:"Searchable metadata"\]
   - \[wiki:"Distributed server-supported data indexing"\]
   - \[wiki:"High performance user interface"\]
+
+## Project Ideas
+
+These are ideas that are not yet being actively developed but are, for
+the most part, of particular interest to the OrangeFS community. These
+may serve as a basis for graduate student research, summer intern
+projects and future efforts of the OrangeFS development team. We invite
+discussion on any of these projects.
+
+  - \[wiki:"Improved encode/decode routines"\]
+  - \[wiki:"Improved fsck and related tools"\]
+  - \[wiki:"Real-time logging for debugging"\]
