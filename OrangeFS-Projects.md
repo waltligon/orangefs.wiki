@@ -35,3 +35,4 @@ discussion on any of these projects.
   - \[wiki:"Improved encode/decode routines"\]
   - \[wiki:"Improved fsck and related tools"\]
   - \[wiki:"Real-time logging for debugging"\]
+  - \[wiki:"Develop complete set of file utilities"\]
