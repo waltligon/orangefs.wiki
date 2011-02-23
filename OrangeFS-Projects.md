@@ -37,3 +37,4 @@ discussion on any of these projects.
   - \[wiki:"Real-time logging for debugging"\]
   - \[wiki:"Develop complete set of file utilities"\]
   - \[wiki:"Shared client cache - D, N, and/or A"\]
+  - \[wiki:"Async delete"\]
