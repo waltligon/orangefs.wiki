@@ -23,7 +23,6 @@ documentation.
   - \[wiki:"Searchable metadata"\]
   - \[wiki:"Distributed server-supported data indexing"\]
   - \[wiki:"High performance user interface"\]
-  - \[wiki:"Improved monitoring and management tools"\]
 
 ## Project Ideas
 
@@ -39,3 +38,4 @@ discussion on any of these projects.
   - \[wiki:"Develop complete set of file utilities"\]
   - \[wiki:"Shared client cache - D, N, and/or A"\]
   - \[wiki:"Async delete"\]
+  - \[wiki:"Improved monitoring and management tools"\]
