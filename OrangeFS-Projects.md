@@ -23,6 +23,7 @@ documentation.
   - \[wiki:"Searchable metadata"\]
   - \[wiki:"Distributed server-supported data indexing"\]
   - \[wiki:"High performance user interface"\]
+  - \[wiki:"Improved monitoring and management tools"\]
 
 ## Project Ideas
 
