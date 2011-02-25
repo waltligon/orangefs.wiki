@@ -38,4 +38,5 @@ discussion on any of these projects.
   - \[wiki:"Develop complete set of file utilities"\]
   - \[wiki:"Shared client cache - D, N, and/or A"\]
   - \[wiki:"Async delete"\]
-  - \[wiki:"Improved monitoring and management tools"\]
+  - \[wiki:"Improved monitoring and management tools" Improved
+    Monitoring Tools\]
