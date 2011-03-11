@@ -33,6 +33,8 @@ can contribute to the development of OrangeFS.
 The \[wiki:"OrangeFS Projects"\] page has descriptions of the project
 currently under development at Clemson
 
+Google Summer of Code 2011 Ideas Page \[wiki:"GSoC2011"\]
+
 This wiki is driven by Trac - to find out more about Trac, including
 documentation for the wiki, see the Trac Start Page:
 \[wiki:TracStartPage\]
