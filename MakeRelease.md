@@ -16,8 +16,8 @@
     orangefs-2-8-3-20110323 pvfs2''
 
 The branch name should be of the format''
-orangefs-\<major\>-\<minor\>-\<sub\>-\<release date\>''. The
-\<release-date\> should be in YYYYMMDD format.
+orangefs-\<major\>-\<minor\>-\<sub\>-\<release date\>'',
+\<release-date\> should be in format ''YYYYMMDD''
 
 2\. '''Update files in the release branch'''
 
@@ -37,10 +37,10 @@ orangefs-\<major\>-\<minor\>-\<sub\>-\<release date\>''. The
   - Change ''PVFS2\_VERSION'' to end in ''PVFS2\_VERSION\_RELEASE''
     instead of ''PVFS2\_VERSION\_PRE'' (e.g.
     ''PVFS2\_VERSION=$PVFS2\_VERSION\_MAJOR.$PVFS2\_VERSION\_MINOR.$PVFS2\_VERSION\_SUB-$PVFS2\_VERSION\_RELEASE'')
-  - Run ''./prepare'' from the working copy. 'Note:' This much be a
+  - Run ''./prepare'' from the working copy. '''Note:''' This must be a
     version autoconf newer than 2.59 or the generated files will be
-    incorrect. Not sure the minimum acceptable version, however, version
-    2.65 works.
+    incorrect. Version 2.65 of autoconf works, not sure on the minimum
+    acceptable version.
   - Update ChangeLog to include descriptions of updates between the last
     release and the new release.
   - Commit changes to the release branch
