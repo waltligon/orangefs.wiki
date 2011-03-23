@@ -3,17 +3,17 @@
 ## Create branch in CVS
 
   - \=== Prerequisites ===
-      - write access to CVS
-      - identified the branch/code base for the release
+  - write access to CVS
+  - identified the branch/code base for the release
 
 <!-- end list -->
 
   - \=== Steps ===
-      - create a branch in CVS based on the code base that the release
-        should be based on. Usually, this is the current Orange-Branch.
-        You do not require a working copy to perform this step. You can
-        do this using: [BR](BR) \`cvs rtag -b -r Orange-Branch
-        orangefs-2-8-3-2011-03-23 pvfs\`
+  - create a branch in CVS based on the code base that the release
+    should be based on. Usually, this is the current Orange-Branch. You
+    do not require a working copy to perform this step. You can do this
+    using: [BR](BR) \`cvs rtag -b -r Orange-Branch
+    orangefs-2-8-3-2011-03-23 pvfs\`
 
 The branch name should be of the format
 orangefs-\<major\>-\<minor\>-\<minor\>-\<release date\>. The
