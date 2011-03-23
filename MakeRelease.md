@@ -2,12 +2,12 @@
 
 ## Create branch in CVS
 
-Prerequisites:
+### Prerequisites
 
   - write access to CVS
   - identified the branch/code base for the release
 
-Steps
+### Steps
 
   - create a branch in CVS based on the code base that the release
     should be based on. Usually, this is the current Orange-Branch. You
@@ -21,17 +21,29 @@ orangefs-\<major\>-\<minor\>-\<minor\>-\<release date\>. The
 
 ## Update files in the release branch
 
-Prerequisites:
+### Prerequisites
 
   - A working copy of the release branch created in the first step
 
-Steps
+### Steps
 
   - Update ChangeLog to include descriptions of updates between the last
     release and the new release.
 
 ## Commit updated files to the release branch
 
+### Prerequisites
+
+### Steps
+
 ## Create tarball of release branch
 
+### Prerequisites
+
+### Steps
+
 ## Post tarball to website
+
+### Prerequisites
+
+### Steps
