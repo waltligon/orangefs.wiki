@@ -1,6 +1,6 @@
 # How to Make an OrangeFS Release
 
-## Create branch in CVS
+1\. Create branch in CVS
 
 ### Prerequisites
 
@@ -19,7 +19,7 @@ The branch name should be of the format
 orangefs-\<major\>-\<minor\>-\<minor\>-\<release date\>. The
 \<release-date\> should be in YYYY-MM-DD format.
 
-## Update files in the release branch
+2\. Update files in the release branch
 
 ### Prerequisites
 
@@ -30,19 +30,19 @@ orangefs-\<major\>-\<minor\>-\<minor\>-\<release date\>. The
   - Update ChangeLog to include descriptions of updates between the last
     release and the new release.
 
-## Commit updated files to the release branch
+3\. Commit updated files to the release branch
 
 ### Prerequisites
 
 ### Steps
 
-## Create tarball of release branch
+4\. Create tarball of release branch
 
 ### Prerequisites
 
 ### Steps
 
-## Post tarball to website
+5\. Post tarball to website
 
 ### Prerequisites
 
