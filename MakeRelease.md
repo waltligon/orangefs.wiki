@@ -1,4 +1,4 @@
-# How to Make a Release
+# How to Make an OrangeFS Release
 
 ## Create branch in CVS
 
