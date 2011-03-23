@@ -27,6 +27,14 @@ orangefs-\<major\>-\<minor\>-\<sub\>-\<release date\>''. The
 <!-- end list -->
 
   - Steps
+  - Update ''configure.in'' to a release configuration by:
+  - Commenting out "PVFS2\_VERSION\_PRE
+  - Un-commenting PVFS2\_VERSION\_RELEASE and setting it to the
+    appropriate value (e.g.
+    ''PVFS2\_VERSION\_RELEASE=orangefs-20110320'')
+  - Change PVFS2\_VERSION to end in PVFS2\_VERSION\_RELEASE instead of
+    PVFS2\_VERSION\_PRE (e.g.
+    ''PVFS2\_VERSION=$PVFS2\_VERSION\_MAJOR.$PVFS2\_VERSION\_MINOR.$PVFS2\_VERSION\_SUB-$PVFS2\_VERSION\_RELEASE'')
   - Update ChangeLog to include descriptions of updates between the last
     release and the new release.
 
