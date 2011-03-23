@@ -38,7 +38,7 @@ orangefs-\<major\>-\<minor\>-\<sub\>-\<release date\>'',
     instead of ''PVFS2\_VERSION\_PRE'' (e.g.
     ''PVFS2\_VERSION=$PVFS2\_VERSION\_MAJOR.$PVFS2\_VERSION\_MINOR.$PVFS2\_VERSION\_SUB-$PVFS2\_VERSION\_RELEASE'')
   - Run ''./prepare'' from the working copy. '''Note:''' This must be a
-    version autoconf newer than 2.59 or the generated files will be
+    version of autoconf newer than 2.59 or the generated files will be
     incorrect. Version 2.65 of autoconf works, not sure on the minimum
     acceptable version.
   - Update ChangeLog to include descriptions of updates between the last
