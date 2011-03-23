@@ -2,13 +2,13 @@
 
 ## Create branch in CVS
 
-  - \=== Prerequisites ===
+### Prerequisites
+
   - write access to CVS
   - identified the branch/code base for the release
 
-<!-- end list -->
+### Steps
 
-  - \=== Steps ===
   - create a branch in CVS based on the code base that the release
     should be based on. Usually, this is the current Orange-Branch. You
     do not require a working copy to perform this step. You can do this
