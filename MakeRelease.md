@@ -15,8 +15,8 @@
     using: [BR](BR) ''cvs rtag -b -r Orange-Branch
     orangefs-2-8-3-2011-03-23 pvfs2''
 
-The branch name should be of the format
-orangefs-\<major\>-\<minor\>-\<minor\>-\<release date\>. The
+The branch name should be of the format''
+orangefs-\<major\>-\<minor\>-\<minor\>-\<release date\>''. The
 \<release-date\> should be in YYYY-MM-DD format.
 
 2\. '''Update files in the release branch'''
