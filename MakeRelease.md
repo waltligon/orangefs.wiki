@@ -17,7 +17,7 @@
 
 The branch name should be of the format''
 orangefs-\<major\>-\<minor\>-\<sub\>-\<release date\>''. The
-\<release-date\> should be in YYYY-MM-DD format.
+\<release-date\> should be in YYYYMMDD format.
 
 2\. '''Update files in the release branch'''
 
