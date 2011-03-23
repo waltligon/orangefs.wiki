@@ -58,5 +58,5 @@ sure on the minimum acceptable version.
   - Change into the working copy of the branch in the directory above
     pvfs2/
   - Create tarball using ''tar -czf orangefs-\<release\>.tar.gz pvfs2''
-    (e.g. ''tar -czf orangefs-2.8.3-20110323.tar.gz pvfs2''
+    (e.g. ''tar -czf orangefs-2.8.3-20110323.tar.gz pvfs2'')
   - MOVE TO WEBSITE?
