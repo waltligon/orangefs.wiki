@@ -29,14 +29,21 @@ orangefs-\<major\>-\<minor\>-\<sub\>-\<release date\>''. The
   - Steps
   - Update ''configure.in'' to a release configuration by:
   - Commenting out ''PVFS2\_VERSION\_PRE''
+  - Changing ''PVFS2\_VERSION\_MAJOR'', ''PVFS2\_VERSION\_MINOR'', or
+    ''PVFS2\_VERSION\_SUB'' if needed
   - Un-commenting ''PVFS2\_VERSION\_RELEASE'' and setting it to the
     appropriate value (e.g.
     ''PVFS2\_VERSION\_RELEASE=orangefs-20110320'')
   - Change ''PVFS2\_VERSION'' to end in ''PVFS2\_VERSION\_RELEASE''
     instead of ''PVFS2\_VERSION\_PRE'' (e.g.
     ''PVFS2\_VERSION=$PVFS2\_VERSION\_MAJOR.$PVFS2\_VERSION\_MINOR.$PVFS2\_VERSION\_SUB-$PVFS2\_VERSION\_RELEASE'')
+  - Run ''./prepare'' from the working copy. 'Note:' This much be a
+    version autoconf newer than 2.59 or the generated files will be
+    incorrect. Not sure the minimum acceptable version, however, version
+    2.65 works.
   - Update ChangeLog to include descriptions of updates between the last
     release and the new release.
+  - Commit changes to the release branch
 
 3\. '''Commit updated files to the release branch'''
 
