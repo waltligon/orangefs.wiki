@@ -43,14 +43,20 @@ orangefs-\<major\>-\<minor\>-\<sub\>-\<release date\>'',
 generated files will be incorrect. Version 2.65 of autoconf works, not
 sure on the minimum acceptable version.
 
-  - Update ChangeLog to include descriptions of updates between the last
-    release and the new release.
+  - Update \!ChangeLog to include descriptions of updates between the
+    last release and the new release.
   - Commit changes to the release branch
 
 3\. '''Create tarball of release branch'''
 
   - Prerequisites
+  - A working copy of the release branch
 
 <!-- end list -->
 
   - Steps
+  - Change into the working copy of the branch in the directory above
+    pvfs2/
+  - Create tarball using ''tar -czf orangefs-\<release\>.tar.gz pvfs2''
+    (e.g. ''tar -czf orangefs-2.8.3-20110323.tar.gz pvfs2''
+  - MOVE TO WEBSITE?
