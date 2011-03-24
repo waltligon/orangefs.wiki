@@ -56,6 +56,20 @@ sure on the minimum acceptable version.
   - Steps
   - Change into the working copy of the branch in the directory above
     pvfs2/
-  - Create tarball using ''tar -czf orangefs-\<release\>.tar.gz pvfs2''
-    (e.g. ''tar -czf orangefs-2.8.3-20110323.tar.gz pvfs2'')
-  - MOVE TO WEBSITE?
+  - Rename pvfs2 to orangefs
+  - Create tarball using ''tar --exclude=CVS -czvf
+    ../releases/orangefs-\<major\>-\<minor\>-\<sub\>-\<release
+    date\>.tar.gz orangefs'' (e.g. ''tar --exclude=CVS -czf
+    orangefs-2.8.3-20110323.tar.gz orangefs'') 4, '''Move tarball to
+    FTP/website'''
+  - Prerequisites
+  - Account on PARL with write access
+  - Steps
+  - Copy tarball from last step to /var/ftp/pub/pvfs2/ on PARL ftp
+    server
+  - On PARL web server update /web/orangefs/download/download.php to
+    point to the version of the tarball copied in last step
+  - Refresh page, make sure link is updated and works
+  - Download tarball, extract, configure, make, make install, make
+    kmod\_install, and insmod to confirm all is well with the new
+    tarball
