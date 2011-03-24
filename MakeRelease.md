@@ -58,8 +58,8 @@ sure on the minimum acceptable version.
     pvfs2/
   - Rename pvfs2 to orangefs
   - Create tarball using ''tar --exclude=CVS -czvf
-    ../releases/orangefs-\<major\>-\<minor\>-\<sub\>-\<release
-    date\>.tar.gz orangefs'' (e.g. ''tar --exclude=CVS -czf
+    orangefs-\<major\>-\<minor\>-\<sub\>-\<release date\>.tar.gz
+    orangefs'' (e.g. ''tar --exclude=CVS -czf
     orangefs-2.8.3-20110323.tar.gz orangefs'') 4, '''Move tarball to
     FTP/website'''
   - Prerequisites
