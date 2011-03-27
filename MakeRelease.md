@@ -69,6 +69,7 @@ sure on the minimum acceptable version.
     server
   - On PARL web server update /web/orangefs/download/download.php to
     point to the version of the tarball copied in last step
+  - Copy the new ChangeLog file to /web/orangefs/download/ChangeLog
   - Refresh page, make sure link is updated and works
   - Download tarball, extract, configure, make, make install, make
     kmod\_install, and insmod to confirm all is well with the new
