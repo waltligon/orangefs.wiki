@@ -27,8 +27,8 @@ orangefs-\<major\>-\<minor\>-\<sub\>''
   - Steps
   - Update ''configure.in'' to a release configuration by:
   - Commenting out ''PVFS2\_VERSION\_PRE''
-  - Changing ''PVFS2\_VERSION\_MAJOR'', ''PVFS2\_VERSION\_MINOR'', or
-    ''PVFS2\_VERSION\_SUB'' if needed
+  - Changing ''PVFS2\_VERSION\_MAJOR'', ''PVFS2\_VERSION\_MINOR'',
+    and/or ''PVFS2\_VERSION\_SUB'' as needed
   - Un-commenting ''PVFS2\_VERSION\_RELEASE'' and setting it to the
     appropriate value (e.g. ''PVFS2\_VERSION\_RELEASE=orangefs-2.8.4'')
   - Change ''PVFS2\_VERSION'' to end in ''PVFS2\_VERSION\_RELEASE''
