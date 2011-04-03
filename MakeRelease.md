@@ -12,11 +12,10 @@
   - create a branch in CVS against the code the release should be based
     on. Usually, this is the current Orange-Branch. You do not require a
     working copy to perform this step. You can do this using: [BR](BR)
-    ''cvs rtag -b -r Orange-Branch orangefs-2-8-3-20110323 pvfs2''
+    ''cvs rtag -b -r Orange-Branch orangefs-2-8-4 pvfs2''
 
 The branch name should be of the format''
-orangefs-\<major\>-\<minor\>-\<sub\>-\<release date\>'',
-\<release-date\> should be in format ''YYYYMMDD''
+orangefs-\<major\>-\<minor\>-\<sub\>''
 
 2\. '''Update files in release branch'''
 
@@ -31,8 +30,7 @@ orangefs-\<major\>-\<minor\>-\<sub\>-\<release date\>'',
   - Changing ''PVFS2\_VERSION\_MAJOR'', ''PVFS2\_VERSION\_MINOR'', or
     ''PVFS2\_VERSION\_SUB'' if needed
   - Un-commenting ''PVFS2\_VERSION\_RELEASE'' and setting it to the
-    appropriate value (e.g.
-    ''PVFS2\_VERSION\_RELEASE=orangefs-20110320'')
+    appropriate value (e.g. ''PVFS2\_VERSION\_RELEASE=orangefs-2.8.4'')
   - Change ''PVFS2\_VERSION'' to end in ''PVFS2\_VERSION\_RELEASE''
     instead of ''PVFS2\_VERSION\_PRE'' (e.g.
     ''PVFS2\_VERSION=$PVFS2\_VERSION\_MAJOR.$PVFS2\_VERSION\_MINOR.$PVFS2\_VERSION\_SUB-$PVFS2\_VERSION\_RELEASE'')
@@ -59,9 +57,8 @@ sure on the minimum acceptable version.
   - Rename pvfs2 to orangefs
   - Create tarball using ''tar --exclude=CVS -czvf
     orangefs-\<major\>-\<minor\>-\<sub\>-\<release date\>.tar.gz
-    orangefs'' (e.g. ''tar --exclude=CVS -czf
-    orangefs-2.8.3-20110323.tar.gz orangefs'') 4, '''Move tarball to
-    FTP/website'''
+    orangefs'' (e.g. ''tar --exclude=CVS -czf orangefs-2.8.4.tar.gz
+    orangefs'') 4, '''Move tarball to FTP/website'''
   - Prerequisites
   - Account on PARL with write access
   - Steps
