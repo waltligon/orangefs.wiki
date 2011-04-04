@@ -77,9 +77,7 @@ sure on the minimum acceptable version.
     execute:
   - '' ./configure --enable-redhat24 --disable-nptl-workaround'' and
   - ''make docs''
-  - lllllll /web/orangefs/documentation/releases, make new directory,
-    unpack tarball, make docslllllllllll
   - Refresh page, make sure link is updated and works
   - Download tarball, extract, configure, make, make install, make
     kmod\_install, and insmod to confirm all is well with the new
-    tarball
+    tarball and links to documentation on orangefs.org
