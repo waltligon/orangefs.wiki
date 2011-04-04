@@ -72,11 +72,11 @@ sure on the minimum acceptable version.
   - Un-tar the release tarball into /web/orangefs/documents/releases
   - Rename /web/orangefs/documentation/releases/orangefs to
     /web/orangefs/documentation/releases/orangefs-\<major\>-\<minor\>-\<sub\>
+  - Update ''current'' symlink to point to the new release directory
   - In the ''/web/orangefs/documentation/releases/current'' directory
     execute:
   - '' ./configure --enable-redhat24 --disable-nptl-workaround'' and
   - ''make docs''
-  - Update ''current'' symlink to point to the new release directory
   - lllllll /web/orangefs/documentation/releases, make new directory,
     unpack tarball, make docslllllllllll
   - Refresh page, make sure link is updated and works
