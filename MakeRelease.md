@@ -66,6 +66,8 @@ sure on the minimum acceptable version.
     server
   - On PARL web server update /web/orangefs/download/download.php to
     point to the version of the tarball copied in last step
+  - On PARL web server update /web/orangefs/header.php to specify the
+    new, current version
   - Copy the new \!ChangeLog file to /web/orangefs/download/ChangeLog
   - lllllll /web/orangefs/documentation/releases, make new directory,
     unpack tarball, make docslllllllllll
