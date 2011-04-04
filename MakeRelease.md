@@ -77,6 +77,9 @@ sure on the minimum acceptable version.
     execute:
   - '' ./configure --enable-redhat24 --disable-nptl-workaround'' and
   - ''make docs''
+  - In the ''/web/orangefs/documentation/releases/current/doc/doxygen''
+    and
+  - ''doxygen pvfs2-doxygen.conf''
   - Refresh page, make sure link is updated and works
   - Download tarball, extract, configure, make, make install, make
     kmod\_install, and insmod to confirm all is well with the new
