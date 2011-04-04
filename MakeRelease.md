@@ -56,9 +56,9 @@ sure on the minimum acceptable version.
     pvfs2/
   - Rename pvfs2 to orangefs
   - Create tarball using ''tar --exclude=CVS -czvf
-    orangefs-\<major\>-\<minor\>-\<sub\>-\<release date\>.tar.gz
-    orangefs'' (e.g. ''tar --exclude=CVS -czf orangefs-2.8.4.tar.gz
-    orangefs'') 4, '''Move tarball to FTP/website'''
+    orangefs-\<major\>-\<minor\>-\<sub\>.tar.gz orangefs'' (e.g. ''tar
+    --exclude=CVS -czf orangefs-2.8.4.tar.gz orangefs'') 4, '''Move
+    tarball to FTP/website'''
   - Prerequisites
   - Account on PARL with write access
   - Steps
@@ -69,6 +69,14 @@ sure on the minimum acceptable version.
   - On PARL web server update /web/orangefs/header.php to specify the
     new, current version
   - Copy the new \!ChangeLog file to /web/orangefs/download/ChangeLog
+  - Un-tar the release tarball into /web/orangefs/documents/releases
+  - Rename /web/orangefs/documentation/releases/orangefs to
+    /web/orangefs/documentation/releases/orangefs-\<major\>-\<minor\>-\<sub\>
+  - In the ''/web/orangefs/documentation/releases/current'' directory
+    execute:
+  - '' ./configure --enable-redhat24 --disable-nptl-workaround'' and
+  - ''make docs''
+  - Update ''current'' symlink to point to the new release directory
   - lllllll /web/orangefs/documentation/releases, make new directory,
     unpack tarball, make docslllllllllll
   - Refresh page, make sure link is updated and works
