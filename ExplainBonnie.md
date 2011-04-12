@@ -170,9 +170,5 @@ Example Test Results for Bonnie-64:
 Comparison:
 
   - The test posing the biggest difference between the results using
-    Bonnie++ and Bonnie64 is Random Seek. In Bonnie64, one 4 GB file is
-    used for the Random Seek test, while Bonnie++ uses 8-2GB files due
-    to 32-bit limitations. Therefore, Bonnie64 only has to open one file
-    one time and then perform the lseeks; In Bonnie++, all 8 files may
-    have to be opened several times, depending on the sequence of the
-    lseeks.
+    Bonnie++ and Bonnie64 is Random Seek. More work is required to
+    determine why the difference exists.
