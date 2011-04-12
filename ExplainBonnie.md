@@ -1,6 +1,6 @@
 OrangeFS uses Bonnie++ in its nightly tests to ensure software
 correctness. In addition, Bonnie++ also provides some basic performance
-statistics, which is used to determine if recent changes have degraded
+statistics, which are used to determine if recent changes have degraded
 OrangeFS' performance.
 
 Background on Bonnie++
@@ -101,3 +101,78 @@ Test Details:
     size greater than 0 is specified then when each file is created it
     will have a random amount of data written to it. Then when the file
     is stat()ed it's data will be read.
+
+Example Test Results for Bonnie++:
+
+  - Command line: bonnie++ -r 4096
+  - \-r tells bonnie++ how much RAM in MB are on your system. In this
+    case, the test machine has 4GB.
+  - OrangeFS Environment:
+  - 4 I0/Meta servers
+  - data and meta directories are in the same subdirectory
+  - Bonnie++ version 1.03e
+
+<!-- end list -->
+
+  - Output[BR](BR)
+
+<!-- end list -->
+
+    Writing with putc()...done
+    Writing intelligently...done
+    Rewriting...done
+    Reading with getc()...done
+    Reading intelligently...done
+    start 'em...done...done...done...
+    Create files in sequential order...done.
+    Stat files in sequential order...done.
+    Delete files in sequential order...done.
+    Create files in random order...done.
+    Stat files in random order...done.
+    Delete files in random order...done.
+    Version 1.03e       ------Sequential Output------ --Sequential Input- --Random-
+                        -Per Chr- --Block-- -Rewrite- -Per Chr- --Block-- --Seeks--
+    Machine        Size K/sec %CP K/sec %CP K/sec %CP K/sec %CP K/sec %CP  /sec %CP
+    devorange2       8G 27868  44 21146   3 10061   3 26627  44 23503   4 166.5   0
+                        ------Sequential Create------ --------Random Create--------
+                        -Create-- --Read--- -Delete-- -Create-- --Read--- -Delete--
+                  files  /sec %CP  /sec %CP  /sec %CP  /sec %CP  /sec %CP  /sec %CP
+                     16   217   1   973   3   284   1   252   1   974   3   119   0
+
+Example Test Results for Bonnie-64:
+
+  - Command line: bonnie64 -s 4096
+  - \-s tells bonnie64 how much RAM in MB are on your system. In this
+    case, the test machine has 4GB.
+  - OrangeFS Environment:
+  - 4 I0/Meta servers
+  - data and meta directories are in the same subdirectory
+  - Bonnie64 version 1
+
+<!-- end list -->
+
+  - Output[BR](BR)
+
+<!-- end list -->
+
+    File './Bonnie.32140', size: 4294967296
+    Writing with putc()...done
+    Rewriting...done
+    Writing intelligently...done
+    Reading with getc()...done
+    Reading intelligently...done
+    Seeker 1...Seeker 2...Seeker 3...start 'em...done...done...done...
+                  -------Sequential Output-------- ---Sequential Input-- --Random--
+                  -Per Char- --Block--- -Rewrite-- -Per Char- --Block--- --Seeks---
+    Machine    GB M/sec %CPU M/sec %CPU M/sec %CPU M/sec %CPU M/sec %CPU  /sec %CPU
+    devorang    4  29.8 49.4  21.3  2.4  10.7  2.4  28.1 44.8  25.5  2.7   966  2.9
+
+Comparison:
+
+  - The test posing the biggest difference between the results using
+    Bonnie++ and Bonnie64 is Random Seek. In Bonnie64, one 4 GB file is
+    used for the Random Seek test, while Bonnie++ uses 8-2GB files due
+    to 32-bit limitations. Therefore, Bonnie64 only has to open one file
+    one time and then perform the lseeks; In Bonnie++, all 8 files may
+    have to be opened several times, depending on the sequence of the
+    lseeks.
