@@ -59,20 +59,22 @@ include/pvfs2-sysint.h as follows:
      *  @}
      */
 
-Furthermore, in each source file that makes up the System Interface
-there is a \\ingroup command as follows:
+In cases where the contents of a file are not all part of one group the
+delimiters can be used to identify the various entities using the
+\\addtogroup command which works just like \\defgroup (but you can only
+have one defgroup for a particular group label). Furthermore, in each
+source file that makes up the System Interface there is a \\ingroup
+command as follows:
 
     /** \file
      *  \ingroup sysint
      */
 
-Which defines that file as part of the system interface. In cases where
-the contents of a file are not all part of one group the delimiters can
-be used to identify the various entities using the \\addtogroup command
-which works just like \\defgroup (but you can only have one defgroup for
-a particular group label). The use of groups is an important method for
-organizing documentation, but should be used judiciously. There are
-already a number of groups defined in the code, and probably should be a
-few more. On important limitation is that any given entity will only
-ultimately be linked to one module, so the scheme should be thought out
-clearly before groups are implemented.
+Which defines that file as part of the system interface. Note this can
+be used to add any entity such as a function or struct to a group. The
+use of groups is an important method for organizing documentation, but
+should be used judiciously. There are already a number of groups defined
+in the code, and probably should be a few more. On important limitation
+is that any given entity will only ultimately be linked to one module,
+so the scheme should be thought out clearly before groups are
+implemented.
