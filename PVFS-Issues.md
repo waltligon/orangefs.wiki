@@ -1,39 +1,10 @@
 
-==Specific PVFS issues==
-
-===Copyright information===
-\label{sec:pvfs-copyright}
-Copyright information at the top of source code in PVFS should include the University of Chicago.  (The University of Chicago is affiliated with Argonne Nationa
-l Lab, where several key PVFS developers are located).
-
-{{{
-/*
- * (C) 2001 Clemson University and The University of Chicago. *
- * See COPYING in top-level directory.
- */
-}}}===Function commenting===\label{sec:pvfs-comments}
-''Figure out what standard should be to match up with autodocument tools.  This is on hold until we settle on such a tool, so use standard put forth in section \ref{sec:comments} for now.}
-===Function naming===\label{sec:pvfs-naming}Interface functions and global variables in PVFS should use a standard naming co
-nvention for clarity.  Here are a few guidelines:
-
-* The letters ``PVFS'' should only be prepended to functions and global variable
-s that exist as part of an application level interface.  Some examples would be 
-{{{ PVFS_open} and {{{ PVFS_read}.  For clarity, do not use this naming scheme f
-or interfaces internal to PVFS.* Well defined internal PVFS interfaces should use the prefix ``PINT'' (this is 
-short for ``PVFS interface'').  This should then be followed by an identifier fo
-r the interface, and then a description of what the particular function does.  Some examples are {{{ PINT_flow_alloc}, {{{ PINT_flow_free}, and {{{ PINT_flow_post}.* There are exceptions to the above rule.  For example, well defined interfaces that exist within a very distinct module of PVFS may use a different prefix.  Examples include the method functions within the BMI layer of PVFS communications have names such as {{{ METH_tcp_send} and {{{ METH_tcp_recv}.
-* Any variables that are globally visible should follow the rules listed above a
-s well.  This naming convention is for both functions and global variables.
-
-
-
 == Specific PVFS issues ==
 
 === Copyright information ===
 \label{sec:pvfs-copyright}
 
-Copyright information at the top of source code in PVFS should include the University of Chicago.  (The University of Chicago is affiliated with Argonne Nationa
-l Lab, where several key PVFS developers are located).
+Copyright information at the top of source code in PVFS should include the University of Chicago.  (The University of Chicago is affiliated with Argonne National Lab, where several key PVFS developers are located).
 
 {{{
 /*
