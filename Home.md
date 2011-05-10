@@ -33,6 +33,9 @@ can contribute to the development of OrangeFS.
 The \[wiki:"OrangeFS Projects"\] page has descriptions of the project
 currently under development at Clemson
 
+The \[wiki:"OrangeFS Developers Guide"\] page has information for code
+developers.
+
 This wiki is driven by Trac - to find out more about Trac, including
 documentation for the wiki, see the Trac Start Page:
 \[wiki:TracStartPage\]
