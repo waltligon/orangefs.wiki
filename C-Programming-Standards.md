@@ -1,6 +1,6 @@
 ==C Programming==
 
-===Formatting}
+===Formatting===
 
 This section will provide guidelines so that multiple users on a given project can write code with consistent appearance.  This makes the code easier to maintain and audit in a group environment.
 
@@ -272,7 +272,7 @@ Be careful with regards to which functions you use when doing simple string pars
 
 ====Abstraction====
 
-When you are designing new interfaces, think carefully about how to create an abstraction for what you want the interface to do.  The important idea here is to not be tied down to a particular implementation below your interface because you made the interface too restrictive.  For example, suppose that you wish to create an interface for storing and retrieving a large number of independent objects.  One way to implement this may be to use a hashing function.  However, most people consider it to be much quicker to get a simple linked list working.  If you abstract the interface correctly, you can implement the functionality with a linked list for now just to get your program working and then come back later and plug in a hash table implementation.  This is only possible with a good abstraction, however.  If your first interface has functions such as "add_to_head" or "create_new_list" that pass around pointers to lists, then it will of course be difficult to change this interface to use a hash table.  It would be better to use functions such as ``store_item'' or "create_new_container" and use opaque types to keep up with your data structure.
+When you are designing new interfaces, think carefully about how to create an abstraction for what you want the interface to do.  The important idea here is to not be tied down to a particular implementation below your interface because you made the interface too restrictive.  For example, suppose that you wish to create an interface for storing and retrieving a large number of independent objects.  One way to implement this may be to use a hashing function.  However, most people consider it to be much quicker to get a simple linked list working.  If you abstract the interface correctly, you can implement the functionality with a linked list for now just to get your program working and then come back later and plug in a hash table implementation.  This is only possible with a good abstraction, however.  If your first interface has functions such as "add_to_head" or "create_new_list" that pass around pointers to lists, then it will of course be difficult to change this interface to use a hash table.  It would be better to use functions such as "store_item" or "create_new_container" and use opaque types to keep up with your data structure.
 
 
 ====Function pointers====
