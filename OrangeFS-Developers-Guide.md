@@ -1,7 +1,5 @@
 # OrangeFS Development Team Developer Guidelines
 
-## OrangeFS Development Team
-
 ## May 10, 2011
 
 ## Introduction
@@ -28,8 +26,8 @@ other UNIX-like platforms.
 The second portion of this document covers formatting and writing
 standard C code. Some of these guidelines are provided to maintain
 consistency in the appearance of the code, while others actually assist
-in writing \`\`correct'' code or making reasonable design decisions
-while coding. The third section provides the Java counterpart to these
+in writing "correct" code or making reasonable design decisions while
+coding. The third section provides the Java counterpart to these
 guidelines.
 
 The final section contains information that is very specific to PVFS and
