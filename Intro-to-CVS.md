@@ -177,4 +177,10 @@ the following for the the word "cvs" in the command lines:
 
 (where userid is your lab user login id) You may wish to create an alias
 or script to do this for convenience. CVS will prompt you for a password
-in this situation.
+in this
+situation.
+
+\[<https://www.orangefs.org/trac/orangefs/wiki/OrangeFS%20Developers%20Guide#OrangeFSDevelopmentTeamDeveloperGuidelines>
+Back to Developer Guidelines\]
+
+\[.. Back to OrangeFS Main Page\]
