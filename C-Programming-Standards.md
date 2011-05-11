@@ -44,10 +44,9 @@ This makes it easy to tell where the comment begins and ends.
 Comments that describe the operation of a particular function should be listed just above the function definition, not the prototype.  The comment should give the function name, what it does, what any potential side effects are, and the range of return values.  This is one example:
 
 {{{
-/** MC_finalize()
+/** This function shuts down the method control subsystem.
  *
- * This function shuts down the method control subsystem.  It is
- * responsible for tearing down internal data structures, shutting down
+ * It is responsible for tearing down internal data structures, shutting down
  * individual method devices, and gracefully removing any unfinished
  * operations.
  *
@@ -59,9 +58,9 @@ int MC_finalize(void)
 }
 }}}
 
-If you are working on the PVFS project, then you should adhere to the function comments described in section [https://www.orangefs.org/trac/orangefs/wiki/PVFS%20Issues#Functioncommenting PVFS Commenting].
+Note this format enables the use of Doxygen for automatically documenting your code.  If you are working on the PVFS project, then you should adhere to the function comments described in section [https://www.orangefs.org/trac/orangefs/wiki/PVFS%20Issues#Functioncommenting PVFS Commenting].
 
-==== Brackets ====
+==== Brackets, Indentation, and Spacing ====
 
 Brackets are of course used to delineate blocks of code contained within loops, conditional statements, or functions.  For clarity, ''any'' statement executed within a conditional or loop should be enclosed in brackets, even if it is just one line.  For example:
 
@@ -79,8 +78,6 @@ if(something true)
 
 Also note that each bracket gets it's own line in the source code.
 
-==== Indentation ====
-
 Indentation is also very important to writing clear code.  The easiest rule to remember is that any new set of brackets should add a level of indentation for the code contained within it.  This holds for functions, loops, and conditionals.  The following is an example:
 
 {{{
@@ -95,7 +92,7 @@ int foofunction(int x)
    }
    else
    {
-      for(y=0; y<x; y++)
+      for(y = 0; y > x; y++)
       {
          do lots of stuff;
       }
@@ -103,6 +100,15 @@ int foofunction(int x)
 
    return(0);
 }
+}}}
+
+There should be a space placed around every binary operator (including =, <, >=, +, *, etc.) but NOT between a unary operator (including +, - *, ++, etc.) and its argument.  There should be a space after each comma in a list of arguments and a comma after each semi-colon in a for loop (unless it is a degenerate form).  Space between a function name or keyword (including if, for, while, etc.) are optional.  Potentially ambiguous expression grouping should be parenthesized, even if the default is correct in order to emphasize the programmer's intention.
+
+{{{
+    /* this is right */
+    foo = avar * somefunc(bvar, (cvar * dvar) + 1);
+    /* this is wrong */
+    foo=avar*somefunc(bvar,cvar*dvar+1);
 }}}
 
 === Hints for writing maintainable code ===
