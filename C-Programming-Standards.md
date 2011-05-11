@@ -215,7 +215,7 @@ Function and variable nameing issues specific to PVFS can be found in section [h
 
 === Advanced topics ===
  
-==== Checking for interrupted system calls====
+==== Checking for interrupted system calls ====
 
 If a system call fails, always check the return value to see if it was set to EINTR.  If this happens, it means that the system call was interrupted by a signal and probably did not actually fail; it just needs to be restarted.  This is a fairly common situation when doing {{{reads}}}, {{{writes}}}, or {{{polls}}}.  You can restart operations either by wrapping them in a while loop that causes it to try again if EINTR occurs, or you can use a goto and a label to jump back to the the system call you wish to repeat.
 
