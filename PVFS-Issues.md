@@ -62,6 +62,60 @@ naming convention for clarity. Here are a few guidelines:
     listed above as well. This naming convention is for both functions
     and global variables.
 
+### Brackets and Indentation
+
+PVFS code should adhere to the guidelines presented in the
+\[<https://www.orangefs.org/trac/orangefs/wiki/C%20Programming%20Standards#BracketsIndentationandSpacing>
+General Guide\]. In addition, PVFS code should be indented with 4
+spaces, no tabs. Brackets should be on a line by themselves and matching
+brackets should be indented evenly.
+
+    int somefunc(int arg)
+    {
+        int a;
+        for (a = 0; a < 10; a++)
+        {
+            float b;
+            b = a * arg;
+            if (b < 2 * arg)
+            {
+                printf("WOW!\n");
+            }
+        }
+    }
+
+If long lines become heavily indented they can be broken across multiple
+lines, which case they should be indented by at least 8 spaces, or more
+if it allows the code to line up naturally.
+
+``` 
+    /* this is fine */
+    some_log_var_name = (struct some_big_type *)malloc(some_important number 
+            * some_other_number * sizeof(struct some_big_type));
+    /* this may be better */
+    some_log_var_name = (struct some_big_type *)malloc(some_important number 
+                        * some_other_number * sizeof(struct some_big_type));
+```
+
+If you use vim, a comment block at the end of each file can
+automatically set parameters such as tab stop and autoexpand tabs that
+help keep the code in the proper format. Note that these are overridden
+if you have the same parameter set in your .vimrc file.
+
+Function definitions with more than one argument should have each
+argument on a line by itself, with each argument indented the same and a
+comment documenting the argument that adheres to the Doxygen
+    formats.
+
+    PVFS_object_ref *PVSF_find_an _object (PVFS_fs_id id,    /**< file system id of the object */
+                                           char *name,       /**< string with name of the object */
+                                           PVFS_attr_t attr, /**< attributes of the object */
+                                           PVFS_hints *hints /**< User supplied hints */
+                                          )
+    {
+    ...
+    }
+
 ### Error logging with Gossip
 
 Gossip is a simple library for logging both errors and debugging
