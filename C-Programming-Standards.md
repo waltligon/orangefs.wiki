@@ -6,8 +6,6 @@ This section will provide guidelines so that multiple users on a given project c
 
 ==== GPL ====
 
-{anchor:gpl}
-
 The GPL, or General Public License, is a software license created by the GNU organization (http://www.gnu.org).  You can find out more information about it at their web site.  A brief summary is that the GPL insists that the source code be distributed with any software released under the GPL.  Furthermore, anyone who modifies and redistributes GPL code must release their modifications under the GPL as well.  This is convenient for the research community because it encourages the sharing of ideas and also legally protects your developments.
 
 Any PARL project code that you release to the community should include an electronic copy of the GPL.  The easiest way to do this is to create a file in the project's top level directory called "COPYING" which contains the full text of the GPL version 2 as obtained from http://www.gnu.org.  Then in ''every'' source code file in the project, include the following text at the very top of the file:
@@ -27,7 +25,6 @@ Other organizations that have contributed to the project may be listed in the co
 In addition to the copyright comments, it is usually helpful to provide a brief description of what is contained in the each source file.  This should just be a few summary lines below the copyright information.
 
 ==== Commenting ====
-\label{sec:comments}
 
 Commenting your code effectively is very important!  Please comment important sections of your code clearly and concisely as you write it.  The habit of commenting after completing the code often leads to poor comments.
 
@@ -84,7 +81,6 @@ Also note that each bracket gets it's own line in the source code.
 
 ==== Indentation ====
 
-\label{sec:indent}
 Indentation is also very important to writing clear code.  The easiest rule to remember is that any new set of brackets should add a level of indentation for the code contained within it.  This holds for functions, loops, and conditionals.  The following is an example:
 
 {{{
@@ -112,14 +108,13 @@ int foofunction(int x)
 === Hints for writing maintainable code ===
 
 ==== General code layout ====
-\label{sec:proto}
 
 These are a few general guidelines for how to organize your code:
 
    * Group similar functions together into the same .c file.
    * If a function will only be called from within the .c file where it is defined, then include the prototype for the function in the same .c file near the top.  (see section \ref{sec:static} for information on static declarations)
    * If a function will be called from outside of the .c file in which it is declared, then put the prototype in a header file separate from the .c file.  This header should be included in any other .c file where the function will be called.
-   * Put comments describing the behavior of the function just before its definition, not with the prototype  (see section [#commenting] for more detailed information about commenting functions).
+   * Put comments describing the behavior of the function just before its definition, not with the prototype  (see section [https://www.orangefs.org/trac/orangefs/wiki/C%20Programming%20Standards#Commenting] for more detailed information about commenting functions).
    * Header files should ''only'' contain prototypes and structures that are needed by external pieces of code.  It helps to encapsulate things by not providing extraneous information in the header files.
 
 ==== Length of functions ====
