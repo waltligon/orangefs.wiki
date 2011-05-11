@@ -36,9 +36,8 @@ may not be applicable to other projects.
   - Editors
   - \[wiki:"Intro to CVS" CVS\]
   - Compiler Flags
-  - Debugging
+  - \[wiki:"Debugging Tools" Debugging Tools\]
   - Makefiles
-  - \[wiki:"Intro to Electric Fence" Electric Fence\]
   - \[wiki:"C Programming Standards" C Programming\]
   - Documentation with \[wiki:"Intro to Doxygen" Doxygen\]
   - Specific \[wiki:"PVFS Issues"\]
