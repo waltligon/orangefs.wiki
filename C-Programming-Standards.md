@@ -1,12 +1,12 @@
 == C Programming ==
-
+[[PageOutline]]
 === Formatting ===
 
 This section will provide guidelines so that multiple users on a given project can write code with consistent appearance.  This makes the code easier to maintain and audit in a group environment.
 
 ==== GPL ====
 
-\label{sec:gpl}
+{anchor:gpl}
 
 The GPL, or General Public License, is a software license created by the GNU organization (http://www.gnu.org).  You can find out more information about it at their web site.  A brief summary is that the GPL insists that the source code be distributed with any software released under the GPL.  Furthermore, anyone who modifies and redistributes GPL code must release their modifications under the GPL as well.  This is convenient for the research community because it encourages the sharing of ideas and also legally protects your developments.
 
