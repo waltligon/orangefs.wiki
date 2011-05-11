@@ -322,6 +322,6 @@ Choosing appropriate types for objects passed around in your code can be very im
 
 
 
-[.. UP]
+[.. Back to OrangeFS Main Page]
 
 
