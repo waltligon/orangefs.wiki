@@ -1,3 +1,5 @@
+NOTE: add a section on creating, using, and merging branches
+
 ## CVS tutorial
 
 [PageOutline](PageOutline)
