@@ -119,7 +119,7 @@ These are a few general guidelines for how to organize your code:
    * Group similar functions together into the same .c file.
    * If a function will only be called from within the .c file where it is defined, then include the prototype for the function in the same .c file near the top.  (see section \ref{sec:static} for information on static declarations)
    * If a function will be called from outside of the .c file in which it is declared, then put the prototype in a header file separate from the .c file.  This header should be included in any other .c file where the function will be called.
-   * Put comments describing the behavior of the function just before its definition, not with the prototype  (see section \ref{sec:comments} for more detailed information about commenting functions).
+   * Put comments describing the behavior of the function just before its definition, not with the prototype  (see section [#commenting] for more detailed information about commenting functions).
    * Header files should ''only'' contain prototypes and structures that are needed by external pieces of code.  It helps to encapsulate things by not providing extraneous information in the header files.
 
 ==== Length of functions ====
@@ -162,12 +162,12 @@ int foo_function(double a, double b);
 ==== Static declarations ====
 
 \label{sec:static}
-Any function or variable that is declared global in a particular .c file but not referened in any other .c file should be declared static.  This helps to keep the symbol name space from becoming cluttered.  It also insures that local functions are not accidentally called somewhere that they were not intended to be called.
+Any function or variable that is declared global in a particular .c file but not referenced in any other .c file should be declared static.  This helps to keep the symbol name space from becoming cluttered.  It also insures that local functions are not accidentally called somewhere that they were not intended to be called.
 ====Initializing variables}
 
 Initialize all variables when they are declared in your software.  Even if it is a trivial scalar variable, go ahead and initialize it.  Integers and floats can typically be initialized to -1 or 0, while pointers can be initialized to NULL.  This simple habit can help uncover many problems that occur when the validity of a value is not checked before it is used.  There is no guarantee what the value of a variable will be when it is created.  Picking a known initial value to start out with can prevent garbage data from being interpreted as valid information.
 
-A similar argument applies to memory regions that are dynamically allocated.  Any dynamically allocated structure or variable should at least be zeroed out before being used in the code.  This can be done with the {{{ memset()}}} function:
+A similar argument applies to memory regions that are dynamically allocated.  Any dynamically allocated structure or variable should at least be zeroed out before being used in the code.  This can be done with the {{{memset()}}} function:
 
 {{{
 foopointer = (struct foostruct)malloc(sizeof(struct foostruct));
@@ -238,10 +238,10 @@ By all means, try to avoid the use of obscure coding tricks when writing softwar
 
 
    * the : ? conditional operator
-   * unecessary goto statements
+   * uneccessary goto statements
    * nested switches
    * implicit type conversion
-   * placing too much emphasis on makeing code small
+   * placing too much emphasis on making code small
 
 ==== Locking data structures ====
 
@@ -286,7 +286,7 @@ int send_message_one(void* data, int size);
 /* this is the second way to send a message */
 int send_message_two(void* data, int size);
 
-/* this is a pointer to the prefered method */
+/* this is a pointer to the preferred method */
 int (*send_message_generic)(void*, int) = NULL;
 
 ...
@@ -327,6 +327,6 @@ Choosing appropriate types for objects passed around in your code can be very im
 
 
 
-
+[.. UP]
 
 
