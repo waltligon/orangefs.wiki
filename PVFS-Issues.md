@@ -1,5 +1,7 @@
 ## Specific PVFS issues
 
+[PageOutline](PageOutline)
+
 ### Copyright information
 
 Copyright information at the top of source code in PVFS should include
@@ -177,4 +179,10 @@ The use of errno in this manner is fine for small applications, but
 becomes more tedious when building larger software projects. The problem
 is that you must store the error value somewhere when passing the error
 back through multiple abstraction layers. This tends to cause confusion
-in large projects.
+in large
+projects.
+
+\[<https://www.orangefs.org/trac/orangefs/wiki/OrangeFS%20Developers%20Guide#OrangeFSDevelopmentTeamDeveloperGuidelines>
+Back to Developer Guidelines\]
+
+\[.. Back to OrangeFS Main Page\]
