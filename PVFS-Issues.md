@@ -2,8 +2,6 @@
 
 ### Copyright information
 
-\\label{sec:pvfs-copyright}
-
 Copyright information at the top of source code in PVFS should include
 the University of Chicago. (The University of Chicago is affiliated with
 Argonne National Lab, where several key PVFS developers are located).
@@ -14,8 +12,6 @@ Argonne National Lab, where several key PVFS developers are located).
      */
 
 ### Function commenting
-
-\\label{sec:pvfs-comments}
 
 See the section on Doxygen comment formatting All program entities such
 as functions, structs, global variables, typedefs, etc. should have a
@@ -38,8 +34,6 @@ command `\file`
      */
 
 ### Function naming
-
-\\label{sec:pvfs-naming}
 
 Interface functions and global variables in PVFS should use a standard
 naming convention for clarity. Here are a few guidelines:
