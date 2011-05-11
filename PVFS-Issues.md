@@ -1,3 +1,5 @@
+NOTE: add sections on Makefile structure and CVS branch conventions
+
 ## Specific PVFS issues
 
 [PageOutline](PageOutline)
