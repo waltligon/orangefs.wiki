@@ -18,7 +18,7 @@ Any PARL project code that you release to the community should include an electr
  */
 }}}
 
-Other organizations that have contributed to the project may be listed in the copyright line as well (See section \ref{sec:pvfs-copyright} for information on how do this in PVFS code).  If you wish to credit particular developers or provide contact information, please do so in the README file located in the top level directory.
+Other organizations that have contributed to the project may be listed in the copyright line as well (See section [https://www.orangefs.org/trac/orangefs/wiki/PVFS%20Issues#Copyrightinformation PVFS Copyright] for information on how do this in PVFS code).  If you wish to credit particular developers or provide contact information, please do so in the README file located in the top level directory.
 
 ==== Other source code header information ====
 
@@ -112,7 +112,7 @@ int foofunction(int x)
 These are a few general guidelines for how to organize your code:
 
    * Group similar functions together into the same .c file.
-   * If a function will only be called from within the .c file where it is defined, then include the prototype for the function in the same .c file near the top.  (see section \ref{sec:static} for information on static declarations)
+   * If a function will only be called from within the .c file where it is defined, then include the prototype for the function in the same .c file near the top.  (see section [https://www.orangefs.org/trac/orangefs/wiki/C%20Programming%20Standards#Staticdeclarations Static Declarations] for information on static declarations)
    * If a function will be called from outside of the .c file in which it is declared, then put the prototype in a header file separate from the .c file.  This header should be included in any other .c file where the function will be called.
    * Put comments describing the behavior of the function just before its definition, not with the prototype  (see section [https://www.orangefs.org/trac/orangefs/wiki/C%20Programming%20Standards#Commenting Commenting] for more detailed information about commenting functions).
    * Header files should ''only'' contain prototypes and structures that are needed by external pieces of code.  It helps to encapsulate things by not providing extraneous information in the header files.
@@ -158,7 +158,7 @@ int foo_function(double a, double b);
 
 Any function or variable that is declared global in a particular .c file but not referenced in any other .c file should be declared static.  This helps to keep the symbol name space from becoming cluttered.  It also insures that local functions are not accidentally called somewhere that they were not intended to be called.
 
-====Initializing variables====
+==== Initializing variables ====
 
 Initialize all variables when they are declared in your software.  Even if it is a trivial scalar variable, go ahead and initialize it.  Integers and floats can typically be initialized to -1 or 0, while pointers can be initialized to NULL.  This simple habit can help uncover many problems that occur when the validity of a value is not checked before it is used.  There is no guarantee what the value of a variable will be when it is created.  Picking a known initial value to start out with can prevent garbage data from being interpreted as valid information.
 
@@ -204,7 +204,7 @@ int test_control_close();
 int test_control_read();
 }}}
 
-Function and variable nameing issues specific to PVFS can be found in section \ref{sec:pvfs-naming}.
+Function and variable nameing issues specific to PVFS can be found in section [https://www.orangefs.org/trac/orangefs/wiki/PVFS%20Issues#Functionnaming PVFS Naming].
 
 === Advanced topics ===
  
@@ -229,8 +229,6 @@ int string_key(const char *key, const char *id_string)
 ==== Obscure coding practices ====
 
 By all means, try to avoid the use of obscure coding tricks when writing software as part of a group.  This especially true when there is there is an equally valid but much clearer method of accomplishing your goal.  Obscure coding practices include but are not limited to:
-
-
 
    * the : ? conditional operator
    * uneccessary goto statements
@@ -321,7 +319,7 @@ Choosing appropriate types for objects passed around in your code can be very im
    ''Guess I need an example here...''
 
 
-
+[https://www.orangefs.org/trac/orangefs/wiki/OrangeFS%20Developers%20Guide#OrangeFSDevelopmentTeamDeveloperGuidelines Back to Developer Guidelines]
 [.. Back to OrangeFS Main Page]
 
 
