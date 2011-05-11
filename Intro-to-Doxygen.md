@@ -10,6 +10,8 @@ OrangeFS project primarily uses one of these methods. See the Doxygen
 home page at <http://www.stack.nl/~dimitri/doxygen/index.html> for a
 complete description of its features and capabilities.
 
+### Documenting Code Entities
+
 The primary method for documenting code entities including functions,
 variables, structs, macros, etc. is to place a special comment
 immediately before the entity as shown here:
@@ -19,12 +21,14 @@ immediately before the entity as shown here:
      *  Skip one line, then put a detailed
      *  description that is as long as you like
      */
-    int32_t some_func (int argument_one,  /**< this is a description of an argument */
-                       int argument_two   /**< be sure to document all of the arguments */
-                       );
+    int32_t some_func ()
+    {
+    ...
+    }
 
-Note that the two asterisks are what identify a comment to doxygen, also
-note the addtional '\<' for the argument comments.
+Note that the two asterisks are what identify a comment to doxygen.
+
+#### Documenting Files
 
 The only entity that does not work this way are files. There is no way
 to put a comment "before" a file, it must go inside the file, thus we
@@ -41,6 +45,22 @@ Note that any comment that starts with /** can potentially be picked up
 by doxygen. Comments that are really just intended for someone reading
 the code should be left with a single asterisk. We normally configure
 doxygen to include the source of each function.**
+
+#### Documenting Function Arguments
+
+Function arguments are documented using an inline comment started with
+"/**\<"**
+
+    /** This is a brief (one-line) description
+     *
+     *  Skip one line, then put a detailed
+     *  description that is as long as you like
+     */
+    int32_t another_func (int argument_one,  /**< this is a description of an argument */
+                          int argument_two   /**< be sure to document all of the arguments */
+                         );
+
+### Documenting Modules
 
 The other doxygen feature we used is the ability to group entities into
 "modules." A module can be any collection of code entities that form a
