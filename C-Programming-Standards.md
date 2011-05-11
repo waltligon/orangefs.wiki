@@ -59,7 +59,7 @@ int MC_finalize(void)
 }
 }}}
 
-If you are working on the PVFS project, then you should adhere to the function comments described in section \ref{sec:pvfs-comments}.
+If you are working on the PVFS project, then you should adhere to the function comments described in section https://www.orangefs.org/trac/orangefs/wiki/PVFS%20Issues#Functioncommenting.
 
 ==== Brackets ====
 
