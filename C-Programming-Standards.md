@@ -111,6 +111,7 @@ There should be a space placed around every binary operator (including =, <, >=,
     foo=avar*somefunc(bvar,cvar*dvar+1);
 }}}
 
+If you are working on PVFS code additional guidelines are provided in [https://www.orangefs.org/trac/orangefs/wiki/PVFS%20Issues#BracketsandIndentation PVFS Brackets and Indentation].
 === Hints for writing maintainable code ===
 
 ==== General code layout ====
