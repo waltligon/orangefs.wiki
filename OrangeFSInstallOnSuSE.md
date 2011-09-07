@@ -5,7 +5,7 @@ other distributions.
 
 1\. confirm that the following packages are installed
 
-  - `kernel-devel`
+  - `gcc`
   - `kernel-syms`
   - `bison`
   - `flex`
