@@ -1,7 +1,7 @@
 There are several branches in the PVFS/OrangeFS SCM. The role and owner
 of each branch should be documented below.
 
-|| SCM Branch || owner || status || purpose ||
+|| '''SCM Branch''' || '''owner''' || '''status''' || '''purpose''' ||
 ||B2O-Merge-Test||unknown||unknown||unknown||
 ||OB-DBPF-OPEN-CACHE-REMOVE||unknown||unknown||unknown||
 ||ORANGE-BECKY-BRANCH||unknown||unknown||unknown|| ||Orange-Branch||
