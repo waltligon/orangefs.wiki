@@ -10,7 +10,7 @@ mtmoore || production || OrangeFS branch of PVFS2 ||
 ||Orange-Elaine-Branch||unknown||unknown||unknown||
 ||Orange-Elaine-Distr-Dir-Branch||unknown||unknown||unknown||
 ||Orange-\!FailOver-Becky ||unknown||unknown||unknown||
-||Orange-FailOver-small-io||unknown||unknown||unknown||
+||Orange-\!FailOver-small-io||unknown||unknown||unknown||
 ||Orange-Merge1||unknown||unknown||unknown||
 ||Orange-Migrate-Tools||unknown||unknown||unknown||
 ||Orange-mtmoore||unknown||unknown||unknown||
@@ -37,13 +37,14 @@ mtmoore || production || OrangeFS branch of PVFS2 ||
 ||lockd-branch||unknown||unknown||unknown||
 ||locking-branch||unknown||unknown||unknown|| || mtmoore-dbpf-txn||
 mtmoore || development || Implement Berkeley DB TXN support in DBPF ||
-||orange-next||unknown||unknown||unknown|| || orangefs-2-8-3-20101113 ||
-mtmoore|| production || OrangeFS 2.8.3 2010.11.13 release|| ||
-orangefs-2-8-3-2011-03-23 || mtmoore || production || Should be removed
-|| || orangefs-2-8-3-20110323 || mtmoore || production || OrangeFS 2.8.3
-2011.03.23 release || || orangefs-2-8-4 || mtmoore || production ||
-OrangeFS 2.8.4 release || || orangefs-20100920 || mtmoore
-||unknown||unknown|| ||pfsck-branch||unknown||unknown||unknown||
+|| orange-next || mtmoore || development || next major version of
+OrangeFS || || orangefs-2-8-3-20101113 || mtmoore|| production ||
+OrangeFS 2.8.3 2010.11.13 release || || orangefs-2-8-3-2011-03-23 ||
+mtmoore || production || Should be removed || || orangefs-2-8-3-20110323
+|| mtmoore || production || OrangeFS 2.8.3 2011.03.23 release || ||
+orangefs-2-8-4 || mtmoore || production || OrangeFS 2.8.4 release || ||
+orangefs-20100920 || mtmoore ||unknown||unknown||
+||pfsck-branch||unknown||unknown||unknown||
 ||posix-extensions-branch||unknown||unknown||unknown||
 ||pvfs-2-6-3||unknown||unknown||unknown||
 ||pvfs-2-6-branch||unknown||unknown||unknown||
