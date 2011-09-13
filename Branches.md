@@ -12,8 +12,8 @@ mtmoore || production || OrangeFS branch of PVFS2 ||
 ||Orange-\!FailOver-Becky ||unknown||unknown||unknown||
 ||Orange-\!FailOver-small-io||unknown||unknown||unknown||
 ||Orange-Merge1||unknown||unknown||unknown||
-||Orange-Migrate-Tools||unknown||unknown||unknown||
-||Orange-mtmoore||unknown||unknown||unknown||
+||Orange-Migrate-Tools||unknown||unknown||unknown|| || Orange-mtmoore ||
+mtmoore || development || '''REMOVE'''||
 ||WALT1||unknown||unknown||unknown||
 ||WALT2||unknown||unknown||unknown||
 ||WALT3||unknown||unknown||unknown||
