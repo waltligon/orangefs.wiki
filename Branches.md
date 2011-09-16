@@ -7,9 +7,11 @@ of each branch should be documented below.
 ||ORANGE-BECKY-BRANCH||unknown||unknown||unknown|| ||Orange-Branch||
 mtmoore || production || OrangeFS branch of PVFS2 ||
 ||Orange-Branch-metadata-backup||unknown||unknown||unknown||
-||Orange-Elaine-Branch||unknown||unknown||unknown||
-||Orange-Elaine-Distr-Dir-Branch||unknown||unknown||unknown||
-||Orange-\!FailOver-Becky ||unknown||unknown||unknown||
+||Orange-Elaine-Branch|| Elaine || merged in mainline Orange-Branch ||
+tree communications development '''REMOVE''' ||
+||Orange-Elaine-Distr-Dir-Branch|| elaine || in use || distributed
+directories development || ||Orange-\!FailOver-Becky
+||unknown||unknown||unknown||
 ||Orange-\!FailOver-small-io||unknown||unknown||unknown||
 ||Orange-Merge1||unknown||unknown||unknown||
 ||Orange-Migrate-Tools||unknown||unknown||unknown|| || Orange-mtmoore ||
