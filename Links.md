@@ -5,42 +5,42 @@
 
 ## Contribute
 
-  - Contribute
+  - <wiki:Contribute>
 
 ## Development
 
-  - C Programming Standards
-  - Compiler Flags
-  - Debugging Tools
-  - Intro to CVS
-  - Intro to Doxygen
+  - <wiki:C Programming Standards>
+  - <wiki:Compiler Flags>
+  - <wiki:Debugging Tools>
+  - <wiki:Intro to CVS>
+  - <wiki:Intro to Doxygen>
   - <wiki:MakeRelease Create OrangeFS release procedure>
   - <wiki:Branches List of Branches in SCM>
-  - OrangeFS Developers Guide
-  - PVFS Issues
+  - <wiki:OrangeFS Developers Guide>
+  - <wiki:PVFS Issues>
 
 ## Installation
 
-  - OrangeFSInstallOnSuSE
+  - <wiki:OrangeFSInstallOnSuSE Installation notes for SuSE>
 
 ## Projects
 
   - <wiki:'OrangeFS Projects' All OrangeFS projects>
-  - Access control
-  - Data mirroring - on immutable
-  - Distributed directories
-  - High performance user interface
-  - Improved fsck and related tools
-  - Improved monitoring and management tools
-  - Searchable metadata
+  - <wiki:Access control>
+  - <wiki:Data mirroring - on immutable>
+  - <wiki:Distributed directories>
+  - <wiki:High performance user interface>
+  - <wiki:Improved fsck and related tools>
+  - <wiki:Improved monitoring and management tools>
+  - <wiki:Searchable metadata>
 
 ## Usage
 
-  - ExplainBonnie
-  - ExplainFlowBuffers
-  - ExplainRootSquash
-  - ExplainTauSetup
+  - <wiki:ExplainBonnie>
+  - <wiki:ExplainFlowBuffers>
+  - <wiki:ExplainRootSquash>
+  - <wiki:ExplainTauSetup>
 
 ## Old
 
-  - GSoC2011
+  - <wiki:GSoC2011>
