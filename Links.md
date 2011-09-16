@@ -1,7 +1,7 @@
 # Wiki Pages
 
-  - See all \[wiki:RecentChanges\]
-  - See all \[wiki:TitleIndex Titles\]
+  - See all \[wiki:RecentChanges Recent Changes to Wiki Pages\]
+  - See all \[wiki:TitleIndex Pages\]
 
 ## Contribute
 
