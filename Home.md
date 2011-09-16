@@ -21,20 +21,30 @@ team. PVFS design characteristics that are common with OrangeFS include:
   - Painless Deployment
   - Research Platform
 
-See the \[<http://www.pvfs.org> PVFS Home Page\] for further details on
-these characteristics.
+### About
 
-See the \[wiki:"OrangeFS Overview"\] page for more information about the
-philosophy and development of Orange.
+  - See the \[<http://www.pvfs.org> PVFS Home Page\] for further details
+    on these characteristics.
 
-See the \[wiki:"Contribute"\] page for more information about how you
-can contribute to the development of OrangeFS.
+<!-- end list -->
 
-The \[wiki:"OrangeFS Projects"\] page has descriptions of the project
-currently under development at Clemson
+  - See the \[wiki:"OrangeFS Overview"\] page for more information about
+    the philosophy and development of Orange.
 
-The \[wiki:"OrangeFS Developers Guide"\] page has information for code
-developers.
+### Join
+
+  - See the \[wiki:"Contribute"\] page for more information about how
+    you can contribute to the development of OrangeFS.
+
+<!-- end list -->
+
+  - The \[wiki:"OrangeFS Projects"\] page has descriptions of the
+    project currently under development at Clemson
+
+<!-- end list -->
+
+  - The \[wiki:"OrangeFS Developers Guide"\] page has information for
+    code developers.
 
 This wiki is driven by Trac - to find out more about Trac, including
 documentation for the wiki, see the Trac Start Page:
