@@ -23,6 +23,13 @@
 
   - \[wiki:OrangeFSInstallOnSuSE Installation notes for SuSE\]
 
+## Other
+
+  - \[wiki:ExplainBonnie\]
+  - \[wiki:ExplainFlowBuffers\]
+  - \[wiki:ExplainRootSquash\]
+  - \[wiki:ExplainTauSetup\]
+
 ## Projects
 
   - \[wiki:'OrangeFS Projects' All OrangeFS projects\]
@@ -33,13 +40,6 @@
   - \[wiki:'Improved fsck and related tools'\]
   - \[wiki:'Improved monitoring and management tools'\]
   - \[wiki:'Searchable metadata'\]
-
-## Usage
-
-  - \[wiki:ExplainBonnie\]
-  - \[wiki:ExplainFlowBuffers\]
-  - \[wiki:ExplainRootSquash\]
-  - \[wiki:ExplainTauSetup\]
 
 ## Old
 
