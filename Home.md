@@ -48,7 +48,7 @@ team. PVFS design characteristics that are common with OrangeFS include:
 
 <!-- end list -->
 
-  - \[wiki:"Pages"\]: links to additional wiki content This wiki is
+  - \[wiki:"Wiki Pages"\]: links to additional wiki content This wiki is
     driven by Trac - to find out more about Trac, including
     documentation for the wiki, see the Trac Start Page:
     \[wiki:TracStartPage\]
