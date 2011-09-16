@@ -1,8 +1,8 @@
 ## Compiler flags
 
-Gcc is the standard c compiler used for PARL software. The general use
-of gcc is beyond the scope of this document, but there are a few
-guidelines that should be followed when building software with gcc:
+Gcc is the standard c compiler used for OrangeFS. The general use of gcc
+is beyond the scope of this document, but there are a few guidelines
+that should be followed when building software with gcc:
 
   - Always use the -Wall command line flag to gcc. This turns on most of
     the warnings that gcc is capable of generating at compile time. The
