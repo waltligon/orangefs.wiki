@@ -21,7 +21,7 @@ team. PVFS design characteristics that are common with OrangeFS include:
   - Painless Deployment
   - Research Platform
 
-### About
+<!-- end list -->
 
   - \[<http://www.pvfs.org> PVFS Home Page\]: details on characteristics
     of PVFS/OrangeFS.
@@ -31,7 +31,7 @@ team. PVFS design characteristics that are common with OrangeFS include:
   - \[wiki:"OrangeFS Overview"\]: more information about the philosophy
     and development of Orange.
 
-### Join
+<!-- end list -->
 
   - \[wiki:"Contribute"\]: information about how you can contribute to
     the development of OrangeFS.
