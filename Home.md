@@ -1,6 +1,6 @@
 # OrangeFS
 
-This is the OrangeFS Wiki
+## This is the OrangeFS Wiki
 
 Orange File System is a branch of the Parallel Virtual File System. Like
 PVFS, Orange is a parallel file system designed for use on high end
@@ -21,7 +21,7 @@ team. PVFS design characteristics that are common with OrangeFS include:
   - Painless Deployment
   - Research Platform
 
-<!-- end list -->
+## Links
 
   - \[<http://www.pvfs.org> PVFS Home Page\]: details on characteristics
     of PVFS/OrangeFS.
@@ -46,6 +46,9 @@ team. PVFS design characteristics that are common with OrangeFS include:
   - \[wiki:"OrangeFS Developers Guide"\]: information for code
     developers.
 
-This wiki is driven by Trac - to find out more about Trac, including
-documentation for the wiki, see the Trac Start Page:
-\[wiki:TracStartPage\]
+<!-- end list -->
+
+  - \[wiki:"Pages"\]: links to additional wiki content This wiki is
+    driven by Trac - to find out more about Trac, including
+    documentation for the wiki, see the Trac Start Page:
+    \[wiki:TracStartPage\]
