@@ -9,15 +9,15 @@
 
 ## Development
 
-  - <wiki:C Programming Standards>
-  - <wiki:Compiler Flags>
-  - <wiki:Debugging Tools>
-  - <wiki:Intro to CVS>
-  - <wiki:Intro to Doxygen>
+  - <wiki:'C Programming Standards'>
+  - <wiki:'Compiler Flags'>
+  - <wiki:'Debugging Tools'>
+  - <wiki:'Intro to CVS'>
+  - <wiki:'Intro to Doxygen'>
   - <wiki:MakeRelease Create OrangeFS release procedure>
   - <wiki:Branches List of Branches in SCM>
-  - <wiki:OrangeFS Developers Guide>
-  - <wiki:PVFS Issues>
+  - <wiki:'OrangeFS Developers Guide'>
+  - <wiki:'PVFS Issues'>
 
 ## Installation
 
@@ -26,13 +26,13 @@
 ## Projects
 
   - <wiki:'OrangeFS Projects' All OrangeFS projects>
-  - <wiki:Access control>
-  - <wiki:Data mirroring - on immutable>
-  - <wiki:Distributed directories>
-  - <wiki:High performance user interface>
-  - <wiki:Improved fsck and related tools>
-  - <wiki:Improved monitoring and management tools>
-  - <wiki:Searchable metadata>
+  - <wiki:'Access control>
+  - <wiki:'Data mirroring - on immutable'>
+  - <wiki:'Distributed directories'>
+  - <wiki:'High performance user interface'>
+  - <wiki:'Improved fsck and related tools'>
+  - <wiki:'Improved monitoring and management tools'>
+  - <wiki:'Searchable metadata'>
 
 ## Usage
 
