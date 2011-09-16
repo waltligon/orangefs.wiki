@@ -44,10 +44,11 @@ release || '''REMOVE''' || || orangefs-2-8-3-20110323 || mtmoore ||
 release || OrangeFS 2.8.3 2011.03.23 release || || orangefs-2-8-4 ||
 mtmoore || release || OrangeFS 2.8.4 release || || orangefs-20100920 ||
 mtmoore || release || OrangeFS 2.8.3 2010.09.20 release ||
-||pfsck-branch||unknown||unknown||unknown||
-||posix-extensions-branch||unknown||unknown||unknown|| ||pvfs-2-6-3||
-unknown || release || PVFS2 release branch || ||pvfs-2-6-branch||
-unknown || release || PVFS2 release branch ||
+||pfsck-branch||unknown||unknown||unknown|| || pnfs-merge || mtmoore ||
+development || Merge existing and add new functionality to support pNFS
+on OrangeFS || ||posix-extensions-branch||unknown||unknown||unknown||
+||pvfs-2-6-3|| unknown || release || PVFS2 release branch ||
+||pvfs-2-6-branch|| unknown || release || PVFS2 release branch ||
 ||pvfs-2-7-branch||unknown|| release || PVFS2 release branch ||
 ||pvfs-2-8-branch||unknown|| release || PVFS2 release branch ||
 ||pvfs2-1-3-1-branch||unknown|| release || PVFS2 release branch ||
