@@ -9,7 +9,7 @@ mtmoore || production || OrangeFS branch of PVFS2 ||
 ||Orange-Branch-metadata-backup||unknown||unknown||unknown||
 ||Orange-Elaine-Branch|| Elaine || merged in mainline Orange-Branch ||
 tree communications development '''REMOVE''' ||
-||Orange-Elaine-Distr-Dir-Branch|| elaine || in use || distributed
+||Orange-Elaine-Distr-Dir-Branch|| elaine || development || distributed
 directories development || ||Orange-\!FailOver-Becky
 ||unknown||unknown||unknown||
 ||Orange-\!FailOver-small-io||unknown||unknown||unknown||
