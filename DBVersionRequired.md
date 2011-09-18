@@ -34,11 +34,11 @@ location.
 
 ## OrangeFS Berkeley DB build and run-time requirements
 
-The requirements for Berkeley DB have not changed they are still:
+The requirements for Berkeley DB have not changed; they are still:
 
-  - Build system required Berkeley DB headers and libraries
+  - Build system requires Berkeley DB headers and libraries
   - Servers running the pvfs2-server process require Berkeley DB
-    libraries
+    libraries (and for the library to be in LD\_LIBRARY\_PATH)
   - Clients do not require any Berkeley DB software
 
 ## Obtaining Berkeley DB
@@ -85,3 +85,14 @@ would look like:
 
 \`./configure --prefix=/usr/local/orangefs
 --with-db=/usr/local/db4.8.30\`
+
+## Running OrangeFS with a non-standard Berkeley DB location
+
+In the environment the pvfs2-server process is launched from (the
+command line or init script) LD\_LIBRARY\_PATH will need to include the
+path to the non-standard Berkeley DB libraries. One way to achieve this
+is to set it in the script or current environment, assuming the above
+installation, with:
+
+\`export
+LD\_LIBRARY\_PATH=/usr/local/db4.8.30/lib:${LD\_LIBRARY\_PATH}\`
