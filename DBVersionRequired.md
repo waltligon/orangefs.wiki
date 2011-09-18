@@ -2,11 +2,12 @@
 
 ## Background
 
-OrangeFS support staff have identified an issue occurring with OrangeFS
-with versions of Berkeley DB prior to 4.8.30. The issue manifests itself
-in missing attribute information from files. The issues describe in
-these threads are examples of how the issue can manifest
-    iteself:
+OrangeFS support staff have identified an issue with OrangeFS when
+linked against versions of Berkeley DB prior to 4.8.30. The issue
+manifests itself in missing attribute information from files and visible
+files that's can't be removed. The issues described in these threads are
+examples of how the issue can
+    manifest:
 
   - <http://www.beowulf-underground.org/pipermail/pvfs2-users/2010-September/003186.html>
   - <http://www.beowulf-underground.org/pipermail/pvfs2-users/2011-March/003298.html>
@@ -14,7 +15,7 @@ these threads are examples of how the issue can manifest
 ## Configuration Warning
 
 As of version 2.8.5 OrangeFS will warn about Berkeley DB versions prior
-to 4.8.30. Of course the warning can be ignored but may lead to the
+to 4.8.30. Of course the warning can be ignored but that may lead to the
 issues described. It is highly recommend for production OrangeFS file
 systems to use version 4.8.30 of Berkeley DB.
 
@@ -24,9 +25,9 @@ Many OS distributions do not come with version 4.8.30 of Berkeley DB.
 
 Determining the installed version of Berkeley DB varies based on package
 manager however your distributions equivalent of \`yum info db4\` should
-provide the version. If db4 utilties are installed (e.g. there is a
+provide the version. If db4 utilties are installed (there is a
 \`db\_stat\` executable in your path) the version can also be determined
-with \`db\_stat -V\`
+with \`db\_stat -V\`.
 
 Although requirements are different for all sites, the easiest
 work-around is to install a copy of Berkeley DB 4.8.30 in a non-standard
