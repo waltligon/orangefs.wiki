@@ -31,7 +31,7 @@ orangefs-\<major\>-\<minor\>-\<sub\>''
     and/or ''PVFS2\_VERSION\_SUB'' as needed
   - Un-commenting ''PVFS2\_VERSION\_RELEASE'' and setting it to the
     appropriate value (e.g. ''PVFS2\_VERSION\_RELEASE=orangefs-2.8.4'')
-  - Change ''PVFS2\_VERSION'' to end in ''PVFS2\_VERSION\_RELEASE''
+  - Change ''PVFS2\_VERSION'' to end at ''PVFS2\_VERSION\_RELEASE''
     instead of ''PVFS2\_VERSION\_PRE'' (e.g.
     ''PVFS2\_VERSION=$PVFS2\_VERSION\_MAJOR.$PVFS2\_VERSION\_MINOR.$PVFS2\_VERSION\_SUB-$PVFS2\_VERSION\_RELEASE'')
   - Run ''./prepare'' from the working copy.
