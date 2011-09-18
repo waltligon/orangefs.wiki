@@ -67,12 +67,9 @@ provided with your distribution. It is intended as a stand-alone version
 of Berkeley DB that provides the needed functionality for use with
 OrangeFS.
 
-  - \`tar -xzf db-4.8.30.tar.gz\`
-  - \`cd db-4.8.30\`
-  - \`cd build\_unix\`
-  - \`../dist/configure --prefix=/usr/local/db4.8.30\`
-  - \`make\`
-  - \`sudo make install\`
+1\. \`tar -xzf db-4.8.30.tar.gz\` 2. \`cd db-4.8.30\` 3. \`cd
+build\_unix\` 4. \`../dist/configure --prefix=/usr/local/db4.8.30\` 5.
+\`make\` 6. \`sudo make install\`
 
 Again, verify these steps are what you want to do before executing them.
 They are an example only.
