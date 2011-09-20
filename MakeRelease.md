@@ -61,12 +61,15 @@ sure on the minimum acceptable version.
   - Create tarball using ''tar --exclude-from=exclude-files -czvf
     orangefs-\<major\>-\<minor\>-\<sub\>.tar.gz orangefs'' (e.g. ''tar
     --exclude-from=exclude-files -czf orangefs-2.8.4.tar.gz orangefs'')
-    4, '''Move tarball to FTP/website'''
+  - Create zip (for Windows) using ''zip --exclude \\\*CVS\\\* --exclude
+    \\\*.cvsignore -r orangefs-2.8.5.zip orangefs'' 4, '''Move tarball
+    to FTP/website'''
   - Prerequisites
   - Account on PARL with write access
   - Steps
   - Copy tarball from last step to /var/ftp/pub/pvfs2/ on PARL ftp
     server
+  - Copy zip from last step to /var/ftp/pub/pvfs2/ on PARL ftp server
   - On PARL web server update /web/orangefs/download/download.php to
     point to the version of the tarball copied in last step
   - On PARL web server update /web/orangefs/header.php to specify the
