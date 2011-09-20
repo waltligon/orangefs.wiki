@@ -55,10 +55,20 @@ sure on the minimum acceptable version.
   - Change into the working copy of the branch in the directory above
     pvfs2/
   - Rename pvfs2 to orangefs
-  - Create tarball using ''tar --exclude=CVS -czvf
+  - Create exclude from file with contents, one per line, of:
+  - .cvsignore
+  - CVS
+  - dokan
+  - install-windows
+  - ldap-windows
+  - openssl-windows
+  - src/client/windows
+  - projects
+  - include/windows
+  - Create tarball using ''tar --exclude-from=exclude-files -czvf
     orangefs-\<major\>-\<minor\>-\<sub\>.tar.gz orangefs'' (e.g. ''tar
-    --exclude=CVS -czf orangefs-2.8.4.tar.gz orangefs'') 4, '''Move
-    tarball to FTP/website'''
+    --exclude-from=exclude-files -czf orangefs-2.8.4.tar.gz orangefs'')
+    4, '''Move tarball to FTP/website'''
   - Prerequisites
   - Account on PARL with write access
   - Steps
