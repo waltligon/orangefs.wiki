@@ -26,6 +26,7 @@ documentation.
   - \[wiki:"Log users accessing each server"\]
   - \[wiki:"Support for remove and list extended attributes"\]
   - \[wiki:"Shared client cache - D, N, and/or A"\]
+  - \[wiki:"aio/lio for direct interface"\]
 
 ## Project Ideas
 
@@ -42,3 +43,5 @@ discussion on any of these projects.
   - \[wiki:"Async delete"\]
   - \[wiki:"Improved monitoring and management tools"\]
   - \[wiki:"Server request to manage deleting open files"\]
+  - \[wiki:"Restore multi-lookup in security enhanced code"\]
+  - \[wiki:"Subfiles"\]
