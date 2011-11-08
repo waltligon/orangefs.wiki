@@ -42,3 +42,4 @@ discussion on any of these projects.
   - \[wiki:"Async delete"\]
   - \[wiki:"Improved monitoring and management tools" Improved
     Monitoring Tools\]
+  - \[wiki:"Server request to manage deleting open files"\]
