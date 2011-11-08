@@ -40,6 +40,5 @@ discussion on any of these projects.
   - \[wiki:"Real-time logging for debugging"\]
   - \[wiki:"Develop complete set of file utilities"\]
   - \[wiki:"Async delete"\]
-  - \[wiki:"Improved monitoring and management tools" Improved
-    Monitoring Tools\]
+  - \[wiki:"Improved monitoring and management tools"\]
   - \[wiki:"Server request to manage deleting open files"\]
