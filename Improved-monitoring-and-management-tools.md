@@ -1,4 +1,4 @@
-# Improved Monitoring Tools
+# Improved Monitoring and Management Tools
 
 ## Monitoring
 
@@ -7,3 +7,5 @@
     with a variety of standard tools
   - Need to be able to monitor by user - want to see which users are
     currently issuing requests, how many requests, what data volume
+
+## Improved Management Tools
