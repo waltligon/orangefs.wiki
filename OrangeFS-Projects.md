@@ -23,6 +23,9 @@ documentation.
   - \[wiki:"Searchable metadata"\]
   - \[wiki:"Distributed server-supported data indexing"\]
   - \[wiki:"High performance user interface"\]
+  - \[wiki:"Log users accessing each server"\]
+  - \[wiki:"Support for remove and list extended attributes"\]
+  - \[wiki:"Shared client cache - D, N, and/or A"\]
 
 ## Project Ideas
 
@@ -35,10 +38,7 @@ discussion on any of these projects.
   - \[wiki:"Improved encode/decode routines"\]
   - \[wiki:"Improved fsck and related tools"\]
   - \[wiki:"Real-time logging for debugging"\]
-  - \[wiki:"Log users accessing each server"\]
   - \[wiki:"Develop complete set of file utilities"\]
-  - \[wiki:"Support for remove and list extended attributes"\]
-  - \[wiki:"Shared client cache - D, N, and/or A"\]
   - \[wiki:"Async delete"\]
   - \[wiki:"Improved monitoring and management tools" Improved
     Monitoring Tools\]
