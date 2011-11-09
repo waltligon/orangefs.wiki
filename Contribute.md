@@ -23,10 +23,10 @@ You can also access the source code via CVS:
 OrangeFS is currently maintained in the \`Orange-Branch\` revision in
 CVS.
 
-\[wiki:"WikiStart" Back to OrangeFS page\]
-
 ### How to Contribute
 
 Patches and questions regarding OrangeFS can be directed to the
 PVFS2-Developers list. You can subscribe to that list at
 <http://beowulf-underground.org/mailman/listinfo/pvfs2-developers>
+
+\[wiki:"WikiStart" Back to OrangeFS page\]
