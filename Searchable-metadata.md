@@ -22,3 +22,5 @@ searches filesystem metadata without an explicit path and associated
 permissions. We believe the distributed nature of Orangefs' metadata is
 an excellent architecture to provide the desired metadata search
 functionality while keeping resource costs to a reasonable level.
+
+\[wiki:"OrangeFS Projects" Back to OrangeFS projects page\]
