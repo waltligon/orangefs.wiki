@@ -62,7 +62,7 @@ src/client/usrint and currently consists of the following files:
     through PVFS
   - filetable-util.c - implements user space file descriptor and stream
     functions
-  - iocommon.c - implememnts IO operations using PVFS sysint calls -
+  - iocommon.c - implements IO operations using PVFS sysint calls -
     supports both Posix and MPI-IO
 
 In addition there is an MPI-IO implementation that can be used with
