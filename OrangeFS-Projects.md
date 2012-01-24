@@ -36,14 +36,28 @@ may serve as a basis for graduate student research, summer intern
 projects and future efforts of the OrangeFS development team. We invite
 discussion on any of these projects.
 
-  - \[wiki:"Improved encode/decode routines"\]
+Features and Performance
+
   - \[wiki:"Improved fsck and related tools"\]
-  - \[wiki:"Real-time logging for debugging"\]
   - \[wiki:"Develop complete set of file utilities"\]
   - \[wiki:"Async delete"\]
   - \[wiki:"Improved monitoring and management tools"\]
-  - \[wiki:"Server request to manage deleting open files"\]
+  - \[wiki:"Atomic operations on attributes"\]
+  - \[wiki:"Server request to manage deleting open files (depends on
+    atomic ops)"\]
+  - \[wiki:"Hard link support (depends on atomic ops)"\]
   - \[wiki:"Restore multi-lookup in security enhanced code"\]
   - \[wiki:"Subfiles"\]
+  - \[wiki:"Directory Level Quotas"\]
+  - \[wiki:"Add support for sticky bit"\]
+  - \[wiki:"Enhanced mmap support"\]
+
+Code Improvement
+
+  - \[wiki:"Memory management framework (gFramework)"\]
+  - \[wiki:"Improved encode/decode routines"\]
+  - \[wiki:"Remove asserts/add error handling"\]
+  - \[wiki:"Real-time logging for debugging"\]
+  - \[wiki:"Improved threading (BMI, metaops, client)\]
 
 \[wiki:"WikiStart" Back to OrangeFS page\]
