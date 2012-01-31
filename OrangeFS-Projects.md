@@ -43,9 +43,8 @@ Features and Performance
   - \[wiki:"Async delete"\]
   - \[wiki:"Improved monitoring and management tools"\]
   - \[wiki:"Atomic operations on attributes"\]
-  - \[wiki:"Server request to manage deleting open files (depends on
-    atomic ops)"\]
-  - \[wiki:"Hard link support (depends on atomic ops)"\]
+  - \[wiki:"Server request to manage deleting open files"\]
+  - \[wiki:"Hard link support"\]
   - \[wiki:"Restore multi-lookup in security enhanced code"\]
   - \[wiki:"Subfiles"\]
   - \[wiki:"Directory Level Quotas"\]
