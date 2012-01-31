@@ -14,6 +14,8 @@
     This is one solution to the "delete while in use" problem. This can
     also be used to remove old copies. Presupposes that we aren't
     leaving valid data orphans - thus orphaned objects are deletable.
+  - Lazy quota checking - add up quota data while scanning FS - probably
+    a directory quota approach rather than user.
 
 ## Other Mgmt Tools
 
