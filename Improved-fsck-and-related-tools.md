@@ -10,6 +10,10 @@
   - replicated data
   - sysop tools for difficult FS repairs - some available from cmd line,
     but better tools are needed
+  - Scrubbing - allow objects to become orphaned and then removed later.
+    This is one solution to the "delete while in use" problem. This can
+    also be used to remove old copies. Presupposes that we aren't
+    leaving valid data orphans - thus orphaned objects are deletable.
 
 ## Other Mgmt Tools
 
