@@ -55,6 +55,7 @@ Code Improvement
 
   - \[wiki:"Memory management framework (gFramework)"\]
   - \[wiki:"Improved encode/decode routines"\]
+  - \[wiki:"Protocol Definition Language"\]
   - \[wiki:"Remove asserts/add error handling"\]
   - \[wiki:"Real-time logging for debugging"\]
   - \[wiki:"Improved threading (BMI, metaops, client)\]
