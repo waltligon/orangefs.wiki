@@ -50,23 +50,23 @@ response buffers, etc.
 
 And example of code in this macro language might appear as follows:
 
-protocol { /\* start of protocol \*/ version 4.2 /\* this is the minimum
-acceptable version number. specifications below this are ignored, above
-generate code for back-compatibility \*/
-
-request my\_request (14) { /\* text name of request and number \*/
-int32t a; int64t b; /\* these will probably be reordered, putting all
-64s first, all 32's next and so on, and finally pads if needed \*/
-PVFS\_offset c array 20 /\* maximum of 20 of these \*/ } response {
-int32t d; int32t e version 4.3; /\* this was added in version 4.3 if a
-server receives a v4.2 request it won't send this back \*/ };
-
-request my\_other\_request (15) { PVFS\_handle h; /\* this may be a
-struct that isn't a request, but is used elsewhere in the code. maybe
-defined here or not - need a way to handle \*/ }; /\* this request has
-no arguments in the response \*/
-
-}; /\* end of protocol \*/
+    protocol {                   /* start of protocol */
+       version 4.2 /* this is the minimum acceptable version number.  specifications below this are ignored, above generate code for back-compatibility */
+       
+       request my_request (14) { /* text name of request and number */
+          int32t a;
+          int64t b;              /* these will probably be reordered, putting all 64s first, all 32's next and so on, and finally pads if needed */
+          PVFS_offset c array 20 /* maximum of 20 of these */
+       } response {
+          int32t d;
+          int32t e version 4.3;  /* this was added in version 4.3 if a server receives a v4.2 request it won't send this back */
+       };
+    
+       request my_other_request (15) {
+          PVFS_handle h;         /* this may be a struct that isn't a request, but is used elsewhere in the code.  maybe defined here or not - need a way to handle */
+       };                        /* this request has no arguments in the response */
+    
+    };                           /* end of protocol */
 
 Probably a tricky issue is struct types used in the code proper but also
 used in the protocol. Currently we define the encode and decode
@@ -77,7 +77,12 @@ be included here) or potentially even defined in regular .h files and
 assume they are all passed through the macro pre-processor to generate
 the needed code. For example, a struct define might look as follows:
 
-protocol { struct some\_struct { int32t a; int32t b array 10; }; };
+    protocol {
+       struct some_struct {
+          int32t a;
+          int32t b array 10;
+       };
+    };
 
 The macro compiler can compile multiple protocol section with C code
 both before and after (and in-between). Struct definitions can exist in
