@@ -53,7 +53,7 @@ And example of code in this macro language might appear as follows:
     protocol {                   /* start of protocol */
        version 4.3 min 4.2;      /* this is version 4.3 the minimum acceptable version number is 4.2.  specifications below 4.2 are ignored, above 4.2 generate code for back-compatibility, above 4.3 are error */
        
-       header {                  /* these fields are in all of the requests/responses */
+       header {                  /* these fields are in all of the requests/responses.  only one of these allowed */
           int32t request_num;
        } response {
           int32t errno;   
