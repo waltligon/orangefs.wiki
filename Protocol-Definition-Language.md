@@ -53,6 +53,12 @@ And example of code in this macro language might appear as follows:
     protocol {                   /* start of protocol */
        version 4.3 min 4.2;      /* this is version 4.3 the minimum acceptable version number is 4.2.  specifications below 4.2 are ignored, above 4.2 generate code for back-compatibility, above 4.3 are error */
        
+       header {                  /* these fields are in all of the requests/responses */
+          int32t request_num;
+       } response {
+          int32t errno;   
+       };
+    
        request my_request (14) { /* text name of request and number */
           int32t a;
           int64t b;              /* these will probably be reordered, putting all 64s first, all 32's next and so on, and finally pads if needed */
