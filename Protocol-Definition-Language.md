@@ -56,13 +56,15 @@ And example of code in this macro language might appear as follows:
        request my_request (14) { /* text name of request and number */
           int32t a;
           int64t b;              /* these will probably be reordered, putting all 64s first, all 32's next and so on, and finally pads if needed */
-          PVFS_offset c array 20 /* maximum of 20 of these */
+          PVFS_offset c array 20;/* maximum of 20 of these */
        } response {
           int32t d;
           int32t e version 4.3;  /* this was added in version 4.3 if a server receives a v4.2 request it won't send this back */
        };
     
        request my_other_request (15) {
+          int64t f;              /* this is assumed to be version 4.2 or before */
+          int64t g version 4.0;  /* this version number is ignored because it is < 4.2 */
           PVFS_handle h;         /* this may be a struct that isn't a request, but is used elsewhere in the code.  maybe defined here or not - need a way to handle */
        };                        /* this request has no arguments in the response */
     
