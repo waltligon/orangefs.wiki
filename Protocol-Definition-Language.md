@@ -1,4 +1,4 @@
-This project includes and subsumes this older one" \[wiki:"Improved
+This project includes and subsumes this older one: \[wiki:"Improved
 encode/decode routines"\]
 
 This project is to find an utilize or develop a protocol definition
@@ -22,13 +22,13 @@ using a newer minor number. Major number mis-matches are assumed to be
 incompatible. There is no mechanism to tie these to specific protocol
 changes or to allow a broader range of compatibility.
 
-Examples of similar systems to investigate are Google Protocol Buffers
-\[<http://code.google.com/apis/protocolbuffers/docs/overview.html>\] and
-rpcgen. While these are good examples, it is not likely they will be
-directly spplicable to PVFS. Google protocol buffers are for use with
-C++, Java, and Python, while PVFS is in C. Rpcgen uses XDR as an
-encoding, which is very similar to what is used in PVFS, but not
-identical.
+Examples of similar systems to investigate are
+\[<http://code.google.com/apis/protocolbuffers/docs/overview.html>
+Google Protocol Buffers\] and rpcgen. While these are good examples, it
+is not likely they will be directly spplicable to PVFS. Google protocol
+buffers are for use with C++, Java, and Python, while PVFS is in C.
+Rpcgen uses XDR as an encoding, which is very similar to what is used in
+PVFS, but not identical.
 
 What we would like is to develop a simple C-like macro language that can
 be compiled into C code and compiled along with the client and server
@@ -86,3 +86,5 @@ protocol compiler can generate macros for assigning values to fields,
 especially arrays. THese declarations would both be used to generate the
 regular struct definitions and definitions needed for protocol
 processing such as encode and decode functions.
+
+\[wiki:"OrangeFS Projects" Back to OrangeFS projects page\]
