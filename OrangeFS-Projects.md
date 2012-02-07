@@ -38,17 +38,40 @@ discussion on any of these projects.
 
 Features and Performance
 
-  - \[wiki:"Improved fsck and related tools"\]
-  - \[wiki:"Develop complete set of file utilities"\]
-  - \[wiki:"Async delete"\]
-  - \[wiki:"Improved monitoring and management tools"\]
   - \[wiki:"Atomic operations on attributes"\]
-  - \[wiki:"Server request to manage deleting open files"\]
-  - \[wiki:"Hard link support"\]
+  - Plug-ins
+  - State Machine Plug-ins
+  - Event Plug-ins (ex. add metadata attr on file create -- md5 hash for
+    S3)
+
+<!-- end list -->
+
+  - Background Tasks
+  - \[wiki:"Directory Level Quotas"\]
+  - Delete Issues
+  - \[wiki:"Improved fsck and related tools"\]
+  - \[wiki:"Async delete"\] - requires Atomic Ops
+  - \[wiki:"Hard link support" -req atomic\]
+  - \[wiki:"Server request to manage deleting open files"\] -req atomic
+
+<!-- end list -->
+
+  - \[wiki:"Improved monitoring and management tools"\]
+
+<!-- end list -->
+
+  - \[wiki:"Develop complete set of file utilities"\]
   - \[wiki:"Restore multi-lookup in security enhanced code"\]
   - \[wiki:"Subfiles"\]
-  - \[wiki:"Directory Level Quotas"\]
+
+<!-- end list -->
+
+  - Permissions
   - \[wiki:"Add support for sticky bit"\]
+  - \[wiki:"Test and improve ACL support"\]
+
+<!-- end list -->
+
   - \[wiki:"Enhanced mmap support"\]
 
 Code Improvement
