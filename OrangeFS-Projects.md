@@ -41,8 +41,8 @@ Features and Performance
   - \[wiki:"Atomic operations on attributes"\]
   - Plug-ins
   - State Machine Plug-ins
-  - Event Plug-ins (ex. add metadata attr on file create -- md5 hash for
-    S3)
+  - Event Plug-ins
+  - Audit, MD5 Hash on File create, counters
 
 <!-- end list -->
 
