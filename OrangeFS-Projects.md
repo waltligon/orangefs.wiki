@@ -51,7 +51,7 @@ Features and Performance
   - Delete Issues
   - \[wiki:"Improved fsck and related tools"\]
   - \[wiki:"Async delete"\] - requires Atomic Ops
-  - \[wiki:"Hard link support" -req atomic\]
+  - \[wiki:"Hard link support"\] -req atomic
   - \[wiki:"Server request to manage deleting open files"\] -req atomic
 
 <!-- end list -->
