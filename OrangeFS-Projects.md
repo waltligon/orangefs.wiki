@@ -73,6 +73,7 @@ Features and Performance
 <!-- end list -->
 
   - \[wiki:"Enhanced mmap support"\]
+  - \[wiki:"Add default layout to configuration and directories"\]
 
 Code Improvement
 
