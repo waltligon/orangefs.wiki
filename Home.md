@@ -39,7 +39,7 @@ team. PVFS design characteristics that are common with OrangeFS include:
 <!-- end list -->
 
   - \[wiki:"OrangeFS Projects"\]: descriptions of the project currently
-    under development at Clemson
+    under development at Clemson.
 
 <!-- end list -->
 
@@ -48,7 +48,12 @@ team. PVFS design characteristics that are common with OrangeFS include:
 
 <!-- end list -->
 
-  - \[wiki:Links "Wiki Pages"\]: organized links to wiki pages
+  - \[wiki:"OrangeFS Programmers Guide"\]: information for users writing
+    programs that use OrangeFS.
+
+<!-- end list -->
+
+  - \[wiki:Links "Wiki Pages"\]: organized links to wiki pages.
 
 This wiki is driven by Trac - to find out more about Trac, including
 documentation for the wiki, see the Trac Start Page:
