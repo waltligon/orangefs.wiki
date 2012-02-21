@@ -30,7 +30,7 @@ The following are distributions that are provided with OrangeFS:
     variable strip size.
   - Parameter "strips" - string specifies number of bytes per block for
     each datafile.
-  - Example "0:25K 1:128K 2:64K 3:128K"
+  - Example "0:25K; 1:128K; 2:64K; 3:128K;"
 
 Distributions can be selected as a default in the configuration file. If
 no distribution is specified the default is simple\_stripe.
@@ -38,7 +38,7 @@ no distribution is specified the default is simple\_stripe.
     <Distribution>
        <NAME> simple_stripe
        <PARAMETER> strip_size
-       <VALUE> 128K
+       <VALUE> 65536
     </Distribution>
 
 Distributions can also be specified with creating a new file via the
