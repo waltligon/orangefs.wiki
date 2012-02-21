@@ -55,4 +55,5 @@ first be created before the call as follows:
                          new_dist, &resp_create, NULL, hints);
 ```
 
-\[wiki:"" "Return to OrangeFS Home Page"\]
+\[wiki:"OrangeFS Programmers Guide" "Return to OrangeFS Programmers
+Guide"\]
