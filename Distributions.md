@@ -32,14 +32,30 @@ The following are distributions that are provided with OrangeFS:
     each datafile.
   - Example "0:25K; 1:128K; 2:64K; 3:128K;"
 
-Distributions can be selected as a default in the configuration file. If
-no distribution is specified the default is simple\_stripe.
+Distributions can be specified as a default in the configuration file.
+If no distribution is specified the default is simple\_stripe.
 
     <Distribution>
        <NAME> simple_stripe
        <PARAMETER> strip_size
        <VALUE> 65536
     </Distribution>
+
+Default Distributions can also be set on a directory causing all new
+files under it to use the new distribution. A create can still override
+the distribution, but if none is given the directory default will
+override the configuration default. This is accomplished by setting two
+extended attributes on the desired directory as
+    shown:
+
+    prompt# setfattr -n "user.pvfs2.dist_name" -v "simple_stripe" /mnt/pvfs2/directory
+    prompt# setfattr -n "user.pvfs2.dist_params" -v "strip_size:4096" /mnt/pvfs2/directory
+
+You can specify more than one "parameter:value" pair by separating them
+with commas. You can also specify the number of datafiles to stripe
+across:
+
+    prompt# setfattr -n "user.pvfs2.num_dfiles" -v "16" /mnt/pvfs2/directory
 
 Distributions can also be specified with creating a new file via the
 system interface PVFS\_sys\_create function call. A distribution must
