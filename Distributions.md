@@ -1,4 +1,4 @@
-# Disstributions
+# Distributions and Layouts
 
 Distributions are algorithms that determine how a logical file which is
 a sequence of bytes is mapped to multiple datafile objects on the
@@ -72,6 +72,35 @@ first be created before the call as follows:
    ret = PVFS_sys_create(entry_name, parent_ref, attr, credentials,
                          new_dist, &resp_create, NULL, hints);
 ```
+
+## Layouts
+
+A related concept on OrangeFS is layouts. A layout is the ordered set of
+servers that hold datafiles for a given file. There are several layouts
+provided by OrangeFS:
+
+  - PVFS\_SYS\_LAYOUT\_NONE
+  - servers are selected in the order listed in the configuration
+    starting with the first one
+  - PVFS\_SYS\_LAYOUT\_ROUND\_ROBIN
+  - servers are selected in the order listed in the configuration
+    starting with a random one
+  - PVFS\_SYS\_LAYOUT\_RANDOM
+  - servers are selected in random order but no server is used twice
+  - PVFS\_SYS\_LAYOUT\_LIST
+  - servers are selected in the order provided as a list
+
+Layouts can be provided to PVFS\_sys\_create call.
+
+``` 
+   PVFS_sys_layout new_layout;
+
+   new_layout.algorithm = PVFS_SYS_LAYOUT_RANDOM;
+   ret = PVFS_sys_create(entry_name, parent_ref, attr, credentials,
+                         dist, &resp_create, &new_layout, hints);
+```
+
+Otherwise the default layout is PVFS\_SYS\_LAYOUT\_ROUND\_ROBIN.
 
 \[wiki:"OrangeFS Programmers Guide" "Return to OrangeFS Programmers
 Guide"\]
