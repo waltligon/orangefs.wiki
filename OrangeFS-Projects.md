@@ -74,6 +74,9 @@ Features and Performance
 
   - \[wiki:"Enhanced mmap support"\]
   - \[wiki:"Add default layout to configuration and directories"\]
+  - \[wiki:"java client/interface"\] for easy integration with Hadoop MR
+  - \[wiki:"Node.JS shim for Client"\] for easy server side javascript
+    integration
 
 Code Improvement
 
