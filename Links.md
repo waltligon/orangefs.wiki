@@ -29,6 +29,7 @@
 
   - \[wiki:ExplainBonnie\]
   - \[wiki:ExplainFlowBuffers\]
+  - \[wiki:ExplainPVFS2RemoveObject\]
   - \[wiki:ExplainRootSquash\]
   - \[wiki:ExplainTauSetup\]
 
