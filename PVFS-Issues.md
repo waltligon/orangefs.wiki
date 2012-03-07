@@ -162,6 +162,30 @@ Examples of how to use Gossip can be found in the `gossip/examples`
 directory of the Gossip source code. This code can be found in the
 `pvfs2/src/common/gossip` directory within the PVFS 2 source tree.
 
+Similarly, run-time client debugging information can be gathered by
+using environment variables before running the client application. The
+default client logging method is to set the variable PVFS2\_DEBUGMASK to
+values such as \`\`client,network''. Many of the supported client
+debugging masks overlap the server masks that can be verified using
+pvfs2-set-debugmask. By default, setting PVFS2\_DEBUGMASK emits
+debugging information to stderr, often intermixed with the client
+program output. If you'd like to redirect client debugging to a file,
+set the PVFS2\_DEBUGFILE environment variable to a valid file name. This
+causes all debug information specified by the PVFS2\_DEBUGMASK to be
+stored in the file specified, no longer intermixing the output with the
+client program. The file specified in the PVFS2\_DEBUGFILE environment
+variable will be appended if it already exists. Another influential
+environment variable that can be used to trigger kmod logging messages
+is PVFS2\_KMODMASK. By setting values of this variable to \`\`file,
+inode'' prior to starting pvfs2-client-core daemon, verbose kmod
+subsystem error diagnostics are written to the system ring buffer and
+eventually to the kernel logs. One could also set the kmod diagnostic
+level when the kernel module is loaded like so, insmod pvfs2.ko
+module\_parm\_debug\_mask=\<diagnostic level\>. The diagnostic level
+will be a bitwise OR of values specified in pvfs2-debug.h. For more
+information on setting the kernel or client debug mask, see
+doc/pvfs2-logging.txt in the PVFS source tree.
+
 ### Suggested error handling
 
 #### Traditional application error handling with errno
