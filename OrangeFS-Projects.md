@@ -85,5 +85,6 @@ Code Improvement
   - \[wiki:"Remove asserts/add error handling"\]
   - \[wiki:"Real-time logging for debugging"\]
   - \[wiki:"Improved threading (BMI, metaops, client)\]
+  - Add ability to fork clients - use pthread\_atfork()
 
 \[wiki:"WikiStart" Back to OrangeFS page\]
