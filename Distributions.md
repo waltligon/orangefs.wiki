@@ -102,5 +102,21 @@ Layouts can be provided to PVFS\_sys\_create call.
 
 Otherwise the default layout is PVFS\_SYS\_LAYOUT\_ROUND\_ROBIN.
 
+Distributions and Layouts can be set for a new file through the
+PVFS\_hint parameter to pvfs\_open and its variants. Hints are
+constructed using PVFS\_add\_hint and specifying the hint type
+PVFS\_HINT\_DISTRIBUTION\_NAME or PVFS\_HINT\_LAYOUT\_NAME and
+specifying the desired value:
+
+``` 
+    int fd;
+    PVFS_hint myhint = NULL;
+    int layout = PVFS_SYS_LAYOUT_RANDOM;
+
+    PVFS_hint_add(&myhint, PVFS_HINT_LAYOUT_NAME, sizeof(layout), &layout);
+
+    fd = pvfs_open( PVFS_PATH "testfile", O_CREAT|O_RDWR|O_TRUNC|O_HINTS, 0644, myhint);
+```
+
 \[wiki:"OrangeFS Programmers Guide" "Return to OrangeFS Programmers
 Guide"\]
