@@ -61,6 +61,12 @@ Features and Performance
 <!-- end list -->
 
   - \[wiki:"Develop complete set of file utilities"\]
+  - \[wiki:"Modify cp and any related commands to keep attributes with a
+    file"\]
+  - \[wiki:"Modify tar to improve performance - readdirplus?,
+    rd/wr/create problem"\]
+  - \[wiki:"Modify ls to use readdirplus, default unsorted - other
+    improvements?"\]
   - \[wiki:"Restore multi-lookup in security enhanced code"\]
   - \[wiki:"Subfiles"\]
 
