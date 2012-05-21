@@ -6,5 +6,11 @@ viewed as an index into the parent file or as a dynamic concatenation of
 several files. Allows a dynamic insert of data - data literally inserted
 into a file by appending it to a subfile.
 
-Steps: 1) fixed position layout/distribution changes 2) dynamic
-positions 3) subfile indexing 4) enabling interfaces
+Steps:
+
+  - fixed position layout/distribution changes
+  - dynamic positions
+  - subfile indexing
+  - enabling interfaces
+
+\[wiki:"OrangeFS Projects" Back to OrangeFS projects page\]
