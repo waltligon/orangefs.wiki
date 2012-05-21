@@ -88,6 +88,17 @@ Features and Performance
   - \[wiki:"Node.JS shim for Client"\] for easy server side javascript
     integration
 
+<!-- end list -->
+
+  - \[wiki:"Direct byte-stream implementation"\]
+  - \[wiki:"Stuffed file implementation"\]
+  - \[wiki:"Client side flash"\]
+
+<!-- end list -->
+
+  - \[wiki:"Provenance"\]
+  - \[wiki:"Attribute based search"\]
+
 Code Improvement
 
   - \[wiki:"Memory management framework (gFramework)"\]
