@@ -34,5 +34,9 @@
     with a variety of standard tools
   - Need to be able to monitor by user - want to see which users are
     currently issuing requests, how many requests, what data volume
+  - Instrument client to gather round trip request time
+  - Measure caches hit rate (acache, ncache, sidcache, ucache)
+  - develop automated system for adjusting timeouts, etc. based on
+    traffic to optimize
 
 \[wiki:"OrangeFS Projects" Back to OrangeFS projects page\]
