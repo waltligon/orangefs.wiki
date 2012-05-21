@@ -39,6 +39,7 @@ discussion on any of these projects.
 Features and Performance
 
   - \[wiki:"Atomic operations on attributes"\]
+  - \[wiki:"Gather/Scatter Broadcast/Reduce"\]
   - Plug-ins
   - State Machine Plug-ins
   - Event Plug-ins
