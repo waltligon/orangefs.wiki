@@ -68,6 +68,9 @@ Features and Performance
     rd/wr/create problem"\]
   - \[wiki:"Modify ls to use readdirplus, default unsorted - other
     improvements?"\]
+  - \[wiki:"File Views"\]
+  - \[wiki:"readdirplus"\]
+  - \[wiki:"tunable ucache"\]
   - \[wiki:"Restore multi-lookup in security enhanced code"\]
   - \[wiki:"Subfiles"\]
 
