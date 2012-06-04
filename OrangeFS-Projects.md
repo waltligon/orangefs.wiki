@@ -106,7 +106,7 @@ Code Improvement
   - \[wiki:"Remove asserts/add error handling"\]
   - \[wiki:"Real-time logging for debugging"\]
   - \[wiki:"Improved threading (BMI, metaops, client)\]
-  - Add ability to fork clients - use pthread\_atfork()
+  - \[wiki:"Add ability to fork clients"\] - use pthread\_atfork()
   - \[wiki:"Compare readdirplus's way of gathering data size information
     against tree logic. Modify readdirplus, if tree logic is faster"\]
 
