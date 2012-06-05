@@ -1,5 +1,5 @@
-Take set of files and scatter across nodes, gather files from nodes
-broadcase files to nodes reduce files from nodes
+Take set of files and scatter across nodes, gather files from nodes,
+broadcast files to nodes, reduce files from nodes
 
 file tool versions, cross platform, takes node list from scheduler
 
