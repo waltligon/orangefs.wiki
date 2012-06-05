@@ -14,3 +14,5 @@ locks to control concurrent access. This would probably require setting
 up some kind of shared memory region where the descriptors are shared.
 Potentially PVFS could provide a different semantic, but that would be a
 problem with some applications.
+
+\[wiki:"OrangeFS Projects" Back to OrangeFS projects page\]
