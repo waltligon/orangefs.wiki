@@ -20,6 +20,17 @@
   - offline for big problems
   - back pointers to check metadata structure or reassemble when broken
 
+### Management Tools
+
+  - add magic to data storage area to verify correct
+  - modify ping to check this
+  - tool to initialize data storage area independent of metadata area
+  - tool to initialize metadata area independent of data storage area
+  - tool to view/modify preallocated handles
+  - home side - what handles are allocated
+  - remote side - what handles are preallocated
+  - tool to check for duplicate handles
+
 ### Scrubbing
 
   - remove things marked for deletion
