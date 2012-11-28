@@ -43,6 +43,7 @@
   - \[wiki:'Improved fsck and related tools'\]
   - \[wiki:'Improved monitoring and management tools'\]
   - \[wiki:'Searchable metadata'\]
+  - \[wiki:'Security'\]
 
 ## Old
 
