@@ -7,11 +7,13 @@ Example:
 
 mount -t pvfs2 tcp:*myNode:3334/pvfs2-fs /mnt/pvfs2*
 
-mkdir /mnt/pvfs2/foo echo "bar" \> /mnt/pvfs2/foo/bar
+mkdir /mnt/pvfs2/foo[BR](BR)
+
+echo "bar" \> /mnt/pvfs2/foo/bar
 
 umount /mnt/pvfs2
 
-Resolution/Notes: Excerpt from email:
+`Resolution/Notes:` Excerpt from email:
 
     After researching the problem you described below,
     I have determined that a kernel bug with dcache
