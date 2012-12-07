@@ -1,4 +1,6 @@
-Problem: a subdirectory is created from the root using the kernel
+Problem: kernel panic from umount
+
+Descriptions: a subdirectory is created from the root using the kernel
 module. Then, a file is created in that subdirectory. When the
 filesystem is unmounted, the kernel panics and the system hangs. Reboot
 is the only way to recover.
