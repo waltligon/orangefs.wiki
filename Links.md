@@ -32,6 +32,7 @@
   - \[wiki:ExplainPVFS2RemoveObject\]
   - \[wiki:ExplainRootSquash\]
   - \[wiki:ExplainTauSetup\]
+  - \[wiki:ExplainRHEL5umountIssue\]
 
 ## Projects
 
