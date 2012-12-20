@@ -54,15 +54,17 @@ sure on the minimum acceptable version.
   - Steps
   - Change into the working copy of the branch in the directory above
     pvfs2/
-  - Rename pvfs2 to orangefs
+  - Rename pvfs2 to orangefs-\<major\>.\<minor\>.\<sub\>
   - Create exclude from file with contents, one per line, of:
   - ''.svn, dokan, install-windows, ldap-windows, openssl-windows,
     src/client/windows, include/windows''
   - Create tarball using ''tar --exclude-from=exclude-files -czvf
-    orangefs-\<major\>.\<minor\>.\<sub\>.tar.gz orangefs'' (e.g. ''tar
+    orangefs-\<major\>.\<minor\>.\<sub\>.tar.gz
+    orangefs-\<major\>.\<minor\>.\<sub\>'' (e.g. ''tar
     --exclude-from=exclude-files -czf orangefs-2.8.4.tar.gz orangefs'')
   - Create zip (for Windows) using ''zip --exclude \\\*.svn\\\* -r
-    orangefs-2.8.5.zip orangefs'' 4, '''Move tarball to FTP/website'''
+    orangefs-2.8.5.zip orangefs-\<major\>.\<minor\>.\<sub\>'' 4, '''Move
+    tarball to FTP/website'''
   - Prerequisites
   - Account on PARL with write access
   - Steps
