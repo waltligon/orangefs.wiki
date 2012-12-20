@@ -77,6 +77,7 @@ sure on the minimum acceptable version.
   - Un-tar the release tarball into /web/orangefs/documents/releases
   - Rename /web/orangefs/documentation/releases/orangefs to
     /web/orangefs/documentation/releases/orangefs-\<major\>-\<minor\>-\<sub\>
+  - rename the directory pointed to by the "current" symlink.
   - Update ''current'' symlink to point to the new release directory
   - In the ''/web/orangefs/documentation/releases/current'' directory
     execute:
