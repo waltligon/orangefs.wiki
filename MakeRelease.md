@@ -59,7 +59,7 @@ sure on the minimum acceptable version.
   - ''.svn, dokan, install-windows, ldap-windows, openssl-windows,
     src/client/windows, include/windows''
   - Create tarball using ''tar --exclude-from=exclude-files -czvf
-    orangefs-\<major\>-\<minor\>-\<sub\>.tar.gz orangefs'' (e.g. ''tar
+    orangefs-\<major\>.\<minor\>.\<sub\>.tar.gz orangefs'' (e.g. ''tar
     --exclude-from=exclude-files -czf orangefs-2.8.4.tar.gz orangefs'')
   - Create zip (for Windows) using ''zip --exclude \\\*.svn\\\* -r
     orangefs-2.8.5.zip orangefs'' 4, '''Move tarball to FTP/website'''
