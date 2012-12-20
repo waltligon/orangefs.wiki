@@ -57,7 +57,7 @@ sure on the minimum acceptable version.
   - Rename pvfs2 to orangefs
   - Create exclude from file with contents, one per line, of:
   - ''.cvsignore, CVS, dokan, install-windows, ldap-windows,
-    openssl-windows, src/client/windows, projects, include/windows''
+    openssl-windows, src/client/windows, include/windows''
   - Create tarball using ''tar --exclude-from=exclude-files -czvf
     orangefs-\<major\>-\<minor\>-\<sub\>.tar.gz orangefs'' (e.g. ''tar
     --exclude-from=exclude-files -czf orangefs-2.8.4.tar.gz orangefs'')
