@@ -3,24 +3,27 @@
 1\. '''Create release tag in SVN'''
 
   - Prerequisites
-  - write access to CVS
+  - write access to SVN
   - identified the branch/code base for the release
 
 <!-- end list -->
 
   - Steps
-  - create a branch in CVS against the code the release should be based
-    on. Usually, this is the current Orange-Branch. You do not require a
-    working copy to perform this step. You can do this using: [BR](BR)
-    ''cvs rtag -b -r Orange-Branch orangefs-2-8-4 pvfs2''
+  - create a tag in SVN against the code the release should be based on.
+    Usually, this is the stable branch. You can do this using: [BR](BR)
+    ''svn copy <https://www.orangefs.org/svn/orangefs/branches/>\<branch
+    name\> <https://www.orangefs.org/svn/orangefs/tags/>\<tag name\>''
 
-The branch name should be of the format''
-orangefs-\<major\>-\<minor\>-\<sub\>''
+The \<tag name\> should be of the format''
+v.\<major\>.\<minor\>.\<sub\>''
 
-2\. '''Update files in release branch'''
+2\. '''Update files in release tag'''
 
   - Prerequisites
-  - A working copy of the release branch created in the first step
+  - Check out a working copy of the release tag created in the first
+    step: [BR](BR) ''svn co
+    <https://www.orangefs.org/svn/orangefs/tags/>\<tag name\>
+    orangefs-\<tag name\>''
 
 <!-- end list -->
 
