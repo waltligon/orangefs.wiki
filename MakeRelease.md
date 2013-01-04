@@ -74,27 +74,27 @@ sure on the minimum acceptable version.
 <!-- end list -->
 
   - Copy tarball (orangefs-\<major\>.\<minor\>.\<sub\>.tar.gz) from last
-    step to /web/ofsweb001/downloads/\<major\>.\<minor\>.\<sub\>/source/
+    step to /web/orangefs/downloads/\<major\>.\<minor\>.\<sub\>/source/
 
 <!-- end list -->
 
-  - If necessary, create a new webpack for the new release. Check with
-    Mike Marshall (hubcap@omnibond.com). To use the old webpack, copy it
-    from the prior release and rename it.
+  - If necessary, have Mike Marshall (hubcap@omnibond.com) create a
+    webpack for the new release. To use the old webpack, copy it from
+    the prior release and rename it.
   - Put the new webpack in
     /web/orangefs/downloads/\<major\>.\<minor\>.\<sub\>/source/orangefs\_webpack-\<major\>.\<minor\>.\<sub\>.tar.gz
 
 <!-- end list -->
 
-  - If necessary, create new windows installers. Check with Sam Sampson
-    (sampson@omnibond.com). To use the old installers, rename and copy
-    them into the appropriate directories.
+  - If necessary, have Sam Sampson (sampson@omnibond.com) create the
+    windows installers. To use the old installers, rename and copy them
+    into the appropriate directories.
   - Put the 64-bit installer into
-    /web/orangefs/downloads/web/orangefs/downloads/\<major\>.\<minor\>.\<sub\>/win64/orangefs-client-\<major\>.\<minor\>.\<sub\>-win64.exe
+    /web/orangefs/downloads/\<major\>.\<minor\>.\<sub\>/win64/orangefs-client-\<major\>.\<minor\>.\<sub\>-win64.exe
   - Put the 32-bit installer into
-    /web/orangefs/downloads/web/orangefs/downloads/\<major\>.\<minor\>.\<sub\>/win32/orangefs-client-\<major\>.\<minor\>.\<sub\>-win32.exe
+    /web/orangefs/downloads/\<major\>.\<minor\>.\<sub\>/win32/orangefs-client-\<major\>.\<minor\>.\<sub\>-win32.exe
   - Put the optional silent installer into
-    /web/orangefs/downloads/web/orangefs/downloads/\<major\>.\<minor\>.\<sub\>/win32/setup.iss
+    /web/orangefs/downloads/\<major\>.\<minor\>.\<sub\>/win32/setup.iss
 
 <!-- end list -->
 
@@ -190,6 +190,16 @@ sure on the minimum acceptable version.
 <!-- end list -->
 
   - update the variable pvfs\_latest\_release
+
+8\. '''Restarting the web site'''
+
+  - Restart the web site just to be sure that you are actually testing
+    your changes. A lot of things get cached. You will also want to
+    clear the cache in your web browser for the same reason.
+
+<!-- end list -->
+
+  - sudo /sbin/service httpd restart
 
 8\. '''Test'''
 
