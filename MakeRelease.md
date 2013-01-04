@@ -60,8 +60,10 @@ sure on the minimum acceptable version.
     --exclude-from=exclude-files -czf orangefs-2.8.4.tar.gz
     orangefs-2.8.4'')
   - Create zip (for Windows) using ''zip --exclude \\\*.svn\\\* -r
-    orangefs-2.8.5.zip orangefs-\<major\>.\<minor\>.\<sub\>'' 4. '''Move
-    tarball to website'''
+    orangefs-2.8.5.zip orangefs-\<major\>.\<minor\>.\<sub\>''
+
+4\. '''Update the downloads directory on the web server'''
+
   - Prerequisites
   - Account on ofsweb001(130.127.236.49) with write access and sudo
     capabilities. Note: everyone should have an eDir account on
@@ -80,15 +82,15 @@ sure on the minimum acceptable version.
 
   - If necessary, create a new webpack for the new release. Check with
     Mike Marshall (hubcap@omnibond.com). To use the old webpack, copy it
-    from the prior release and rename it.[BR](BR)
+    from the prior release and rename it.
   - Put the new webpack in
     /web/orangefs/downloads/\<major\>.\<minor\>.\<sub\>/source/orangefs\_webpack-\<major\>.\<minor\>.\<sub\>.tar.gz
 
 <!-- end list -->
 
   - If necessary, create new windows installers. Check with Sam Sampson
-    (sampson@omnibond.com). To use the old installers, rename copy them
-    into the appropriate directories.[BR](BR)
+    (sampson@omnibond.com). To use the old installers, rename and copy
+    them into the appropriate directories.
   - Put the 64-bit installer into
     /web/orangefs/downloads/web/orangefs/downloads/\<major\>.\<minor\>.\<sub\>/win64/orangefs-client-\<major\>.\<minor\>.\<sub\>-win64.exe
   - Put the 32-bit installer into
@@ -99,7 +101,7 @@ sure on the minimum acceptable version.
 <!-- end list -->
 
   - Create a symbolic link in the old-releases directory to the current
-    release: [BR](BR)
+    release:
   - cd into /web/orangefs/downloads/old-releases
   - ln -s ../\<old release\> \<old release\>
 
@@ -113,25 +115,6 @@ sure on the minimum acceptable version.
 
 <!-- end list -->
 
-  - Copy zip from last step to /var/ftp/pub/pvfs2/ on PARL ftp server
-  - On PARL web server update /web/orangefs/download/download.php to
-    point to the version of the tarball copied in last step
-  - On PARL web server update /web/orangefs/header.php to specify the
-    new, current version
-  - Copy the new \!ChangeLog file to /web/orangefs/download/ChangeLog
-  - Un-tar the release tarball into /web/orangefs/documents/releases
-  - Rename /web/orangefs/documentation/releases/orangefs to
-    /web/orangefs/documentation/releases/orangefs-\<major\>-\<minor\>-\<sub\>
-  - rename the directory pointed to by the "current" symlink.
-  - Update ''current'' symlink to point to the new release directory
-  - In the ''/web/orangefs/documentation/releases/current'' directory
-    execute:
-  - '' ./configure --enable-redhat24 --disable-nptl-workaround'' and
-  - ''make docs''
-  - In the ''/web/orangefs/documentation/releases/current'' directory
-    execute:
-  - ''doxygen doc/doxygen/pvfs2-doxygen.conf''
-  - Refresh page, make sure link is updated and works
   - Download tarball, extract, configure, make, make install, make
     kmod\_install, and insmod to confirm all is well with the new
     tarball and links to documentation on orangefs.org
