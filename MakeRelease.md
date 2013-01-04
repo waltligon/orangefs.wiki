@@ -23,7 +23,7 @@ v.\<major\>.\<minor\>.\<sub\>''
   - Check out a working copy of the release tag created in the first
     step: [BR](BR) ''svn co
     <https://www.orangefs.org/svn/orangefs/tags/>\<tag name\>
-    orangefs-\<tag name\>''
+    orangefs-\<major\>.\<minor\>.\<sub\>''
 
 <!-- end list -->
 
