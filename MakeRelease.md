@@ -63,11 +63,26 @@ sure on the minimum acceptable version.
     orangefs-2.8.5.zip orangefs-\<major\>.\<minor\>.\<sub\>'' 4. '''Move
     tarball to website'''
   - Prerequisites
-  - Account on ofsweb001 with write access and sudo capabilities. Note:
-    everyone should have an eDir account on ofsweb001.
+  - Account on ofsweb001(130.127.236.49) with write access and sudo
+    capabilities. Note: everyone should have an eDir account on
+    ofsweb001.
   - Steps
-  - Copy tarball from last step to /var/ftp/pub/pvfs2/ on PARL ftp
-    server
+  - Create directories to store the new release tarball, webpack, and
+    windows installers: [BR](BR) mkdir -p
+    /web/orangefs/downloads*web/orangefs/downloads/\<major\>.\<minor\>.\<sub\>/{source,win32,win64}*
+
+<!-- end list -->
+
+  - Copy tarball from last step
+    (orangefs-\<major\>.\<minor\>.\<sub\>.tar.gz) to
+    /web/ofsweb001/downloads/\<major\>.\<minor\>.\<sub\>/source/
+
+<!-- end list -->
+
+  - If necessary, create a new webpack for the new release. Check with
+    Mike Marshall (hubcap@omnibond.com). To use the old webpack, copy it
+    from the prior release and rename it. Put new webpack in
+    /web/orangefs/downloads/\<major\>.\<minor\>.\<sub\>/source/orangefs\_webpack-\<major\>.\<minor\>.\<sub\>.tar.gz
   - Copy zip from last step to /var/ftp/pub/pvfs2/ on PARL ftp server
   - On PARL web server update /web/orangefs/download/download.php to
     point to the version of the tarball copied in last step
