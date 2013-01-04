@@ -95,6 +95,24 @@ sure on the minimum acceptable version.
     /web/orangefs/downloads/web/orangefs/downloads/\<major\>.\<minor\>.\<sub\>/win32/orangefs-client-\<major\>.\<minor\>.\<sub\>-win32.exe
   - Put the optional silent installer into
     /web/orangefs/downloads/web/orangefs/downloads/\<major\>.\<minor\>.\<sub\>/win32/setup.iss
+
+<!-- end list -->
+
+  - Create a symbolic link in the old-releases directory to the current
+    release: [BR](BR)
+  - cd into /web/orangefs/downloads/old-releases
+  - ln -s ../\<old release\> \<old release\>
+
+<!-- end list -->
+
+  - When ready to go live, create a symbolic link that points to the
+    LATEST version:
+  - cd /web/orangefs/downloads
+  - rm LATEST
+  - ln -s \<new release\> LATEST
+
+<!-- end list -->
+
   - Copy zip from last step to /var/ftp/pub/pvfs2/ on PARL ftp server
   - On PARL web server update /web/orangefs/download/download.php to
     point to the version of the tarball copied in last step
