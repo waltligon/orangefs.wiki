@@ -73,9 +73,8 @@ sure on the minimum acceptable version.
 
 <!-- end list -->
 
-  - Copy tarball from last step
-    (orangefs-\<major\>.\<minor\>.\<sub\>.tar.gz) to
-    /web/ofsweb001/downloads/\<major\>.\<minor\>.\<sub\>/source/
+  - Copy tarball (orangefs-\<major\>.\<minor\>.\<sub\>.tar.gz) from last
+    step to /web/ofsweb001/downloads/\<major\>.\<minor\>.\<sub\>/source/
 
 <!-- end list -->
 
