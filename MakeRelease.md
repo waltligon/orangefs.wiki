@@ -176,10 +176,10 @@ sure on the minimum acceptable version.
 
 <!-- end list -->
 
-  - This directory also contains a copy of the ChangeLog file. Replace
-    the existing copy with a copy of the ChangeLog from your \<new
-    release\> tarball, which should contain descriptions of the changes
-    made in this release.
+  - This directory also contains a copy of the \!ChangeLog file. Replace
+    the existing copy with a copy of the \!ChangeLog file from your
+    \<new release\> tarball, which should contain descriptions of the
+    changes made in this release.
 
 7\. '''Update the release version displayed on the web page'''
 
