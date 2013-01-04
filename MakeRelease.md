@@ -59,8 +59,6 @@ sure on the minimum acceptable version.
     orangefs-\<major\>.\<minor\>.\<sub\>'' (e.g. ''tar
     --exclude-from=exclude-files -czf orangefs-2.8.4.tar.gz
     orangefs-2.8.4'')
-  - Create zip (for Windows) using ''zip --exclude \\\*.svn\\\* -r
-    orangefs-2.8.5.zip orangefs-\<major\>.\<minor\>.\<sub\>''
 
 4\. '''Update the downloads directory on the web server'''
 
