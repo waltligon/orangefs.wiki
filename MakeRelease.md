@@ -69,7 +69,7 @@ sure on the minimum acceptable version.
   - Steps
   - Create directories to store the new release tarball, webpack, and
     windows installers: [BR](BR) mkdir -p
-    /web/orangefs/downloads*web/orangefs/downloads/\<major\>.\<minor\>.\<sub\>/{source,win32,win64}*
+    /web/orangefs/downloads/web/orangefs/downloads/\<major\>.\<minor\>.\<sub\>/{source,win32,win64}
 
 <!-- end list -->
 
