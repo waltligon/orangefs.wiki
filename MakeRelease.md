@@ -69,7 +69,7 @@ sure on the minimum acceptable version.
   - Steps
   - Create directories to store the new release tarball, webpack, and
     windows installers: [BR](BR) mkdir -p
-    /web/orangefs/downloads/\<major\>.\<minor\>.\<sub\>/{source,win32,win64}
+    /web/orangefs/downloads/\<major\>.\<minor\>.\<sub\>/{source,win,win32,win64}
 
 <!-- end list -->
 
@@ -94,7 +94,7 @@ sure on the minimum acceptable version.
   - Put the 32-bit installer into
     /web/orangefs/downloads/\<major\>.\<minor\>.\<sub\>/win32/orangefs-client-\<major\>.\<minor\>.\<sub\>-win32.exe
   - Put the optional silent installer into
-    /web/orangefs/downloads/\<major\>.\<minor\>.\<sub\>/win32/setup.iss
+    /web/orangefs/downloads/\<major\>.\<minor\>.\<sub\>/win/setup.iss
 
 <!-- end list -->
 
@@ -200,6 +200,11 @@ sure on the minimum acceptable version.
 <!-- end list -->
 
   - sudo /sbin/service httpd restart
+
+<!-- end list -->
+
+  - SIDENOTES:
+  - httpd conf files are located at /etc/httpd/conf and conf.d
 
 8\. '''Test'''
 
