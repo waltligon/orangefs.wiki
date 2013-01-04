@@ -45,31 +45,26 @@ sure on the minimum acceptable version.
 
   - Update \!ChangeLog to include descriptions of updates between the
     last release and the new release.
-  - Commit changes to the release branch
+  - Commit changes to the release tag
 
-3\. '''Create tarball of release branch'''
-
-  - Prerequisites
-  - A working copy of the release branch
-
-<!-- end list -->
+3\. '''Create tarball of release tag'''
 
   - Steps
-  - Change into the working copy of the branch in the directory above
-    pvfs2/
-  - Rename pvfs2 to orangefs-\<major\>.\<minor\>.\<sub\>
+  - Change into the working copy of the tag in the directory above
+    orangefs-\<major\>.\<minor\>.\<sub\>
   - Create exclude from file with contents, one per line, of:
-  - ''.svn, dokan, install-windows, ldap-windows, openssl-windows,
-    src/client/windows, include/windows''
-  - Create tarball using ''tar --exclude-from=exclude-files -czvf
+  - ''.svn, dokan, ldap-windows, openssl-windows''
+  - Create tarball using ''tar --exclude-from=\<exclude filename\> -czvf
     orangefs-\<major\>.\<minor\>.\<sub\>.tar.gz
     orangefs-\<major\>.\<minor\>.\<sub\>'' (e.g. ''tar
-    --exclude-from=exclude-files -czf orangefs-2.8.4.tar.gz orangefs'')
+    --exclude-from=exclude-files -czf orangefs-2.8.4.tar.gz
+    orangefs-2.8.4'')
   - Create zip (for Windows) using ''zip --exclude \\\*.svn\\\* -r
     orangefs-2.8.5.zip orangefs-\<major\>.\<minor\>.\<sub\>'' 4, '''Move
-    tarball to FTP/website'''
+    tarball to website'''
   - Prerequisites
-  - Account on PARL with write access
+  - Account on ofsweb001 with write access and sudo capabilities. Note:
+    everyone should have an eDir account on ofsweb001.
   - Steps
   - Copy tarball from last step to /var/ftp/pub/pvfs2/ on PARL ftp
     server
