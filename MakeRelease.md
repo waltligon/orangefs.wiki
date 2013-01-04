@@ -162,7 +162,7 @@ sure on the minimum acceptable version.
     /web/orangefs/documentation/releases:
   - cd /web/orangefs/documentation/releases
   - rm current
-  - ln -s current orangefs-\<new release\>
+  - ln -s orangefs-\<new release\> current
 
 6\. '''Update the download (no s) directory on the web server'''
 
