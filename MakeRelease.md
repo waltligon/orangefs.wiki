@@ -80,8 +80,20 @@ sure on the minimum acceptable version.
 
   - If necessary, create a new webpack for the new release. Check with
     Mike Marshall (hubcap@omnibond.com). To use the old webpack, copy it
-    from the prior release and rename it. Put new webpack in
+    from the prior release and rename it.[BR](BR) Put new webpack in
     /web/orangefs/downloads/\<major\>.\<minor\>.\<sub\>/source/orangefs\_webpack-\<major\>.\<minor\>.\<sub\>.tar.gz
+
+<!-- end list -->
+
+  - If necessary, create new windows installers. Check with Sam Sampson
+    (sampson@omnibond.com). To use the old installers, rename copy them
+    into the appropriate directories.[BR](BR)
+  - Put the 64-bit installer into
+    /web/orangefs/downloads/web/orangefs/downloads/\<major\>.\<minor\>.\<sub\>/win64/orangefs-client-\<major\>.\<minor\>.\<sub\>-win64.exe
+  - Put the 32-bit installer into
+    /web/orangefs/downloads/web/orangefs/downloads/\<major\>.\<minor\>.\<sub\>/win32/orangefs-client-\<major\>.\<minor\>.\<sub\>-win32.exe
+  - Put the optional silent installer into
+    /web/orangefs/downloads/web/orangefs/downloads/\<major\>.\<minor\>.\<sub\>/win32/setup.iss
   - Copy zip from last step to /var/ftp/pub/pvfs2/ on PARL ftp server
   - On PARL web server update /web/orangefs/download/download.php to
     point to the version of the tarball copied in last step
