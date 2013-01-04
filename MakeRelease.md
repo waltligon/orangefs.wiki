@@ -80,7 +80,8 @@ sure on the minimum acceptable version.
 
   - If necessary, create a new webpack for the new release. Check with
     Mike Marshall (hubcap@omnibond.com). To use the old webpack, copy it
-    from the prior release and rename it.[BR](BR) Put new webpack in
+    from the prior release and rename it.[BR](BR)
+  - Put the new webpack in
     /web/orangefs/downloads/\<major\>.\<minor\>.\<sub\>/source/orangefs\_webpack-\<major\>.\<minor\>.\<sub\>.tar.gz
 
 <!-- end list -->
