@@ -1,6 +1,6 @@
 # How to Make an OrangeFS Release
 
-1\. '''Create release branch in CVS'''
+1\. '''Create release tag in SVN'''
 
   - Prerequisites
   - write access to CVS
