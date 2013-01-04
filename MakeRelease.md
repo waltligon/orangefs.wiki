@@ -34,9 +34,9 @@ v.\<major\>.\<minor\>.\<sub\>''
     and/or ''PVFS2\_VERSION\_SUB'' as needed
   - Un-commenting ''PVFS2\_VERSION\_RELEASE'' and setting it to
     ''orangefs''
-  - Change ''PVFS2\_VERSION'' to end at ''PVFS2\_VERSION\_RELEASE''
-    instead of ''PVFS2\_VERSION\_PRE'' (e.g.
-    ''PVFS2\_VERSION=$PVFS2\_VERSION\_MAJOR.$PVFS2\_VERSION\_MINOR.$PVFS2\_VERSION\_SUB-$PVFS2\_VERSION\_RELEASE'')
+
+<!-- end list -->
+
   - Run ''./prepare'' from the working copy.
 
 '''Note:''' This must be a version of autoconf newer than 2.59 or the
@@ -60,7 +60,7 @@ sure on the minimum acceptable version.
     --exclude-from=exclude-files -czf orangefs-2.8.4.tar.gz
     orangefs-2.8.4'')
   - Create zip (for Windows) using ''zip --exclude \\\*.svn\\\* -r
-    orangefs-2.8.5.zip orangefs-\<major\>.\<minor\>.\<sub\>'' 4, '''Move
+    orangefs-2.8.5.zip orangefs-\<major\>.\<minor\>.\<sub\>'' 4. '''Move
     tarball to website'''
   - Prerequisites
   - Account on ofsweb001 with write access and sudo capabilities. Note:
