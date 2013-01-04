@@ -197,7 +197,7 @@ sure on the minimum acceptable version.
 
   - Download tarball, extract, configure, make, make install, make
     kmod\_install, and insmod to confirm all is well with the new
-    tarball and links to documentation on orangefs.org are good.
+    tarball and links to documentation on orangefs.org are good, etc.
 
 9\. '''Update SVN'''
 
