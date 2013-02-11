@@ -103,3 +103,14 @@ LAYOUT determines how those servers are selected. SERVERLIST allows a
 specific list of servers to given, and NOCACHE says not to use caching
 on the client (in order to guarantee immediate update to the server). In
 the future hints will be implemented.
+
+These are used as follows:
+
+int fd; PVFS\_hint myhint = NULL; int layout =
+PVFS\_SYS\_LAYOUT\_RANDOM;
+
+PVFS\_hint\_add(\&myhint, PVFS\_HINT\_LAYOUT\_NAME, sizeof(layout),
+\&layout);
+
+fd = pvfs\_open( PVFS\_PATH "testfile",
+O\_CREAT|O\_RDWR|O\_TRUNC|O\_HINTS, 0644, myhint);
