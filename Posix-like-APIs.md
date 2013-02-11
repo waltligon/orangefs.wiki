@@ -122,13 +122,16 @@ key string, and a value. Available keys include:
     PVFS_HINT_LAYOUT_NAME
     PVFS_HINT_SERVERLIST_NAME
     PVFS_HINT_CACHE_NAME
-}}}}
+```
 
-DFILE_COUNT specifies how many servers a file's data is distributed to.  LAYOUT determines how those servers are selected.  SERVERLIST allows a specific list of servers to given, and CACHE indicates if caching on the client is allowed.  In the future additional hints will be implemented.
+DFILE\_COUNT specifies how many servers a file's data is distributed to.
+LAYOUT determines how those servers are selected. SERVERLIST allows a
+specific list of servers to given, and CACHE indicates if caching on the
+client is allowed. In the future additional hints will be implemented.
 
 These are used as follows:
 
-{{{
+``` 
     int fd;
     PVFS_hint myhint = NULL;
     int layout = PVFS_SYS_LAYOUT_RANDOM;
