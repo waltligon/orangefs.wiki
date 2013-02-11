@@ -121,10 +121,10 @@ key string, and a value. Available keys include:
     PVFS_HINT_DFILE_COUNT_NAME
     PVFS_HINT_LAYOUT_NAME
     PVFS_HINT_SERVERLIST_NAME
-    PVFS_HINT_NOCACHE_NAME
+    PVFS_HINT_CACHE_NAME
 }}}}
 
-DFILE_COUNT specifies how many servers a file's data is distributed to.  LAYOUT determines how those servers are selected.  SERVERLIST allows a specific list of servers to given, and NOCACHE says not to use caching on the client (in order to guarantee immediate update to the server).  In the future hints will be implemented.
+DFILE_COUNT specifies how many servers a file's data is distributed to.  LAYOUT determines how those servers are selected.  SERVERLIST allows a specific list of servers to given, and CACHE indicates if caching on the client is allowed.  In the future additional hints will be implemented.
 
 These are used as follows:
 
@@ -137,3 +137,24 @@ These are used as follows:
 
     fd = pvfs_open( PVFS_PATH "testfile", O_CREAT|O_RDWR|O_TRUNC|O_HINTS, 0644, myhint);
 ```
+
+Each hint has its own expected value. Distributions expect a string. At
+this time we do not have distribution parameters available through a
+hint. Layouts are specified with an integer, generally via a macro from
+the include files. See \[wiki:"Distributions"\] for more information on
+distributions and layouts. DFILE\_COUNT expects an integer greater than
+0 and no greater than the number of servers available. SERVERLIST
+expects a string containing several integers separated by colons ":".
+The first integer indicates how many more integers follow and is
+equivalent to the DFILE\_COUNT. The remaining integers select one of the
+available servers and must be in the range 0 .. number-of-servers - 1.
+The exact ordering depends on the order servers are specified in the
+global config file. Finally, CACHE expects an integer which is zero for
+false and non-zero for true.
+
+All of these hints except CACHE are only used if a file is created.
+OrangeFS files cannot change their distribution and layout once the file
+is created. The CACHE flag can be used on any open. Also note that hints
+can be used on pvfs\_open() and open(), but not fopen() calls. To used
+buffered io with hints, create the file with open, then use fdopen() to
+add a stream.
