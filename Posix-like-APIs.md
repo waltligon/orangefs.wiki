@@ -12,7 +12,11 @@ cumbersome and unfamiliar to most programmers. These APIs are designed
 to have user level interfaces implemented on top of them. Typical sysint
 calls are as follows:
 
-PVFS\_sys\_lookup() PVFS\_sys\_getattr() PVFS\_sys\_io()
+``` 
+    PVFS_sys_lookup()
+    PVFS_sys_getattr()
+    PVFS_sys_io()
+```
 
 At this time we do not have a complete documentation of this API, other
 than the headers in the source code.
@@ -27,8 +31,14 @@ calls used with most Unix-based file system with the same names,
 arguments, and mostly the same semantics. Examples of the Posix-pvfs API
 are:
 
-pvfs\_open() pvfs\_read() pvfs\_write() pvfs\_stat() pvfs\_truncate()
-pvfs\_mkdir()
+``` 
+    pvfs_open()
+    pvfs_read()
+    pvfs_write()
+    pvfs_stat()
+    pvfs_truncate()
+    pvfs_mkdir()
+```
 
 And so on. A few of these calls are modified, and these are described
 later in this document. All of the rest of the calls are the same as
@@ -54,7 +64,14 @@ use the Linux system calls directly, but prefer user-level routines that
 offer benefits such as buffering and other access methods. Examples of
 calls in this library include:
 
-fopen() fread() fwrite() opendir() fts\_open() fts\_read()
+``` 
+    fopen()
+    fread()
+    fwrite()
+    opendir()
+    fts_open()
+    fts_read()
+```
 
 And so forth. In most cases the code included in this library is in fact
 exactly the same code as used in GNU C library. In the case of buffered
@@ -68,7 +85,9 @@ use the direct interface they should link libofs before libpvfs2.
 
 Examples of how to link with the direct (posix-like) interfaces:
 
-gcc -o my\_prog my\_prog.c -L$(OFSDIR)/lib -lofs -lpvfs2
+``` 
+    gcc -o my_prog my_prog.c -L$(OFSDIR)/lib -lofs -lpvfs2
+```
 
 In this case the program is linked explicitly with libofs and libpvfs2.
 If you are using shared libraries the path the these needs to be in
@@ -76,9 +95,11 @@ LD\_LIBRARY\_PATH.
 
 Example of running a program NOT linked to the libraries
 
-export LD\_PRELOAD=$(OFSDIR)/lib/libofs.so:$(OVFSDIR)/lib/libpvfs2.so
+``` 
+    export LD_PRELOAD=$(OFSDIR)/lib/libofs.so:$(OVFSDIR)/lib/libpvfs2.so
 
-some\_program
+    some_program 
+```
 
 Rather than export the LD\_PRELOAD variable you can run the program on
 the same line. In many cases the best thing to do is set the preload,
@@ -95,22 +116,24 @@ call using hints. Hints are a generic method for passing information
 into a function call. Multiple hints can be used, each of which has a
 key string, and a value. Available keys include:
 
-PINT\_HINT\_DFILE\_COUNT PINT\_HINT\_LAYOUT PINT\_HINT\_SERVERLIST
-PINT\_HINT\_NOCACHE
+``` 
+    PVFS_HINT_DISTRIBUTION_NAME
+    PVFS_HINT_DFILE_COUNT_NAME
+    PVFS_HINT_LAYOUT_NAME
+    PVFS_HINT_SERVERLIST_NAME
+    PVFS_HINT_NOCACHE_NAME
+}}}}
 
-DFILE\_COUNT specifies how many servers a file's data is distributed to.
-LAYOUT determines how those servers are selected. SERVERLIST allows a
-specific list of servers to given, and NOCACHE says not to use caching
-on the client (in order to guarantee immediate update to the server). In
-the future hints will be implemented.
+DFILE_COUNT specifies how many servers a file's data is distributed to.  LAYOUT determines how those servers are selected.  SERVERLIST allows a specific list of servers to given, and NOCACHE says not to use caching on the client (in order to guarantee immediate update to the server).  In the future hints will be implemented.
 
 These are used as follows:
 
-int fd; PVFS\_hint myhint = NULL; int layout =
-PVFS\_SYS\_LAYOUT\_RANDOM;
+{{{
+    int fd;
+    PVFS_hint myhint = NULL;
+    int layout = PVFS_SYS_LAYOUT_RANDOM;
 
-PVFS\_hint\_add(\&myhint, PVFS\_HINT\_LAYOUT\_NAME, sizeof(layout),
-\&layout);
+    PVFS_hint_add(&myhint, PVFS_HINT_LAYOUT_NAME, sizeof(layout), &layout);
 
-fd = pvfs\_open( PVFS\_PATH "testfile",
-O\_CREAT|O\_RDWR|O\_TRUNC|O\_HINTS, 0644, myhint);
+    fd = pvfs_open( PVFS_PATH "testfile", O_CREAT|O_RDWR|O_TRUNC|O_HINTS, 0644, myhint);
+```
