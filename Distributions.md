@@ -34,13 +34,14 @@ The following are distributions that are provided with OrangeFS:
     each datafile.
   - Example "0:25K; 1:128K; 2:64K; 3:128K;"
 
-Distributions can be specified as a default in the configuration file.
-If no distribution is specified the default is simple\_stripe.
+Distributions can be specified as a default in the configuration file
+under the "Filesystem" context. If no distribution is specified the
+default is simple\_stripe.
 
     <Distribution>
-       <NAME> simple_stripe
-       <PARAMETER> strip_size
-       <VALUE> 65536
+        Name simple_stripe
+        Param strip_size
+        Value 65536
     </Distribution>
 
 Default Distributions can also be set on a directory causing all new
