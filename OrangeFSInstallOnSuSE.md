@@ -25,4 +25,4 @@ Note: for SLES the SUSE SDK is required for devel packages.
     ln -s /lib/modules/`uname -r`/build/Module.symvers /lib/modules/`uname -r`/source
 
 4\. Configure OrangeFS using ``--with-kernel=/lib/modules/`uname
--r`/source`` and follow standard installation directions.
+-r`/build`` and follow standard installation directions.
