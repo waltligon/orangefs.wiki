@@ -9,20 +9,29 @@ other distributions.
   - `kernel-syms`
   - `bison`
   - `flex`
-  - `db-devel`
-  - `openssl-devel`
+  - `libopenssl-devel`
 
-Note: for SLES the SUSE SDK is required for devel packages.
+Note: for SLES the SUSE SDK is required for devel packages. Some of the
+above package names may have version numbers appended to them.
 
-2\. Change to the kernel object directory, ``/lib/modules/`uname
+2\. The version of Berkeley DB that comes with SLES 11 (e.g.) is too
+old. Download and install the latest Berkeley DB from www.oracle.com.
+
+3\. Change to the kernel object directory, ``/lib/modules/`uname
 -r`/build`` (link to something like
 `/usr/src/linux-2.6.37.6-0.7-obj/x86_64/desktop/`).
 
-3\. Execute:
+4\. Execute:
 
     make oldconfig
     make modules_prepare
     ln -s /lib/modules/`uname -r`/build/Module.symvers /lib/modules/`uname -r`/source
 
-4\. Configure OrangeFS using ``--with-kernel=/lib/modules/`uname
--r`/build`` and follow standard installation directions.
+5\. Configure OrangeFS (run `./configure`) using these options, plus any
+additional options desired:
+
+  - ``--with-kernel=/lib/modules/`uname -r`/build``
+  - `--with-db=<Berkeley DB location>` (e.g. /usr/local/BerkeleyDB5.3)
+
+Follow the standard installation instructions to complete the
+installation.
