@@ -150,7 +150,7 @@ sure on the minimum acceptable version.
 <!-- end list -->
 
   - ./maint/pvfs2-options-parser.pl \<new release\>
-    ./src/common/misc/server-config.c ./src/common/misc/pvfs2-debug.c \>
+    ./src/common/misc/server-config.c ./include/pvfs2-debug.h \>
     ./doc/pvfs-config-options.php
   - this creates the online doc of config file options
 
