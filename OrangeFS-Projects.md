@@ -27,6 +27,7 @@ documentation.
   - \[wiki:"Support for remove and list extended attributes"\]
   - \[wiki:"Shared client cache - D, N, and/or A"\]
   - \[wiki:"aio/lio for direct interface"\]
+  - \[wiki:"Automated testing system"\]
 
 ## Project Ideas
 
