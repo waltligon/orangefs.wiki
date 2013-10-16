@@ -83,11 +83,11 @@ Download the current version of OrangeFS from svn.
 
 The script "start\_test" will start the test. The syntax is as follows:
 
-./start\_test -f \<configuration file\> -d \<output directory\>
+    ./start_test -f <configuration file> -d <output directory>
 
 The OrangeFS configuration file configures the options for the OrangeFS
-test. You can read more about [OFSTest Config File
-Options](OFSTest%20Config%20File%20Options) here.
+test. You can read more about \[wiki:"OFSTest Config File Options"\]
+here.
 
 The output directory is created if it does not exist. All output is
 stored in the output directory.
