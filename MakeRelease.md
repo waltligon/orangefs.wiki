@@ -39,6 +39,10 @@ v.\<major\>.\<minor\>.\<sub\>''
 
   - Run ''./prepare'' from the working copy.
 
+<!-- end list -->
+
+  - cd to src/client/webpack. Run ''./prepare''.
+
 '''Note:''' This must be a version of autoconf newer than 2.59 or the
 generated files will be incorrect. Version 2.65 of autoconf works, not
 sure on the minimum acceptable version.
