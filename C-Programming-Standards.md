@@ -2,18 +2,19 @@
 [[PageOutline]]
 === Formatting ===
 
-This section will provide guidelines so that multiple users on a given project can write code with consistent appearance.  This makes the code easier to maintain and audit in a group environment.
+This section was originally developed for incoming graduate students in ECE by some senior PhD students who were developing major codes.  It later evolved into guidelines for PVFS (now OrangeFS).  Some sections of this guide may be so simple as to not be of concern, or may be dated (it was begun in the early 90's).  The style rules are still in force, though a tour of the code will show they have not always been followed.  The overall concept is improve readability and understandability, and keep the as code consistent as possible.  Many of these rules are similar to those for the Linux kernel, while others are completely opposite.  The history of the choices is not known, but we try to keep the code as close to the guide as we can.
+
+As you work on the code, if you see glaring violations it would be great if you would correct them.  In some cases it may be too much of a distraction, but we ask that at least the code you add or edit keeps to the spirit of this guide.
 
 ==== GPL ====
 
-The GPL, or General Public License, is a software license created by the GNU organization (http://www.gnu.org).  You can find out more information about it at their web site.  A brief summary is that the GPL insists that the source code be distributed with any software released under the GPL.  Furthermore, anyone who modifies and redistributes GPL code must release their modifications under the GPL as well.  This is convenient for the research community because it encourages the sharing of ideas and also legally protects your developments.
+The GPL, or General Public License, is a software license created by the GNU organization (http://www.gnu.org).  You can find out more information about it at their web site.  A brief summary is that the GPL insists that the source code be distributed with any software released under the GPL.  PVFS is licensed under the LGPL which allows others to linked to the provided interfaces without requiring that their code be GPL licensed.
 
-Any PARL project code that you release to the community should include an electronic copy of the GPL.  The easiest way to do this is to create a file in the project's top level directory called "COPYING" which contains the full text of the GPL version 2 as obtained from http://www.gnu.org.  Then in ''every'' source code file in the project, include the following text at the very top of the file:
+Copyright information at the top of source code in PVFS should include the University of Chicago.  (The University of Chicago is affiliated with Argonne National Lab, where several key PVFS developers are located).
 
 {{{
 /*
- * (C) 2001 Clemson University.
- *
+ * (C) 2001 Clemson University and The University of Chicago. *
  * See COPYING in top-level directory.
  */
 }}}
@@ -59,6 +60,15 @@ For single line comments (or brief comments trailing a line of code), just use t
 
 This makes it easy to tell where the comment begins and ends.
 
+Files should have a comment block that using the doxygen format and the command {{{\file}}}
+
+{{{
+/** \file These are functions that do ...
+ *
+ *  This is the full description
+ */
+}}}
+
 Comments that describe the operation of a particular function should be listed just above the function definition, not the prototype.  The comment should give the function name, what it does, what any potential side effects are, and the range of return values.  This is one example:
 
 {{{
@@ -76,7 +86,16 @@ int MC_finalize(void)
 }
 }}}
 
-Note this format enables the use of Doxygen for automatically documenting your code.  If you are working on the PVFS project, then you should adhere to the function comments described in section [https://www.orangefs.org/trac/orangefs/wiki/PVFS%20Issues#Functioncommenting PVFS Commenting].
+Note this format enables the use of Doxygen for automatically documenting your code. 
+
+=== Function naming ===
+
+Interface functions and global variables in PVFS should use a standard naming convention for clarity.  Here are a few guidelines:
+
+   * The letters "PVFS" should only be prepended to functions and global variables that exist as part of an application level interface.  Some examples would be {{{PVFS_open}}} and {{{PVFS_read}}}.  For clarity, do not use this naming scheme for interfaces internal to PVFS.
+   * Well defined internal PVFS interfaces should use the prefix "PINT" (this is short for "PVFS interface").  This should then be followed by an identifier for the interface, and then a description of what the particular function does.  Some examples are {{{PINT_flow_alloc}}}, {{{PINT_flow_free}}}, and {{{PINT_flow_post}}}.
+   * There are exceptions to the above rule.  For example, well defined interfaces that exist within a very distinct module of PVFS may use a different prefix.  Examples include the method functions within the BMI layer of PVFS communications have names such as {{{METH_tcp_send}}} and {{{METH_tcp_recv}}}.
+   * Any variables that are globally visible should follow the rules listed above as well.  This naming convention is for both functions and global variables.
 
 ==== Brackets, Indentation, and Spacing ====
 
@@ -120,14 +139,30 @@ int foofunction(int x)
 }
 }}}
 
+{{{
+int somefunc(int arg)
+{
+    int a;
+    for (a = 0; a < 10; a++)
+    {
+        float b;
+        b = a * arg;
+        if (b < 2 * arg)
+        {
+            printf("WOW!\n");
+        }
+    }
+}
+}}}
+
 There should be a space placed around every binary operator (including =, <, >=, +, *, etc.) but NOT between a unary operator (including +, - *, ++, etc.) and its argument.  There should be a space after each comma in a list of arguments and a comma after each semi-colon in a for loop (unless it is a degenerate form).  Space between a function name or keyword (including if, for, while, etc.) are preferred but optional.  Potentially ambiguous expression grouping should be parenthesized, even if the default is correct in order to emphasize the programmer's intention.
 
 {{{
-    /* this is right */
-    foo = avar * somefunc(bvar, (cvar * dvar) + 1);
-
     /* this is wrong */
     foo=avar*somefunc(bvar,cvar*dvar+1);
+
+    /* this is right */
+    foo = avar * somefunc(bvar, (cvar * dvar) + 1);
 }}}
 
 The dereference operator should be adjacent to the variable it pertains to and have a space between it and the type it returns as follows:
@@ -146,7 +181,58 @@ The dereference operator should be adjacent to the variable it pertains to and h
 
 Readability is more important that reducing the number of lines of code or the width of the code.  White space and logical alignment improves readability.  Put blank lines in the code to improve readability, and to distinguish different logical steps of the code.  This does not mean put a blank line after EVERY line or to put multiple blank lines inside of a function (though between they may be useful in some cases).
 
-If you are working on PVFS code additional guidelines are provided in [https://www.orangefs.org/trac/orangefs/wiki/PVFS%20Issues#BracketsandIndentation PVFS Brackets and Indentation].
+If long lines become heavily indented they can be broken across multiple lines, which case they should be indented by at least 8 spaces, or more if it allows the code to line up naturally.  The rule is do not let lines wrap around 80 columns, but keep them neat and logical, and do not let them look like regular indentation (hence at least 8 spaces, not 4).  Generally the more things line up to represent the structure, the easier it is to read.  Once again, using more lines is considered a good thing.
+
+{{{
+    /* this is fine */
+    some_log_var_name = (struct some_big_type *)malloc(some_important number 
+            * some_other_number * sizeof(struct some_big_type));
+
+    /* this may be better */
+    some_log_var_name = (struct some_big_type *)malloc(some_important number *
+                        some_other_number * 
+                        sizeof(struct some_big_type));
+}}}
+
+Functions calls co by the rule "All arguments on one line, or each argument on a line by itself." Multi-line argument lists should line up in the same column, preferably after the opening parenthesis, but if that doesn't fit they can line up under the function name, indented by at least 8 spaces.
+
+{{{
+    /* BAD example */
+    PVFS_big_function_name_that_makes_things_not_fit(big_var, small_var, rather_long_var,
+                                                     really_really_really_really_big_one,
+                                                     one, two, three, four, five,
+                                                     six_and_seven_and_eight,
+                                                     nine);
+    /* GOOD exmple */
+    PVFS_big_function_name_that_makes_things_not_fit(big_var, 
+                                                     small_var, 
+                                                     rather_long_var,
+                                                     really_really_really_really_big_one,
+                                                     one, 
+                                                     two, 
+                                                     three,
+                                                     four, 
+                                                     five,
+                                                     six_and_seven_and_eight,
+                                                     nine);
+}}}
+
+And now you have room for lots of comments on those arguments, as well as see how many arguments there are and find a particular one during debugging.  We have many functions with long argument lists, when they are formatted this way it is easy to spot to major steps of the code where important things happen and see what is being passed in and out.
+
+If you use vim, a comment block at the end of each file can automatically set parameters such as tab stop and autoexpand tabs that help keep the code in the proper format.  Note that these are overridden if you have the same parameter set in your .vimrc file.
+
+Function definitions with more than one argument should have each argument on a line by itself, with each argument indented the same and a comment documenting the argument that adheres to the Doxygen formats.
+
+{{{
+PVFS_object_ref *PVSF_find_an _object (PVFS_fs_id id,    /**< file system id of the object */
+                                       char *name,       /**< string with name of the object */
+                                       PVFS_attr_t attr, /**< attributes of the object */
+                                       PVFS_hints *hints /**< User supplied hints */
+                                      )
+{
+...
+}
+}}}
 === Hints for writing maintainable code ===
 
 ==== General code layout ====
@@ -361,6 +447,33 @@ Choosing appropriate types for objects passed around in your code can be very im
 
    ''Guess I need an example here...''
 
+=== Error logging with Gossip ===
+
+Gossip is a simple library for logging both errors and debugging messages.  It allows you to send logging messages to either stderr, syslog, or a text file.Gossip uses a {{{debug mask}}} to determine which messages get logged.  You may specify a mask level with each debugging call.  These messages can then be toggled on or off depending on what the global mask value is.  This allows you to turn debugging on or off just for specific parts of your software at run time.  The global mask may be made up of several individual mask values logially or'd together in order to enable logging for multiple parts of your software simultaneously.  Gossip also allows you to send error messages.  These are similar to debugging messages, except that they get logged regardless of the mask value and whether debugging is turned on or off.  These error messages should only be used in situations in which a critical error should be recorded.
+
+The following is a list of functions provided in the Gossip library:
+
+   * '''gossip_enable_stderr()''':  Directs logging messages to stderr.
+   * '''gossip_enable_file(filename, mode)''': Directs logging messages to a specified file.  The arguments are the same as those taken by the {{{fopen()}}} function.
+   * '''gossip_enable_syslog(priority)''': Directs logging to syslog.  The priority argument is the same as that given to the {{{syslog()}}} function.
+   * '''gossip_set_debug_mask(debug_on, mask)''': Turns debugging messages on or off and specifies the mask value to use if turned on.
+   * '''gossip_disable()''': Gracefully shuts down the Gossip logging facilities.
+   * '''gossip_debug(mask, format, ...)''': Logs a debugging message.  Uses the same format syntax as the {{{printf()}}} function call.  It will only print if debugging is turned on and the mask value matches the global mask specified with gossip_set_debug_mask().
+   * '''gossip_ldebug(mask, format, ...)''': Same as above, except that it prepends each message with the file name and line number of the source code that invoked it.
+   * '''gossip_err(format, ...)''': Logs error messages.  These will print regardless of the mask and whether debugging is turned on or off.
+   * '''gossip_lerr(format, ...)''': Same as above, except that it prepends each message with the file name and line number of the source code that invoked it.
+
+Examples of how to use Gossip can be found in the {{{gossip/examples}}} directory of the Gossip source code.  This code can be found in the {{{pvfs2/src/common/gossip}}} directory within the PVFS 2 source tree.
+
+Similarly, run-time client debugging information can be gathered by using environment variables before running the client application. The default client logging method is to set the variable PVFS2_DEBUGMASK to values such as ``client,network''. Many of the supported client debugging masks overlap the server masks that can be verified using pvfs2-set-debugmask. By default, setting PVFS2_DEBUGMASK emits debugging information to stderr, often intermixed with the client program output. If you'd like to redirect client debugging to a file, set the PVFS2_DEBUGFILE environment variable to a valid file name. This causes all debug information specified by the PVFS2_DEBUGMASK to be stored in the file specified, no longer intermixing the output with the client program. The file specified in the PVFS2_DEBUGFILE environment variable will be appended if it already exists. Another influential environment variable that can be used to trigger kmod logging messages is PVFS2_KMODMASK. By setting values of this variable to ``file, inode'' prior to starting pvfs2-client-core daemon, verbose kmod subsystem error diagnostics are written to the system ring buffer and eventually to the kernel logs. One could also set the kmod diagnostic level when the kernel module is loaded like so, insmod pvfs2.ko module_parm_debug_mask=<diagnostic level>. The diagnostic level will be a bitwise OR of values specified in pvfs2-debug.h. For more information on setting the kernel or client debug mask, see doc/pvfs2-logging.txt in the PVFS source tree. 
+
+=== Suggested error handling ===
+
+==== Traditional application error handling with errno ====
+
+Most unix system calls set a global variable called {{{errno}}} when an error condition occurs.  Since this is a global variable, it is overwritten everytime a system call is made.  This means that it must be checked immediately following the failure of the system call in question.  The errno values correspond to to various error conditions, wuch as ``bad file descriptor'' or ``permission denied.''  One can print out a textual description of these error values using the {{{perror()}}} or {{{strerror()}}} functions.  More information about the use of {{{errno}}} can be found in the man pages for {{{errno}}}, {{{perror}}}, and and {{{strerror}}}.
+
+The use of errno in this manner is fine for small applications, but becomes more tedious when building larger software projects.  The problem is that you must store the error value somewhere when passing the error back through multiple abstraction layers.  This tends to cause confusion in large projects.
 
 [https://www.orangefs.org/trac/orangefs/wiki/OrangeFS%20Developers%20Guide#OrangeFSDevelopmentTeamDeveloperGuidelines Back to Developer Guidelines]
 
