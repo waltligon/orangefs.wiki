@@ -1,4 +1,4 @@
-== C Programming ==
+== C Programming and Style Guide ==
 [[PageOutline]]
 === Formatting ===
 
@@ -23,6 +23,24 @@ Other organizations that have contributed to the project may be listed in the co
 ==== Other source code header information ====
 
 In addition to the copyright comments, it is usually helpful to provide a brief description of what is contained in the each source file.  This should just be a few summary lines below the copyright information.
+
+==== Footer information ====
+
+Every source file must have a footer for vim as follows:
+
+{{{
+/*
+ * Local variables:
+ *  mode: c
+ *  c-indent-level: 4
+ *  c-basic-offset: 4
+ * End:
+ *
+ * vim: ft=c ts=8 sts=4 sw=4 expandtab
+ */
+}}}
+
+This does several things - makes indentation level 4 spaces, replaces all tabs with spaces and activates c programming mode.  Users of other editors need to make sure they do not insert tabs or use other spacing.
 
 ==== Commenting ====
 
@@ -67,16 +85,16 @@ Brackets are of course used to delineate blocks of code contained within loops, 
 {{{
 if(something true)
 {
-   do something;
+   do_something;
 }
 }}}
 and ''not''
 {{{
 if(something true)
-   do something;
+   do_something;
 }}}
 
-Also note that each bracket gets it's own line in the source code.
+Each bracket gets it's own line in the source code and must line up with its corresponding bracket in the same column.
 
 Indentation is also very important to writing clear code.  The easiest rule to remember is that any new set of brackets should add a level of indentation for the code contained within it.  This holds for functions, loops, and conditionals.  The following is an example:
 
@@ -102,13 +120,26 @@ int foofunction(int x)
 }
 }}}
 
-There should be a space placed around every binary operator (including =, <, >=, +, *, etc.) but NOT between a unary operator (including +, - *, ++, etc.) and its argument.  There should be a space after each comma in a list of arguments and a comma after each semi-colon in a for loop (unless it is a degenerate form).  Space between a function name or keyword (including if, for, while, etc.) are optional.  Potentially ambiguous expression grouping should be parenthesized, even if the default is correct in order to emphasize the programmer's intention.
+There should be a space placed around every binary operator (including =, <, >=, +, *, etc.) but NOT between a unary operator (including +, - *, ++, etc.) and its argument.  There should be a space after each comma in a list of arguments and a comma after each semi-colon in a for loop (unless it is a degenerate form).  Space between a function name or keyword (including if, for, while, etc.) are preferred but optional.  Potentially ambiguous expression grouping should be parenthesized, even if the default is correct in order to emphasize the programmer's intention.
 
 {{{
     /* this is right */
     foo = avar * somefunc(bvar, (cvar * dvar) + 1);
     /* this is wrong */
     foo=avar*somefunc(bvar,cvar*dvar+1);
+}}}
+
+The dereference operator should be adjacent to the variable it pertains to and have a space between it and the type it returns as follows:
+
+{{{
+    /* right */
+    int *foo, *bar;
+    struct foobar *my_function(int *arg);
+    int *p = (int *)malloc(sizeof(int));
+    /* wrong */
+    int* foo, * bar;
+    struct foobar * my_function(int* arg);
+    int* p = (int*)malloc(sizeof(int));
 }}}
 
 If you are working on PVFS code additional guidelines are provided in [https://www.orangefs.org/trac/orangefs/wiki/PVFS%20Issues#BracketsandIndentation PVFS Brackets and Indentation].
@@ -189,12 +220,12 @@ If there is a particular structure that you are frequently dynamically allocatin
 
 {{{
 /* returns a pointer to new structure on success, null on failure */
-struct foo* alloc_foo(void);
+struct foo *alloc_foo(void);
 
 and
 
 /* no return value */
-void dealloc_foo(struct foo*);
+void dealloc_foo(struct foo *);
 }}}
 
 ==== Keeping up with work in progress ====
