@@ -83,40 +83,40 @@ Note this format enables the use of Doxygen for automatically documenting your c
 Brackets are of course used to delineate blocks of code contained within loops, conditional statements, or functions.  For clarity, ''any'' statement executed within a conditional or loop should be enclosed in brackets, even if it is just one line.  For example:
 
 {{{
-if(something true)
+if (something true)
 {
-   do_something;
+    do_something;
 }
 }}}
 and ''not''
 {{{
 if(something true)
-   do_something;
+    do_something;
 }}}
 
 Each bracket gets it's own line in the source code and must line up with its corresponding bracket in the same column.
 
-Indentation is also very important to writing clear code.  The easiest rule to remember is that any new set of brackets should add a level of indentation for the code contained within it.  This holds for functions, loops, and conditionals.  The following is an example:
+Indentation is also very important to writing clear code.  The easiest rule to remember is that any new set of brackets should add a level of indentation for the code contained within it.  This holds for functions, loops, and conditionals.  Indentation should be 4 spaces and not use tabs.  The following is an example:
 
 {{{
 int foofunction(int x)
 {
 
-   int y = 0;
+    int y = 0;
 
-   if(x <= 0)
-   {
-      do some stuff;
-   }
-   else
-   {
-      for(y = 0; y > x; y++)
-      {
-         do lots of stuff;
-      }
-   }
+    if(x <= 0)
+    {
+        do some stuff;
+    }
+    else
+    {
+        for (y = 0; y > x; y++)
+        {
+            do lots of stuff;
+        }
+    }
 
-   return(0);
+    return(0);
 }
 }}}
 
@@ -181,9 +181,10 @@ If you are using a header file in several locations, it is easy to create a situ
 
 #include<bmi_types.h>
 
-struct foo{
-   int x;
-   int y;
+struct foo
+{
+    int x;
+    int y;
 };
 
 int foo_function(double a, double b);
@@ -206,8 +207,8 @@ A similar argument applies to memory regions that are dynamically allocated.  An
 foopointer = (struct foostruct)malloc(sizeof(struct foostruct));
 if(foopointer == NULL)
 {
-   /* alloc failed */
-   return(some error value);
+    /* alloc failed */
+    return(some error value);
 }
 memset(foopointer, 0, sizeof(struct foostruct));
 }}}
@@ -257,10 +258,10 @@ If you are passing in pointers as arguments to a function, but ''do not'' wish f
 {{{
 int string_key(const char *key, const char *id_string)
 {
-   /* within this function it is now impossible to accidentally modify 
-    * the character strings pointed to by key or id_string
-    */
-   return(0);
+    /* within this function it is now impossible to accidentally modify 
+     * the character strings pointed to by key or id_string
+     */
+    return(0);
 }
 }}}
 
@@ -287,18 +288,18 @@ Try to avoid using the select system call and use poll in its place.  Poll scale
 Be careful with regards to which functions you use when doing simple string parsing.  Some of the functions provided in {{string.h}}} are dangerous to use, either because they do not return error values, or because they alter their arguments.  Most of these issues are documented in the man pages.  One common example occurs when an integer value must be read out of a string.  In this case, it is better to use sscanf than atoi:
 
 {{{
-   char number_string[] = "300";
-   int my_number = -1;
-   ret = -1;
+    char number_string[] = "300";
+    int my_number = -1;
+    ret = -1;
 
-   /* if you use sscanf, you can check the return value */
-   ret = sscanf(number_string, "%d", &my_number);
-   if(ret < 1)
-   {
-      return an error;
-   }
-   /* as opposed to atoi, which will not tell you if it fails */
-   my_number = atoi(number_string);
+    /* if you use sscanf, you can check the return value */
+    ret = sscanf(number_string, "%d", &my_number);
+    if(ret < 1)
+    {
+        return an error;
+    }
+    /* as opposed to atoi, which will not tell you if it fails */
+    my_number = atoi(number_string);
 }}}
 
 ==== Abstraction ====
@@ -324,11 +325,11 @@ int (*send_message_generic)(void*, int) = NULL;
 
 if(something is true)
 {
-   send_message_generic = send_message_one;
+    send_message_generic = send_message_one;
 }
 else
 {
-   send_message_generic = send_message_two;
+    send_message_generic = send_message_two;
 }
 
 
