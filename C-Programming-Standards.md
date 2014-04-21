@@ -125,6 +125,7 @@ There should be a space placed around every binary operator (including =, <, >=,
 {{{
     /* this is right */
     foo = avar * somefunc(bvar, (cvar * dvar) + 1);
+
     /* this is wrong */
     foo=avar*somefunc(bvar,cvar*dvar+1);
 }}}
@@ -136,11 +137,14 @@ The dereference operator should be adjacent to the variable it pertains to and h
     int *foo, *bar;
     struct foobar *my_function(int *arg);
     int *p = (int *)malloc(sizeof(int));
+
     /* wrong */
     int* foo, * bar;
     struct foobar * my_function(int* arg);
     int* p = (int*)malloc(sizeof(int));
 }}}
+
+Readability is more important that reducing the number of lines of code or the width of the code.  White space and logical alignment improves readability.  Put blank lines in the code to improve readability, and to distinguish different logical steps of the code.  This does not mean put a blank line after EVERY line or to put multiple blank lines inside of a function (though between they may be useful in some cases).
 
 If you are working on PVFS code additional guidelines are provided in [https://www.orangefs.org/trac/orangefs/wiki/PVFS%20Issues#BracketsandIndentation PVFS Brackets and Indentation].
 === Hints for writing maintainable code ===
