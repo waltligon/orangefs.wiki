@@ -24,7 +24,7 @@ as the struct so that programmers updating them do no have to search for
 them.
 
 protocol req and resp structs are normally freed in a function in
-src/proto/PINT-le-bytefield.c lebf\_proto\_release().
+src/proto/PINT-le-bytefield.c lebf\_decode\_release().
 
 ### OIDs and SIDs
 
