@@ -40,5 +40,6 @@ may not be applicable to other projects.
   - \[wiki:"C Programming Standards" C Programming\]
   - Documentation with \[wiki:"Intro to Doxygen" Doxygen\]
   - Specific \[wiki:"PVFS Issues"\]
+  - \[wiki:"PVFS Code Notes"\]
 
 \[wiki:"WikiStart" Back to OrangeFS page\]
