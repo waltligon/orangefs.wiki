@@ -17,7 +17,7 @@ The following are distributions that are provided with OrangeFS:
 
   - Distribution "basic\_dist" - files are stored in one datafile.
   - No parameters.
-  - Distribution simple\_stripe" - files are striped round-robin with a
+  - Distribution "simple\_stripe" - files are striped round-robin with a
     fixed size stripe.
   - Parameter "strip\_size" - integer number of bytes per block written
     to all datafiles.
@@ -55,8 +55,10 @@ extended attributes on the desired directory as
     prompt# setfattr -n "user.pvfs2.dist_params" -v "strip_size:4096" /mnt/pvfs2/directory
 
 You can specify more than one "parameter:value" pair by separating them
-with commas. You can also specify the number of datafiles to stripe
-across:
+with commas.
+
+You can also specify the number of datafiles to stripe
+    across:
 
     prompt# setfattr -n "user.pvfs2.num_dfiles" -v "16" /mnt/pvfs2/directory
 
