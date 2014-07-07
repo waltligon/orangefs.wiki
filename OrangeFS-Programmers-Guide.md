@@ -7,5 +7,7 @@ documentation.
     access OrangeFS bypassing the Linux kernel
   - \[wiki:"Distributions"\] - Distributions control how data is
     distributed among the servers in a file system
+  - \[wiki: "Object Interface"\] - Functionality of OrangeFS dealing
+    with access to individual data files
 
 \[wiki:"" "Return to OrangeFS Main Page"\]
