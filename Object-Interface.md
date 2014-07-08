@@ -76,4 +76,105 @@ non-negative object number is specified.
 
 All of these modifications are included in libpvfs2 as well as libofs
 
+## Example implementation
+
+Below is an example implementation of how a user might write out to
+individual data files using the object interface. Be sure to include all
+headers that are in these programs to properly make use of the programs.
+
+    #define _LARGEFILE_SOURCE 1
+    #define _LARGEFILE64_SOURCE 1
+    #include <features.h>
+    #include <sys/uio.h>
+    #include <stdio.h>
+    #include <stdlib.h>
+    #include <pvfs2.h>
+    #include <pvfs2-usrint.h>
+    
+    int main(int argc, char *argv[])
+    {
+        int fd;
+        int array[256000];
+    
+        int i = 0;
+        for(;i < 256000; i++){
+            array[i] = i;   
+        }
+        fd = pvfs_creat_object("/mnt/kirbyOrange/testForC.txt", 0777);
+    
+        fd = pvfs_open_object(fd, 1);
+    
+        pvfs_write(fd, array, 256000 * sizeof(int));
+        fd = pvfs_open_object(fd, 0);
+        i = 0;
+        for(;i < 256000; i++){
+            array[i] = 1;   
+        }
+    
+        pvfs_write(fd, array, 256000 * sizeof(int));
+    
+        fd = pvfs_open_object(fd, 2);
+        i = 0;
+        for(;i < 256000; i++){
+            array[i] = 2;   
+        }
+    
+        pvfs_write(fd, array, 256000 * sizeof(int));
+    
+        fd = pvfs_open_object(fd, 3);
+        i = 0;
+        for(;i < 256000; i++){
+            array[i] = 3;   
+        }
+    
+        pvfs_write(fd, array, 256000 * sizeof(int));
+        
+    
+        pvfs_close(fd);
+        
+        return 0;
+    }
+
+Next is an example implementation of how a user might read from an
+individual data file using the object interface
+
+    #define _LARGEFILE_SOURCE 1
+    #define _LARGEFILE64_SOURCE 1
+    #include <features.h>
+    #include <sys/uio.h>
+    #include <stdio.h>
+    #include <stdlib.h>
+    #include <pvfs2.h>
+    #include <pvfs2-usrint.h>
+    
+    int main(int argc, char *argv[])
+    {
+        int fd1, fd2;
+        int array[1024 * 1024];
+        int bytes_read = 1;
+    
+        fd1 = pvfs_open("/mnt/kirbyOrange/testForC.txt", O_RDONLY);
+        fd1 = pvfs_open_object(fd1, 2);
+        fd2 = creat("/home/kirby/PVFSSource/testPVFS/src/testForCcopy.txt", 0777);
+    
+        while(bytes_read > 0)
+        {
+            bytes_read = pvfs_read(fd1, array, (1024 * 1024 * sizeof(int)));
+            if (bytes_read < 0)
+            {
+                fprintf(stderr, "error on read\n");
+                exit(-1);
+            }
+            if (bytes_read > 0)
+            {
+                write(fd2, array, bytes_read);
+            }
+        }
+    
+        pvfs_close(fd1);
+        close(fd2);
+        
+        return 0;
+    }
+
 \[wiki:"" "Return to OrangeFS Main Page"\]
