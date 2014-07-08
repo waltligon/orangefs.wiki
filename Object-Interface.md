@@ -26,9 +26,10 @@ only one slight modification, the ability to create a file with as many
 data files as the user requests (regardless of how many servers are
 available).
 
-## API Modification
+## Sysint (State Machine) Modification
 
-The next modification was to incorporate new sysint function calls.
+The next modification was to incorporate new sysint (sys-io.sm) function
+calls.
 
     PVFS_sys_io_object
          * Same parameters as PVFS_sys_io with the addition of an object number at the end
@@ -42,9 +43,37 @@ function prototype. This object number is then passed into the client
 side state machine through this function and placed in a new variable in
 the state machine pointer called object\_num. This object number is used
 in the state machine in the io\_find\_target\_datafiles function to pick
-out an individual data file rather than pull out all the datafiles.
+out an individual data file rather than pull out all the data files.
 
 Also the functionality of PVFS\_sys\_io, PVFS\_isys\_io, PVFS\_sys\_read
 and PVFS\_sys\_write remains the same as from previous implementations.
+
+## More Posix Like API's
+
+Lastly the final modification to incorporate the object interface at a
+user level is the incorporation of a few more function calls for the
+user
+
+    pvfs_creat_object
+         * Takes the same parameters as pvfs_creat
+    pvfs_open_object
+         * Takes an file descriptor and object number
+
+These last few functions are used to incorporate the object interface at
+a user level. pvfs\_creat\_object is the same as the pvfs\_creat except
+that the function passes one more flag, O\_OBJ. This flag is used set
+the distribution to object distribution and the number of data files to
+a current default (4 data files). From there the object number is set to
+a default -1, meaning that the file will be treated normally until a non
+negative integer is specified for the object number. This is where
+pvfs\_open\_object comes into play. pvfs\_open\_object allows the user
+to select a specific object number for what data file needs to be
+viewed/modified (currently can only be 0-3). The other function calls,
+being pvfs\_read and pvfs\_write, should work exactly the same as if no
+non-negative object number is specified.
+
+## Notes
+
+All of these modifications are included in libpvfs2 as well as libofs
 
 \[wiki:"" "Return to OrangeFS Main Page"\]
