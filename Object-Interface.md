@@ -177,4 +177,18 @@ individual data file using the object interface
         return 0;
     }
 
+## Get Handles State Machine
+
+Also incorporated with the new object interface is a new state machine.
+Called the gethandles state machine, it piggybacks the getattr state
+machine and uses the getattr functionality to retrieve metadata. In
+later implementations, the user will be given access to be able to pull
+data file handles, store them locally on a program and send them back
+into OrangeFS acache. This means that if a program needs to access
+information, it can more quickly access the information without as many
+lookups in the file system, the user will be able to put in the final
+address of the file that they want to access where the new functionality
+will put it into acache so that the user may more instantaneously access
+information from the file system.
+
 \[wiki:"" "Return to OrangeFS Main Page"\]
