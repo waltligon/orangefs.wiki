@@ -38,8 +38,8 @@ v.\<major\>.\<minor\>.\<sub\>''
 
 <!-- end list -->
 
-  - Run ''./prepare'' from the working copy. Also run ''./prepare'' from
-    the src/client/webpack directory.
+  - Run ''./prepare'' from the working copy. Also run ''./prepare.sh''
+    from the src/client/webpack directory.
 
 '''Note:''' This must be a version of autoconf newer than 2.59 or the
 generated files will be incorrect. Version 2.65 of autoconf works, not
