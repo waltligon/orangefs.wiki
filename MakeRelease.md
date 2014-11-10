@@ -143,10 +143,11 @@ sure on the minimum acceptable version.
 
 <!-- end list -->
 
-  - ./maint/pvfs2-options-parser.pl \<new release\>
+  - ./maint/pvfs2-RoboHelp-parser.pl \<version\>
     ./src/common/misc/server-config.c ./include/pvfs2-debug.h \>
-    ./doc/pvfs-config-options.php
-  - this creates the online doc of config file options
+    ./config-file.htm
+  - Send the resulting config-file.htm to Suzie Medders for inclusion in
+    the documentation.
 
 <!-- end list -->
 
