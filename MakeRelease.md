@@ -4,7 +4,8 @@
 
   - Prerequisites
   - write access to SVN
-  - identified the branch/code base for the release
+  - identified the branch/code base for the release (Should be named
+    v.\<major\>.\<minor\>.\<sub\>)
 
 <!-- end list -->
 
@@ -37,7 +38,8 @@ v.\<major\>.\<minor\>.\<sub\>''
 
 <!-- end list -->
 
-  - Run ''./prepare'' from the working copy.
+  - Run ''./prepare'' from the working copy. Also run ''./prepare'' from
+    the src/client/webpack directory.
 
 '''Note:''' This must be a version of autoconf newer than 2.59 or the
 generated files will be incorrect. Version 2.65 of autoconf works, not
@@ -75,15 +77,6 @@ sure on the minimum acceptable version.
 
   - Copy tarball (orangefs-\<major\>.\<minor\>.\<sub\>.tar.gz) from last
     step to /web/orangefs/downloads/\<major\>.\<minor\>.\<sub\>/source/
-
-<!-- end list -->
-
-  - If necessary, have Mike Marshall (hubcap@omnibond.com) or Martin
-    Brandenburg (martin@omnibond.com) create a webpack for the new
-    release. To use the old webpack, copy it from the prior release and
-    rename it.
-  - Put the new webpack in
-    /web/orangefs/downloads/\<major\>.\<minor\>.\<sub\>/source/orangefs\_webpack-\<major\>.\<minor\>.\<sub\>.tar.gz
 
 <!-- end list -->
 
