@@ -41,5 +41,6 @@ may not be applicable to other projects.
   - Documentation with \[wiki:"Intro to Doxygen" Doxygen\]
   - Specific \[wiki:"PVFS Issues"\]
   - \[wiki:"PVFS Code Notes"\]
+  - \[wiki:"Testing" Buildbot Testing\]
 
 \[wiki:"WikiStart" Back to OrangeFS page\]
