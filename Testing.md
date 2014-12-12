@@ -8,7 +8,7 @@ Go to builders-\>Your builder. Select the options you want on the left
 and click "force build" when you are ready. You can run one build at a
 time.
 
-Buildbot has five steps:
+'''OrangeFS buildbot testing has five steps:'''
 
 1\. Get the latest test scripts from SVN 2. Run the test scripts. This
 sets up the virtual cluster, builds, installs, and tests OrangeFS. This
