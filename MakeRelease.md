@@ -223,3 +223,5 @@ sure on the minimum acceptable version.
 
   - svn commit
   - In the comment, put the new release value.
+
+10\. '''Send out a notice to the user's list.'''
