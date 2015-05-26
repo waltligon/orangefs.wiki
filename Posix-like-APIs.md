@@ -158,6 +158,6 @@ false and non-zero for true.
 All of these hints except CACHE are only used if a file is created.
 OrangeFS files cannot change their distribution and layout once the file
 is created. The CACHE flag can be used on any open. Also note that hints
-can be used on pvfs\_open() and open(), but not fopen() calls. To used
+can be used on pvfs\_open() and open(), but not fopen() calls. To use
 buffered io with hints, create the file with open, then use fdopen() to
 add a stream.
