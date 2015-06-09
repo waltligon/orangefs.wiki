@@ -54,13 +54,10 @@ sure on the minimum acceptable version.
   - Steps
   - Change into the working copy of the tag in the directory above
     orangefs-\<major\>.\<minor\>.\<sub\>
-  - Create exclude from file with contents, one per line, of:
-  - ''.svn, dokan, ldap-windows, openssl-windows, install-windows''
-  - Create tarball using ''tar --exclude-from=\<exclude filename\> -czvf
+  - Create tarball using ''tar --exclude=.svn -czvf
     orangefs-\<major\>.\<minor\>.\<sub\>.tar.gz
-    orangefs-\<major\>.\<minor\>.\<sub\>'' (e.g. ''tar
-    --exclude-from=exclude-files -czf orangefs-2.8.4.tar.gz
-    orangefs-2.8.4'')
+    orangefs-\<major\>.\<minor\>.\<sub\>'' (e.g. ''tar --exclude=.svn
+    -czf orangefs-2.8.4.tar.gz orangefs-2.8.4'')
 
 4\. '''Update the downloads directory on the web server'''
 
@@ -148,6 +145,14 @@ sure on the minimum acceptable version.
     ./config-file.htm
   - Send the resulting config-file.htm to Suzie Medders for inclusion in
     the documentation.
+
+<!-- end list -->
+
+  - ./maint/pvfs2-options-parser.pl \<version\>
+    ./src/common/misc/server-config.c ./include/pvfs2-debug.h \>
+    ./doc/pvfs-config-options.php
+  - This generates code that displays the config file options from the
+    orangefs.org/documentation page.
 
 <!-- end list -->
 
