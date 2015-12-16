@@ -94,7 +94,7 @@ Interface functions and global variables in PVFS should use a standard naming co
 
    * The letters "PVFS" should only be prepended to functions and global variables that exist as part of an application level interface.  Some examples would be {{{PVFS_open}}} and {{{PVFS_read}}}.  For clarity, do not use this naming scheme for interfaces internal to PVFS.
    * Well defined internal PVFS interfaces should use the prefix "PINT" (this is short for "PVFS interface").  This should then be followed by an identifier for the interface, and then a description of what the particular function does.  Some examples are {{{PINT_flow_alloc}}}, {{{PINT_flow_free}}}, and {{{PINT_flow_post}}}.
-   * There are exceptions to the above rule.  For example, well defined interfaces that exist within a very distinct module of PVFS may use a different prefix.  Examples include the method functions within the BMI layer of PVFS communications have names such as {{{METH_tcp_send}}} and {{{METH_tcp_recv}}}.
+   * There are exceptions to the above rule.  For example, well defined interfaces that exist within a very distinct module of PVFS may use a different prefix.  Examples include the method functions within the BMI layer of PVFS communications have names such as {{{BMI_tcp_send}}} and {{{BMI_tcp_recv}}}.
    * Any variables that are globally visible should follow the rules listed above as well.  This naming convention is for both functions and global variables.
 
 ==== Brackets, Indentation, and Spacing ====
@@ -115,7 +115,7 @@ if(something true)
 
 Each bracket gets it's own line in the source code and must line up with its corresponding bracket in the same column.
 
-Indentation is also very important to writing clear code.  The easiest rule to remember is that any new set of brackets should add a level of indentation for the code contained within it.  This holds for functions, loops, and conditionals.  Indentation should be 4 spaces and not use tabs.  The following is an example:
+Indentation is also very important to writing clear code.  The easiest rule to remember is that any new set of brackets should add a level of indentation for the code contained within it.  This holds for functions, loops, and conditionals.  Indentation should be 4 spaces and should NOT use tabs.  The following is an example:
 
 {{{
 int foofunction(int x)
@@ -364,6 +364,8 @@ By all means, try to avoid the use of obscure coding tricks when writing softwar
    * nested switches
    * implicit type conversion
    * placing too much emphasis on making code small
+
+Some of these can be OK if used in a clear, well-documented manner.  In particular, goto can be used to break out of long loops on error and jump to the end of the function where it cleans up and exits.  It should never be used to implement loops or other complex code structures.
 
 ==== Locking data structures ====
 
