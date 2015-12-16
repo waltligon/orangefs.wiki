@@ -96,6 +96,7 @@ Interface functions and global variables in PVFS should use a standard naming co
    * Well defined internal PVFS interfaces should use the prefix "PINT" (this is short for "PVFS interface").  This should then be followed by an identifier for the interface, and then a description of what the particular function does.  Some examples are {{{PINT_flow_alloc}}}, {{{PINT_flow_free}}}, and {{{PINT_flow_post}}}.
    * There are exceptions to the above rule.  For example, well defined interfaces that exist within a very distinct module of PVFS may use a different prefix.  Examples include the method functions within the BMI layer of PVFS communications have names such as {{{BMI_tcp_send}}} and {{{BMI_tcp_recv}}}.
    * Any variables that are globally visible should follow the rules listed above as well.  This naming convention is for both functions and global variables.
+   * Avoid over used variable names such as "flag", "context", "cookie", etc. unless a variable has a very limited scope and is well commented.
 
 ==== Brackets, Indentation, and Spacing ====
 
