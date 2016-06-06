@@ -70,6 +70,17 @@
 
 <!-- end list -->
 
+  - For any of the files that you upload, make sure the permissions are
+    set correctly.
+  - Click on the file
+  - Click on ''Permissions'' (to your right)
+  - Click on ''Add more permissions''
+  - Grantee: Everyone
+  - Click on Open/Download box
+  - Click on ''Save''
+
+<!-- end list -->
+
   - Click on "current", then "source". You will see the previous
     release. Delete this tarball and upload the tarball that you created
     in Step 3.
