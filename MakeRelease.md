@@ -84,6 +84,7 @@
   - Click on "current", then "source". You will see the previous
     release. Delete this tarball and upload the tarball that you created
     in Step 3.
+  - Delete the ChangeLog and upload the ChangeLog for this release.
   - In the "current" directory, you will also see "win", "win32", and
     "win64". Update these directories with the latest windows
     executables, etc.
