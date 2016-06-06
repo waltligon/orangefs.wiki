@@ -1,106 +1,96 @@
 # How to Make an OrangeFS Release
 
-1\. '''Create release tag in SVN'''
+1\. '''Create a release tag in SVN'''
 
   - Prerequisites
   - write access to SVN
   - identified the branch/code base for the release (Should be named
-    v.\<major\>.\<minor\>.\<sub\>)
+    v.\<major\>.\<minor\>.\<sub\> in the branches subdirectory)
 
 <!-- end list -->
 
-  - Steps
   - create a tag in SVN against the code the release should be based on.
-    You can do this using: [BR](BR) ''svn copy
-    <https://www.orangefs.org/svn/orangefs/branches/>\<branch name\>
-    <https://www.orangefs.org/svn/orangefs/tags/>\<tag name\>''
+    You can do this using: ''svn copy
+    <https://dev.orangefs.org/svn/orangefs/branches/>\<branch name\>
+    <https://dev.orangefs.org/svn/orangefs/tags/>\<tag name\>''
+  - NOTE: The \<tag name\> should be of the format
+    ''v.\<major\>.\<minor\>.\<sub\>''
 
-The \<tag name\> should be of the format''
-v.\<major\>.\<minor\>.\<sub\>''
-
-2\. '''Update files in release tag'''
+2\. '''Working with files in the release tag'''
 
   - Prerequisites
   - Check out a working copy of the release tag created in the first
     step: [BR](BR) ''svn co
-    <https://www.orangefs.org/svn/orangefs/tags/>\<tag name\>
+    <http://dev.orangefs.org/svn/orangefs/tags/>\<tag name\>
     orangefs-\<major\>.\<minor\>.\<sub\>''
 
 <!-- end list -->
 
-  - Steps
-  - Update ''configure.ac'' to a release configuration by:
-  - Commenting out ''PVFS2\_VERSION\_PRE''
-  - Changing ''PVFS2\_VERSION\_MAJOR'', ''PVFS2\_VERSION\_MINOR'',
-    and/or ''PVFS2\_VERSION\_SUB'' as needed
-  - Un-commenting ''PVFS2\_VERSION\_RELEASE'' and setting it to
-    ''orangefs''
+  - NOTE: ''configure.ac'' and the ''ChangeLog'' will already be updated
+    in branch v.\<major\>.\<minor\>.\<sub\>. Now, v.2.9.x (or whatever
+    is the current version) will stay updated from trunk and be
+    continually tested as merges occur.
 
 <!-- end list -->
 
-  - Run ''./prepare'' from the working copy. Also run ''./prepare.sh''
-    from the src/client/webpack directory.
+  - NOTE: ''configure.ac'' was changed so the release information now
+    looks like this: 2.9.5-orangefs-REV-12402, where rev is the svn
+    revision at the time the code was released to the public. In trunk,
+    the version information says DEV instead of REV and is followed by
+    the current date and time instead of the rev number.
 
-'''Note:''' This must be a version of autoconf newer than 2.59 or the
-generated files will be incorrect. Version 2.65 of autoconf works, not
-sure on the minimum acceptable version.
+<!-- end list -->
 
-  - Update \!ChangeLog to include descriptions of updates between the
-    last release and the new release.
-  - Commit changes to the release tag
+  - Run ''./prepare'' from the working copy directory. Then, run
+    ''./prepare.sh'' from the src/client/webpack directory.
+  - Note: You must use a version of autoconf newer than 2.59 or the
+    generated files will be incorrect. Version 2.65 of autoconf works,
+    not sure on the minimum acceptable version.
 
 3\. '''Create tarball of release tag'''
 
-  - Steps
-  - Change into the working copy of the tag in the directory above
-    orangefs-\<major\>.\<minor\>.\<sub\>
-  - Create tarball using ''tar --exclude=.svn -czvf
+  - Change into the directory above orangefs-\<major\>.\<minor\>.\<sub\>
+  - Create tarball using this command: ''tar --exclude=.svn -czvf
     orangefs-\<major\>.\<minor\>.\<sub\>.tar.gz
     orangefs-\<major\>.\<minor\>.\<sub\>'' (e.g. ''tar --exclude=.svn
     -czf orangefs-2.8.4.tar.gz orangefs-2.8.4'')
 
-4\. '''Update the downloads directory on the web server'''
+4\. '''Upload files to amazon'''
 
   - Prerequisites
-  - Account on ofsweb001(130.127.236.49) with write access and sudo
-    capabilities. Note: everyone should have an eDir account on
-    ofsweb001.
-  - Steps
-  - Create directories to store the new release tarball, webpack, and
-    windows files: [BR](BR) mkdir -p
-    /web/orangefs/downloads/\<major\>.\<minor\>.\<sub\>/{source,win,win32,win64}
+  - Account on AWS Amazon with access to Omnibond's account.
+  - Ask Boyd Wilson to have an account setup for you.
 
 <!-- end list -->
 
-  - Copy tarball (orangefs-\<major\>.\<minor\>.\<sub\>.tar.gz) from last
-    step to /web/orangefs/downloads/\<major\>.\<minor\>.\<sub\>/source/
+  - Go to <https://aws.amazon.com>
+  - Click on "Sign in to the console"
+  - Click on "S3 Scalable Storage in the Cloud"
+  - Click on "download.orangefs.org" from the Bucket list
 
 <!-- end list -->
 
-  - If necessary, have Sam Sampson (sampson@omnibond.com) create the
-    windows files. To use the old files, rename and copy them into the
-    appropriate directories.
-  - Put the 64-bit file into
-    /web/orangefs/downloads/\<major\>.\<minor\>.\<sub\>/win64/orangefs-client-\<major\>.\<minor\>.\<sub\>-win64.zip
-  - Put the 32-bit file into
-    /web/orangefs/downloads/\<major\>.\<minor\>.\<sub\>/win32/orangefs-client-\<major\>.\<minor\>.\<sub\>-win32.zip
-  - Put the installation instructions in
-    /web/orangefs/downloads/\<major\>.\<minor\>.\<sub\>/win/install.txt
+  - Click on "current", then "source". You will see the previous
+    release. Delete this tarball and upload the tarball that you created
+    in Step 3.
+  - In the "current" directory, you will also see "win", "win32", and
+    "win64". Update these directories with the latest windows
+    executables, etc.
 
 <!-- end list -->
 
-  - Create a symbolic link in the old-releases directory to the current
-    release:
-  - cd into /web/orangefs/downloads/old-releases
-  - ln -s ../\<old release\> \<old release\>
+  - From the download.orangefs.org page, click on "releases".
+  - Create a directory for the new release and name it
+    \<major\>.\<minor\>.\<sub\>
+  - Click on the newly created directory and define four subdirectories,
+    "source", "win", "win32", "win64".
+  - Click on each subdirectory and upload the appropriate files into
+    each of them.
 
-<!-- end list -->
+5\. '''Notify Suzie Medders'''
 
-  - When ready to go live, create a symbolic link that points to the
-    LATEST version:
-  - cd /web/orangefs/downloads
-  - rm LATEST
-  - ln -s \<new release\> LATEST
+  - Ask Suzie Medders to update the webpage @ www.orangefs.org with any
+    information about the new release that you think necessary.
 
 5\. '''Update the documentation directory on the web server'''
 
@@ -179,54 +169,10 @@ sure on the minimum acceptable version.
     release\> tarball, which should contain descriptions of the changes
     made in this release.
 
-7\. '''Update the release version displayed on the web page'''
-
-  - cd /web/orangefs
-
-<!-- end list -->
-
-  - vi header.php
-
-<!-- end list -->
-
-  - update the variable pvfs\_latest\_release
-
-8\. '''Restarting the web site'''
-
-  - Restart the web site just to be sure that you are actually testing
-    your changes. A lot of things get cached. You will also want to
-    clear the cache in your web browser for the same reason.
-
-<!-- end list -->
-
-  - sudo /sbin/service httpd restart
-
-<!-- end list -->
-
-  - SIDENOTES:
-  - httpd conf files are located at /etc/httpd/conf and conf.d
-
 8\. '''Test'''
 
   - Download tarball, extract, configure, make, make install, make
     kmod\_install, and insmod to confirm all is well with the new
     tarball and links to documentation on orangefs.org are good, etc.
-
-9\. '''Update SVN'''
-
-  - When you are happy with all of your changes, update the SVN
-    repository. The ofswebsite's main components are stored here,
-    <https://www.orangefs.org/svn/ofswebsite/trunk/orangefs>. The
-    /web/orangefs directory already has an updatable copy of the
-    repository ready for you to commit any changes.
-
-<!-- end list -->
-
-  - cd /web/orangefs
-
-<!-- end list -->
-
-  - svn commit
-  - In the comment, put the new release value.
 
 10\. '''Send out a notice to the user's list.'''
