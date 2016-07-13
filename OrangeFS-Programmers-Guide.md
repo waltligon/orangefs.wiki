@@ -9,5 +9,6 @@ documentation.
     distributed among the servers in a file system
   - \[wiki:"Object Interface"\] - Functionality of OrangeFS dealing with
     access to individual data files
-
-\[wiki:"" "Return to OrangeFS Main Page"\]
+  - \[wiki:"Client Core Readahead Cache"\] - The client core readahead
+    cache can automatically turn small unaligned I/O into aligned block
+    I/O \[wiki:"" "Return to OrangeFS Main Page"\]
