@@ -108,6 +108,8 @@ Layouts can be provided to PVFS\_sys\_create call.
 
 Otherwise the default layout is PVFS\_SYS\_LAYOUT\_ROUND\_ROBIN.
 
+## Setting Layouts and Distributions via Hints
+
 Distributions and Layouts can be set for a new file through the
 PVFS\_hint parameter to pvfs\_open and its variants. Hints are
 constructed using PVFS\_add\_hint and specifying the hint type
@@ -123,6 +125,29 @@ specifying the desired value:
 
     fd = pvfs_open( PVFS_PATH "testfile", O_CREAT|O_RDWR|O_TRUNC|O_HINTS, 0644, myhint);
 ```
+
+Available file creation hints include:
+
+  - PVFS\_HINT\_LAYOUT\_NAME ("pvfs.hint.layout") specifies layout (an
+    int)
+  - PVFS\_HINT\_DISTRIBUTION\_NAME ("pvfs.hint.distribution") specifies
+    distribution (a string)
+  - PVFS\_HINT\_DISTIBUTION\_PV\_NAME ("pvfs.hint.distribution.pv")
+    specifies distribution parameter values
+  - PVFS\_HINT\_DFILE\_COUNT\_NAME ("pvfs.hint.dfile.count") specifies
+    the number of servers (an int)
+  - PVFS\_HINT\_SERVER\_LIST\_NAME ("pvfs.hint.server.list") specifies a
+    list of servers by number (string with a list of int values)
+  - PVFS\_HINT\_CACHE\_NAME ("pvfs.hint.cache") specifies a flag to turn
+    on or off the user-level cache (an int)
+
+Distribution parameters depend on the distribution. The default
+"simple\_stripe" distribution has one parameter "stripe\_size" which is
+an int. distribution parameters are provided in a string with the
+parameter name serparated from the value by a colon ":" and different
+parameters separated by a plus "+". Hints can be added in any order and
+unrecognized hints are ignored silently. Erroneous hint values (the hint
+is recognized but the value is wrong) cause an EINVAL to be returned.
 
 \[wiki:"OrangeFS Programmers Guide" "Return to OrangeFS Programmers
 Guide"\]
