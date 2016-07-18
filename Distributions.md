@@ -92,6 +92,9 @@ provided by OrangeFS:
   - servers are selected in random order but no server is used twice
   - PVFS\_SYS\_LAYOUT\_LIST
   - servers are selected in the order provided as a list
+  - PVFS\_SYS\_LAYOUT\_LOCAL
+  - the local server is selected as the one and only server - if the
+    local machine is not a server defaults to ROUND\_ROBIN
 
 Layouts can be provided to PVFS\_sys\_create call.
 
