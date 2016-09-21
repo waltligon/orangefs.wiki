@@ -40,4 +40,34 @@ follows:
   - \-L a string of integers delimited by colons ':' the first indicates
     how many more are in the list (the num\_dfiles) and the rest are
     from (0..N-1) based on the order they appear in the configuration
-    file's data handles section.
+    file's data handles section example: -L "4:2:4:6:8"
+
+ofs\_setdirhint sets one or more extended attributes on a directory
+which are referred to whenever a file is created in that directory in
+order to override default parameters. The distribution controls how data
+is distributed among dfiles and many have one or more parameters. The
+default distribution is "simple\_stripe" which implements striping with
+one parameter the "strip\_size" which indicates the number of bytes
+written to one dfile as a block before going to the next dfile and has a
+default of 65536. This should not be confused with "stripe size" which
+is the product of strip\_size and num\_dfiles. The layout controls the
+selection of servers that will contain a dfile. By default all servers
+will have one dfile, but other layouts are possible. The default layout
+is ROUND\_ROBIN which uses a random number to select the first server,
+and then continues sequentially. The RANDOM layout randomly selects all
+servers. The NONE layout uses exactly one server, and the LOCAL layout
+uses only a server running on the current node (if there is one). The
+LIST layout allows the specification of the exact servers and their
+ordering through the use of list.
+
+The hints set by ofs\_setdirhint are regular extended attributes and can
+be read, written, and removed through the usual interfaces including
+pvfs2-xattr. ofs\_setdirhint is intended only for setting directory hint
+extended attributes.
+
+Exmaple:
+
+ofs\_setdirhint --layout list --server\_list "2:1:3" my\_dir
+
+This forces files created in the "my\_dir" directory to have 2 dfiles
+using the 2nd and 4th server listed in the config file.
