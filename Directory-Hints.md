@@ -71,3 +71,6 @@ ofs\_setdirhint --layout list --server\_list "2:1:3" my\_dir
 
 This forces files created in the "my\_dir" directory to have 2 dfiles
 using the 2nd and 4th server listed in the config file.
+
+\[wiki:"OrangeFS Programmers Guide" "Return to OrangeFS Programmers
+Guide"\]
