@@ -11,4 +11,8 @@ documentation.
     access to individual data files
   - \[wiki:"Client Core Readahead Cache"\] - The client core readahead
     cache can automatically turn small unaligned I/O into aligned block
-    I/O \[wiki:"" "Return to OrangeFS Main Page"\]
+    I/O
+  - \[wiki:"Directory Hints"\] - How to set hints on directories that
+    control how files are created
+
+\[wiki:"" "Return to OrangeFS Main Page"\]
