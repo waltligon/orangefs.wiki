@@ -62,8 +62,19 @@ ordering through the use of list.
 
 The hints set by ofs\_setdirhint are regular extended attributes and can
 be read, written, and removed through the usual interfaces including
-pvfs2-xattr. ofs\_setdirhint is intended only for setting directory hint
-extended attributes.
+utilities such as pvfs2-xattr, setfattr, and getfattr. ofs\_setdirhint
+is intended only for setting directory hint extended attributes.
+
+Attribute names are:
+
+  - user.pvfs.dist\_name
+  - user.pvfs.dist\_param
+  - user.pvfs.num\_dfiles
+  - user.pvfs.layout
+  - user.pvfs.server\_list
+
+All of which have strings for their values (when the hint has an integer
+argument it is represented as a string).
 
 Exmaple:
 
