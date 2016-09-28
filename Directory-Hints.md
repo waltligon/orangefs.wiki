@@ -13,7 +13,7 @@ options include:
   - \-V or --Version - print Version info
   - \-i or --interactive - ask before setting hints
   - \-d or --debug - print debugging info
-  - \-r or --recursive - remove directories and their contents
+  - \-r or --recursive - recurse directories and their contents
 
 These are directory hints (each takes an argument):
 
