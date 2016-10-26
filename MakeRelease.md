@@ -84,7 +84,11 @@
   - Click on "current", then "source". You will see the previous
     release. Delete this tarball and upload the tarball that you created
     in Step 3.
-  - Delete the ChangeLog and upload the ChangeLog for this release.
+  - Delete ChangeLog.txt, upload ChangeLog for this release, rename to
+    ChangeLog.txt, and change the property for this file as follows:
+  - Select properties from the Actions pulldown menu
+  - Click on Metadata
+  - Make sure that key=Content-Type with Value=text/plain
   - In the "current" directory, you will also see "win", "win32", and
     "win64". Update these directories with the latest windows
     executables, etc.
