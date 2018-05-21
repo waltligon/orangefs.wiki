@@ -8,22 +8,13 @@
   - ''\!ChangeLog'' and ''configure.ac'' in trunk
     (<https://dev.orangefs.org/svn/orangefs/trunk>) should be updated
     with release information and version number, respectively.
-
-<!-- end list -->
-
   - v.2.9.x branch should be updated with the changes to ''\!ChangeLog''
     and ''configure.ac'' from trunk.
-
-<!-- end list -->
-
   - ''configure.ac'' was changed so the release information now looks
     like this: 2.9.5-orangefs-REV-12402, where rev is the svn revision
     of v.2.9.x at the time the code was released to the public. In
     trunk, the version information says DEV instead of REV and is
     followed by the current date and time instead of the rev number.
-
-<!-- end list -->
-
   - the SVN rev number for v.2.9.x should correspond to the value given
     in PVFS2\_VERSION\_PRE in ''configure.ac'', after v.2.9.x is
     updated.
