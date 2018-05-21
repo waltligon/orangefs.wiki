@@ -5,9 +5,6 @@
   - Prerequisites
   - code to be released should be the HEAD of v.2.9.x
     (<https://dev.orangefs.org/svn/orangefs/branches/v.2.9.x>).
-
-<!-- end list -->
-
   - ''\!ChangeLog'' and ''configure.ac'' in trunk
     (<https://dev.orangefs.org/svn/orangefs/trunk>) should be updated
     with release information and version number, respectively.
