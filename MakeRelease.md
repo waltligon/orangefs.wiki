@@ -5,11 +5,11 @@
   - Prerequisites
   - code to be released should be the HEAD at
     <https://dev.orangefs.org/svn/orangefs/branches/v.2.9.x>
-  - ''ChangeLog'' and configure.ac in trunk
+  - \!ChangeLog and ''configure.ac'' in trunk
     (<https://dev.orangefs.org/svn/orangefs/trunk>) should be updated
     with release information and version number, respectively.
-  - v.2.9.x branch should be updated with the changes to ''ChangeLog''
-    and configure.ac from trunk.
+  - v.2.9.x branch should be updated with the changes to \!ChangeLog and
+    configure.ac from trunk.
   - the SVN rev number for v.2.9.x should correspond to the value given
     in PVFS2\_VERSION\_PRE in configure.ac, after v.2.9.x is updated.
 
@@ -29,7 +29,7 @@
 
 <!-- end list -->
 
-  - NOTE: ''configure.ac'' and the ''ChangeLog'' will already be updated
+  - NOTE: ''configure.ac'' and the \!ChangeLog will already be updated
     in tag v.\<major\>.\<minor\>.\<sub\>.
 
 <!-- end list -->
