@@ -35,11 +35,6 @@
 
 <!-- end list -->
 
-  - NOTE: ''configure.ac'' and the ''\!ChangeLog'' will already be
-    updated in tag v.\<major\>.\<minor\>.\<sub\>.
-
-<!-- end list -->
-
   - Run ''./prepare'' from the working copy directory. Then, run
     ''./prepare.sh'' from the src/client/webpack directory.
 
@@ -54,8 +49,8 @@
   - Change into the directory above orangefs-\<major\>.\<minor\>.\<sub\>
   - Create tarball using this command: [BR](BR) ''tar --exclude=.svn
     -czvf orangefs-\<major\>.\<minor\>.\<sub\>.tar.gz
-    orangefs-\<major\>.\<minor\>.\<sub\>'' (e.g. ''tar --exclude=.svn
-    -czf orangefs-2.8.4.tar.gz orangefs-2.8.4'')
+    orangefs-\<major\>.\<minor\>.\<sub\>'' [BR](BR)(e.g. ''tar
+    --exclude=.svn -czf orangefs-2.8.4.tar.gz orangefs-2.8.4'')
 
 4\. '''Upload files to amazon'''
 
