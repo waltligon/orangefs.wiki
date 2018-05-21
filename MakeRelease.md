@@ -3,8 +3,8 @@
 1\. '''Create a release tag in SVN'''
 
   - Prerequisites
-  - code to be released should be the HEAD at
-    <https://dev.orangefs.org/svn/orangefs/branches/v.2.9.x>
+  - code to be released should be the HEAD of v.2.9.x
+    (<https://dev.orangefs.org/svn/orangefs/branches/v.2.9.x>).
   - ''\!ChangeLog'' and ''configure.ac'' in trunk
     (<https://dev.orangefs.org/svn/orangefs/trunk>) should be updated
     with release information and version number, respectively.
@@ -55,8 +55,8 @@
 3\. '''Create tarball of release tag'''
 
   - Change into the directory above orangefs-\<major\>.\<minor\>.\<sub\>
-  - Create tarball using this command: ''tar --exclude=.svn -czvf
-    orangefs-\<major\>.\<minor\>.\<sub\>.tar.gz
+  - Create tarball using this command: [BR](BR) ''tar --exclude=.svn
+    -czvf orangefs-\<major\>.\<minor\>.\<sub\>.tar.gz
     orangefs-\<major\>.\<minor\>.\<sub\>'' (e.g. ''tar --exclude=.svn
     -czf orangefs-2.8.4.tar.gz orangefs-2.8.4'')
 
@@ -70,13 +70,15 @@
 
   - Go to <https://aws.amazon.com>
   - Click on "Sign in to the console"
-  - Click on "S3 Scalable Storage in the Cloud"
-  - Click on "download.orangefs.org" from the Bucket list
+  - Enter your credentials
+  - Click on "S3" under the Storage title
+  - Scroll down to "download.orangefs.org" and click on it. You will see
+    three folders: current, patches, and releases.
 
 <!-- end list -->
 
-  - For any of the files that you upload, make sure the permissions are
-    set correctly.
+  - NOTE: For any of the files that you upload, make sure the
+    permissions are set correctly.
   - Click on the file
   - Click on ''Permissions'' (to your right)
   - Click on ''Add more permissions''
