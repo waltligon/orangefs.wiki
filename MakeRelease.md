@@ -3,7 +3,6 @@
 1\. '''Create a release tag in SVN'''
 
   - Prerequisites
-  - write access to SVN
   - identified the branch/code base for the release (Should be named
     v.\<major\>.\<minor\>.\<sub\> in the branches subdirectory)
 
