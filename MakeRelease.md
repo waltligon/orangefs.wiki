@@ -3,21 +3,25 @@
 1\. '''Create a release tag in SVN'''
 
   - Prerequisites
-  - identified the branch/code base for the release (Should be named
-    v.\<major\>.\<minor\>.\<sub\> in the branches subdirectory)
+  - code to be released should be the HEAD at
+    <https://dev.orangefs.org/svn/orangefs/branches/v.2.9.x>
+  - ChangeLog and configure.ac in trunk
+    (<https://dev.orangefs.org/svn/orangefs/trunk>) should be updated
+    with release information and veresion number, respectively.
+  - v.2.9.x branch shoudld be updated with the changes to ChangeLog and
+    configure.ac from trunk.
+  - the SVN rev number for v.2.9.x should correspond to the value given
+    in PVFS2\_VERSION\_PRE in configure.ac.
 
 <!-- end list -->
 
-  - create a tag in SVN against the code the release should be based on.
-    You can do this using: ''svn copy
-    <https://dev.orangefs.org/svn/orangefs/branches/>\<branch name\>
-    <https://dev.orangefs.org/svn/orangefs/tags/>\<tag name\>''
-  - NOTE: The \<tag name\> should be of the format
-    ''v.\<major\>.\<minor\>.\<sub\>''
+  - create a tag in SVN: ''svn copy
+    <https://dev.orangefs.org/svn/orangefs/branches/v.2.9.x>
+    <https://dev.orangefs.org/svn/orangefs/tags/>\<tag name\>'', where
+    \<tag name\> is ''v.\<major\>.\<minor\>.\<sub\>''
 
 2\. '''Working with files in the release tag'''
 
-  - Prerequisites
   - Check out a working copy of the release tag created in the first
     step: [BR](BR) ''svn co
     <http://dev.orangefs.org/svn/orangefs/tags/>\<tag name\>
@@ -26,22 +30,23 @@
 <!-- end list -->
 
   - NOTE: ''configure.ac'' and the ''ChangeLog'' will already be updated
-    in branch v.\<major\>.\<minor\>.\<sub\>. Now, v.2.9.x (or whatever
-    is the current version) will stay updated from trunk and be
-    continually tested as merges occur.
+    in tag v.\<major\>.\<minor\>.\<sub\>.
 
 <!-- end list -->
 
   - NOTE: ''configure.ac'' was changed so the release information now
     looks like this: 2.9.5-orangefs-REV-12402, where rev is the svn
-    revision at the time the code was released to the public. In trunk,
-    the version information says DEV instead of REV and is followed by
-    the current date and time instead of the rev number.
+    revision of v.2.9.x at the time the code was released to the public.
+    In trunk, the version information says DEV instead of REV and is
+    followed by the current date and time instead of the rev number.
 
 <!-- end list -->
 
   - Run ''./prepare'' from the working copy directory. Then, run
     ''./prepare.sh'' from the src/client/webpack directory.
+
+<!-- end list -->
+
   - Note: You must use a version of autoconf newer than 2.59 or the
     generated files will be incorrect. Version 2.65 of autoconf works,
     not sure on the minimum acceptable version.
