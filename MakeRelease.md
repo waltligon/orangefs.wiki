@@ -63,7 +63,7 @@
   - Go to <https://aws.amazon.com>
   - Click on "Sign in to the console"
   - Enter your credentials
-  - Click on "S3" under the Storage title
+  - Click on "S3" under "Storage"
   - Scroll down to "download.orangefs.org" and click on it. You will see
     three folders: current, patches, and releases.
 
@@ -83,12 +83,16 @@
     in Step 3.
   - Delete ChangeLog.txt, upload ChangeLog for this release, rename to
     ChangeLog.txt, and change the property for this file as follows:
-  - Select properties from the Actions pulldown menu
-  - Click on Metadata
-  - Make sure that key=Content-Type with Value=text/plain
+  - Click on the "Properties" tab
+  - Click in the "Metadata" box
+  - Make sure that key=Content-Type with Value=text/plain. Add this
+    information, if it's not already there.
+  - Ensure that permissions are set correctly.
   - In the "current" directory, you will also see "win", "win32", and
     "win64". Update these directories with the latest windows
-    executables, etc.
+    executables.
+  - NOTE: The windows executables are generated separately from the
+    current release ... See windows maintainer.
 
 <!-- end list -->
 
