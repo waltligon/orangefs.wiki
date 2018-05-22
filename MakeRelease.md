@@ -72,11 +72,9 @@
   - NOTE: For any of the files that you upload, make sure the
     permissions are set correctly.
   - Click on the file
-  - Click on ''Permissions'' (to your right)
-  - Click on ''Add more permissions''
-  - Grantee: Everyone
-  - Click on Open/Download box
-  - Click on ''Save''
+  - Click on ''Permissions'' tab
+  - Click on ''Everyone'' under ''Public access''
+  - Click on ''Read object'' and then ''Save''
 
 <!-- end list -->
 
