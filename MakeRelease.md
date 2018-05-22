@@ -81,18 +81,21 @@
   - Click on "current", then "source". You will see the previous
     release. Delete this tarball and upload the tarball that you created
     in Step 3.
-  - Delete ChangeLog.txt, upload ChangeLog for this release, rename to
-    ChangeLog.txt, and change the property for this file as follows:
+  - Delete \!ChangeLog.txt, upload \!ChangeLog for this release, rename
+    to \!ChangeLog.txt, and change the property for this file as
+    follows:
   - Click on the "Properties" tab
   - Click in the "Metadata" box
   - Make sure that key=Content-Type with Value=text/plain. Add this
     information, if it's not already there.
   - Ensure that permissions are set correctly.
   - In the "current" directory, you will also see "win", "win32", and
-    "win64". Update these directories with the latest windows
-    executables.
-  - NOTE: The windows executables are generated separately from the
-    current release ... See windows maintainer.
+    "win64". "win" contains ''install.txt'', "win32" contains the
+    executables for 32-bit machines, and "win64" contains executables
+    for 64-bit machines. Update these directories with the latest
+    windows executables.
+  - NOTE: The windows executables are generated from the current release
+    in a separate process ... See windows maintainer.
 
 <!-- end list -->
 
