@@ -192,4 +192,4 @@ server'''
     etc.
   - Verify that links on www.orangefs.org are working.
 
-10\. '''Send out a notice to the users' and developers' lists.'''
+8\. '''Send out a notice to the users' and developers' lists.'''
