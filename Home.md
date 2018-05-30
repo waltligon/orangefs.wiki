@@ -23,7 +23,7 @@ team. PVFS design characteristics that are common with OrangeFS include:
 
 ## Links
 
-  - \[<http://www.pvfs.org> PVFS Home Page\]: details on characteristics
+  - [PVFS Home Page](http://www.pvfs.org): details on characteristics
     of PVFS/OrangeFS.
 
 <!-- end list -->
