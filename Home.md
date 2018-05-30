@@ -14,47 +14,31 @@ development tends to be driven by input from users with specific needs.
 To become one of these users open a dialog with the OrangeFS development
 team. PVFS design characteristics that are common with OrangeFS include:
 
-  - Performance
-  - Reliability
-  - Optimized MPI-IO support
-  - Hardware Independence
-  - Painless Deployment
-  - Research Platform
+* Performance
+* Reliability
+* Optimized MPI-IO support
+* Hardware Independence
+* Painless Deployment
+* Research Platform
 
 ## Links
 
   - [PVFS Home Page](http://www.pvfs.org): details on characteristics
     of PVFS/OrangeFS.
 
-<!-- end list -->
-
   - [[OrangeFS Overview]]: more information about the philosophy
     and development of Orange.
-
-<!-- end list -->
 
   - [[Contribute]]: information about how you can contribute to
     the development of OrangeFS.
 
-<!-- end list -->
-
   - [[OrangeFS Projects]]: descriptions of the project currently
     under development at Clemson.
-
-<!-- end list -->
 
   - [[OrangeFS Developers Guide]]: information for code
     developers.
 
-<!-- end list -->
-
   - [[OrangeFS Programmers Guide]]: information for users writing
     programs that use OrangeFS.
 
-<!-- end list -->
-
   - [[Wiki Pages|Links]]: organized links to wiki pages.
-
-This wiki is driven by Trac - to find out more about Trac, including
-documentation for the wiki, see the Trac Start Page:
-\[wiki:TracStartPage\]
