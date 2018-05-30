@@ -28,32 +28,32 @@ team. PVFS design characteristics that are common with OrangeFS include:
 
 <!-- end list -->
 
-  - \[wiki:"OrangeFS Overview"\]: more information about the philosophy
+  - [[OrangeFS Overview]]: more information about the philosophy
     and development of Orange.
 
 <!-- end list -->
 
-  - \[wiki:"Contribute"\]: information about how you can contribute to
+  - [[Contribute]]: information about how you can contribute to
     the development of OrangeFS.
 
 <!-- end list -->
 
-  - \[wiki:"OrangeFS Projects"\]: descriptions of the project currently
+  - [[OrangeFS Projects]]: descriptions of the project currently
     under development at Clemson.
 
 <!-- end list -->
 
-  - \[wiki:"OrangeFS Developers Guide"\]: information for code
+  - [[OrangeFS Developers Guide]]: information for code
     developers.
 
 <!-- end list -->
 
-  - \[wiki:"OrangeFS Programmers Guide"\]: information for users writing
+  - [[OrangeFS Programmers Guide]]: information for users writing
     programs that use OrangeFS.
 
 <!-- end list -->
 
-  - \[wiki:Links "Wiki Pages"\]: organized links to wiki pages.
+  - [[Wiki Pages|Links]]: organized links to wiki pages.
 
 This wiki is driven by Trac - to find out more about Trac, including
 documentation for the wiki, see the Trac Start Page:
