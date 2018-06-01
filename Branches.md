@@ -5,18 +5,16 @@ SCM Branch | Owner | Status | Purpose
 -----------|-------|--------|--------
 B2O-Merge-Test | unknown | unknown | unknown
 OB-DBPF-OPEN-CACHE-REMOVE | unknown | unknown | unknown
-ORANGE-BECKY-BRANCH | unknown | unknown | unknown |   | Orange-Branch
-mtmoore | production | OrangeFS branch of PVFS2 
+ORANGE-BECKY-BRANCH | unknown | unknown | unknown
+Orange-Branch | mtmoore | production | OrangeFS branch of PVFS2 
 Orange-Branch-metadata-backup | unknown | unknown | unknown
-Orange-Elaine-Branch |  elaine | merged in mainline Orange-Branch 
-tree communications development **REMOVE** 
-Orange-Elaine-Distr-Dir-Branch |  elaine | development | distributed
-directories development |  | Orange-!FailOver-Becky
-unknown | unknown | unknown
-Orange-!FailOver-small-io | unknown | unknown | unknown
+Orange-Elaine-Branch |  elaine | merged in mainline Orange-Branch | tree communications development **REMOVE** 
+Orange-Elaine-Distr-Dir-Branch | elaine | development | distributed directories development
+Orange-FailOver-Becky | unknown | unknown | unknown
+Orange-FailOver-small-io | unknown | unknown | unknown
 Orange-Merge1 | unknown | unknown | unknown
-Orange-Migrate-Tools | unknown | unknown | unknown |  | Orange-mtmoore 
-mtmoore | development | **REMOVE**
+Orange-Migrate-Tools | unknown | unknown | unknown
+Orange-mtmoore | mtmoore | development | **REMOVE**
 WALT1 | unknown | unknown | unknown
 WALT2 | unknown | unknown | unknown
 WALT3 | unknown | unknown | unknown
@@ -38,18 +36,17 @@ kunkel-branch | unknown | unknown | unknown
 kunkel-hint-branch | unknown | unknown | unknown
 kunkel-migration-branch | unknown | unknown | unknown
 lockd-branch | unknown | unknown | unknown
-locking-branch | unknown | unknown | unknown |  | mtmoore-dbpf-txn
-mtmoore | development | Implement Berkeley DB TXN support in DBPF 
- orange-next | mtmoore | development | next major version of
-OrangeFS | | orangefs-2-8-3-20101113 | mtmoore |  release | OrangeFS
-2.8.3 2010.11.13 release | | orangefs-2-8-3-2011-03-23 | mtmoore 
-release | **REMOVE** | | orangefs-2-8-3-20110323 | mtmoore 
-release | OrangeFS 2.8.3 2011.03.23 release | | orangefs-2-8-4 
-mtmoore | release | OrangeFS 2.8.4 release | | orangefs-20100920 
-mtmoore | release | OrangeFS 2.8.3 2010.09.20 release 
-pfsck-branch | unknown | unknown | unknown |  | pnfs-merge | mtmoore 
-development | Merge existing and add new functionality to support pNFS
-on OrangeFS |  | posix-extensions-branch | unknown | unknown | unknown
+locking-branch | unknown | unknown | unknown
+mtmoore-dbpf-txn | mtmoore | development | Implement Berkeley DB TXN support in DBPF 
+orange-next | mtmoore | development | next major version of OrangeFS
+orangefs-2-8-3-20101113 | mtmoore |  release | OrangeFS 2.8.3 2010.11.13 release
+orangefs-2-8-3-2011-03-23 | mtmoore | release | **REMOVE**
+orangefs-2-8-3-20110323 | mtmoore | release | OrangeFS 2.8.3 2011.03.23 release
+orangefs-2-8-4  | mtmoore | release | OrangeFS 2.8.4 release
+orangefs-20100920 | mtmoore | release | OrangeFS 2.8.3 2010.09.20 release 
+pfsck-branch | unknown | unknown | unknown
+pnfs-merge | mtmoore | development | Merge existing and add new functionality to support pNFS on OrangeFS
+posix-extensions-branch | unknown | unknown | unknown
 pvfs-2-6-3 |  unknown | release | PVFS2 release branch 
 pvfs-2-6-branch |  unknown | release | PVFS2 release branch 
 pvfs-2-7-branch | unknown |  release | PVFS2 release branch 
