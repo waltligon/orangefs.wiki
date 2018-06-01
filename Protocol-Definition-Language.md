@@ -1,7 +1,7 @@
 # Protocol Definition Language
 
-This project includes and subsumes this older one: \[wiki:"Improved
-encode/decode routines"\]
+This project includes and subsumes this older one: [[Improved
+encode/decode routines]]
 
 This project is to find an utilize or develop a protocol definition
 language or system to simplify the definition of the PVFS protocol.
@@ -25,8 +25,8 @@ incompatible. There is no mechanism to tie these to specific protocol
 changes or to allow a broader range of compatibility.
 
 Examples of similar systems to investigate are
-\[<http://code.google.com/apis/protocolbuffers/docs/overview.html>
-Google Protocol Buffers\] and rpcgen. While these are good examples, it
+[Google Protocol Buffers](http://code.google.com/apis/protocolbuffers/docs/overview.html)
+and rpcgen. While these are good examples, it
 is not likely they will be directly spplicable to PVFS. Google protocol
 buffers are for use with C++, Java, and Python, while PVFS is in C.
 Rpcgen uses XDR as an encoding, which is very similar to what is used in
@@ -50,31 +50,33 @@ response buffers, etc.
 
 And example of code in this macro language might appear as follows:
 
-    protocol {                   /* start of protocol */
-       version 4.3 min 4.2;      /* this is version 4.3 the minimum acceptable version number is 4.2.  specifications below 4.2 are ignored, above 4.2 generate code for back-compatibility, above 4.3 are error */
-       
-       header {                  /* these fields are in all of the requests/responses.  only one of these allowed */
-          int32t request_num;
-       } response {
-          int32t errno;   
-       };
-    
-       request my_request (14) { /* text name of request and number */
-          int32t a;
-          int64t b;              /* these will probably be reordered, putting all 64s first, all 32's next and so on, and finally pads if needed */
-          PVFS_offset c array 20;/* maximum of 20 of these */
-       } response {
-          int32t d;
-          int32t e version 4.3;  /* this was added in version 4.3 if a server receives a v4.2 request it won't send this back */
-       };
-    
-       request my_other_request (15) {
-          int64t f;              /* this is assumed to be version 4.2 or before */
-          int64t g version 4.0;  /* this version number is ignored because it is < 4.2 */
-          PVFS_handle h;         /* this may be a struct that isn't a request, but is used elsewhere in the code.  maybe defined here or not - need a way to handle */
-       };                        /* this request has no arguments in the response */
-    
-    };                           /* end of protocol */
+```no-highlight
+protocol {                   /* start of protocol */
+   version 4.3 min 4.2;      /* this is version 4.3 the minimum acceptable version number is 4.2.  specifications below 4.2 are ignored, above 4.2 generate code for back-compatibility, above 4.3 are error */
+
+   header {                  /* these fields are in all of the requests/responses.  only one of these allowed */
+      int32t request_num;
+   } response {
+      int32t errno;
+   };
+
+   request my_request (14) { /* text name of request and number */
+      int32t a;
+      int64t b;              /* these will probably be reordered, putting all 64s first, all 32's next and so on, and finally pads if needed */
+      PVFS_offset c array 20;/* maximum of 20 of these */
+   } response {
+      int32t d;
+      int32t e version 4.3;  /* this was added in version 4.3 if a server receives a v4.2 request it won't send this back */
+   };
+
+   request my_other_request (15) {
+      int64t f;              /* this is assumed to be version 4.2 or before */
+      int64t g version 4.0;  /* this version number is ignored because it is < 4.2 */
+      PVFS_handle h;         /* this may be a struct that isn't a request, but is used elsewhere in the code.  maybe defined here or not - need a way to handle */
+   };                        /* this request has no arguments in the response */
+
+};                           /* end of protocol */
+```
 
 Probably a tricky issue is struct types used in the code proper but also
 used in the protocol. Currently we define the encode and decode
@@ -85,12 +87,14 @@ be included here) or potentially even defined in regular .h files and
 assume they are all passed through the macro pre-processor to generate
 the needed code. For example, a struct define might look as follows:
 
-    protocol {
-       struct some_struct {
-          int32t a;
-          int32t b array 10;
-       };
-    };
+```no-highlight
+protocol {
+   struct some_struct {
+      int32t a;
+      int32t b array 10;
+   };
+};
+```
 
 The macro compiler can compile multiple protocol section with C code
 both before and after (and in-between). Struct definitions can exist in
@@ -102,4 +106,4 @@ especially arrays. THese declarations would both be used to generate the
 regular struct definitions and definitions needed for protocol
 processing such as encode and decode functions.
 
-\[wiki:"OrangeFS Projects" Back to OrangeFS projects page\]
+[[Back to OrangeFS projects page|OrangeFS Projects]]

@@ -37,4 +37,4 @@ mirrored, and the system will continue to function in the event that a
 server is down, both of which must exist before failover can be
 realized.
 
-\[wiki:"OrangeFS Projects" Back to OrangeFS projects page\]
+[[Back to OrangeFS projects page|OrangeFS Projects]]

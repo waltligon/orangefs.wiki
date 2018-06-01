@@ -33,14 +33,14 @@ guidelines.
 The final section contains information that is very specific to PVFS and
 may not be applicable to other projects.
 
-  - Editors
-  - \[wiki:"Intro to CVS" CVS\]
-  - \[wiki:"Compiler Flags" Compiler Flags\]
-  - \[wiki:"Debugging Tools" Debugging Tools\]
-  - \[wiki:"C Programming Standards" C Programming\]
-  - Documentation with \[wiki:"Intro to Doxygen" Doxygen\]
-  - Specific \[wiki:"PVFS Issues"\]
-  - \[wiki:"PVFS Code Notes"\]
-  - \[wiki:"Testing" Buildbot Testing\]
+* Editors
+* [[CVS|Intro to CVS]]
+* [[Compiler Flags|Compiler Flags]]
+* [[Debugging Tools|Debugging Tools]]
+* [[C Programming|C Programming Standards]]
+* Documentation with [[Doxygen|Intro to Doxygen]]
+* Specific [[PVFS Issues]]
+* [[PVFS Code Notes]]
+* [[Buildbot Testing|Testing]]
 
-\[wiki:"WikiStart" Back to OrangeFS page\]
+[[Back to OrangeFS page|WikiStart]]

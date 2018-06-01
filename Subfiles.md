@@ -8,9 +8,9 @@ into a file by appending it to a subfile.
 
 Steps:
 
-  - fixed position layout/distribution changes
-  - dynamic positions
-  - subfile indexing
-  - enabling interfaces
+* fixed position layout/distribution changes
+* dynamic positions
+* subfile indexing
+* enabling interfaces
 
-\[wiki:"OrangeFS Projects" Back to OrangeFS projects page\]
+[[Back to OrangeFS projects page|OrangeFS Projects]]

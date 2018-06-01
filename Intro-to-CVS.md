@@ -51,7 +51,7 @@ and for bash:
 check out? Might be nice to be able to play with this stuff without
 hurting a real project''
 
-  - '''export:''' If you wish to get a copy of a source tree with no
+  - **export:** If you wish to get a copy of a source tree with no
     intention of modifying it or manipulating it with CVS, you can just
     export it. This command creates a directory for the project and
     populates it with the source code. To export the most recent copy of
@@ -64,7 +64,7 @@ hurting a real project''
 (where `<projectname>` is the name of the project). When you are done
 with the code you can simply delete the directory.
 
-  - '''check out:''' The check out command is used to obtain a copy of
+  - **check out:** The check out command is used to obtain a copy of
     the source code that will be tracked by CVS. This will let you make
     changes and additions to the project. You must have appropriate
     permissions in order to perform this operation:
@@ -83,7 +83,7 @@ effects. This is useful for updating your copy of a project to make sure
 that it matches the most recent modifications before adding any
 modifications of your own.
 
-  - '''release:''' When you are done with a project, you may release the
+  - **release:** When you are done with a project, you may release the
     directory. This will warn you if you have made any modifications to
     the source code that have not been committed to CVS. The options
     listed below will also cause your copy of the project directory to
@@ -95,7 +95,7 @@ modifications of your own.
 
     cvs release -d <projectname>
 
-  - '''commit:''' Once you have made any changes to the project, you
+  - **commit:** Once you have made any changes to the project, you
     must perform a commit operation to record the changes in CVS and
     make them available to other users. It is usually advisable to only
     commit code that compiles and works correctly, unless you are the
@@ -113,7 +113,7 @@ summary will be associated with all of the files that you have changed
 since the last checkin, not just one. The commit will complete when you
 close the vi session.
 
-  - '''add:''' The add command is used to add new files to the project.
+  - **add:** The add command is used to add new files to the project.
     You must create the new file first. Then run the following command
     from within the project directory that contains the new file:
 
@@ -126,7 +126,7 @@ the new file. This command may also be used to add new directories to a
 project. Add directories with caution, however. Unlike files,
 subdirectories are very difficult to remove from a CVS project.
 
-  - '''update:''' You will often find it necessary to update your copy
+  - **update:** You will often find it necessary to update your copy
     of the project to reflect the most recent changes. Rather than use
     the update command, however, it is often better to simply run the
     checkout command again. It will detect if your project is already
@@ -134,7 +134,7 @@ subdirectories are very difficult to remove from a CVS project.
 
 <!-- end list -->
 
-  - '''status:''' The status command will tell you the status of all of
+  - **status:** The status command will tell you the status of all of
     the files within a particular project directory. This is useful for
     determining if your copy is up to date or if it has been modified
     but not checked in:

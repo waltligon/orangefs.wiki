@@ -1,6 +1,6 @@
 Below are the various options for the OFSTest configuration files.
 
-``` 
+```no-highlight
 # name of output logfile
 log_file="OFSTest.log"
 

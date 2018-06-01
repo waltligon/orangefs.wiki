@@ -34,4 +34,4 @@ research, but could include timeouts, manual resetting of state, etc.
 The mechanism could be designed to operate within a context - IOW, only
 processes using the same context id would be blocked.
 
-\[wiki:"OrangeFS Projects" Back to OrangeFS projects page\]
+[[Back to OrangeFS projects page|OrangeFS Projects]]

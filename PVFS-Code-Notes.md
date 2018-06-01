@@ -5,7 +5,7 @@
 ### State Machines
 
 When editing state machines make sure that the client state frame
-(sm\_p), protocol, and server state frame (s\_op) are all consistent
+(sm_p), protocol, and server state frame (s_op) are all consistent
 with any changes made.
 
 Pay special attention to freeing memory allocated. Memory allocated for
@@ -24,7 +24,7 @@ as the struct so that programmers updating them do no have to search for
 them.
 
 protocol req and resp structs are normally freed in a function in
-src/proto/PINT-le-bytefield.c lebf\_decode\_release().
+src/proto/PINT-le-bytefield.c lebf_decode_release().
 
 ### OIDs and SIDs
 
@@ -34,11 +34,11 @@ followed by the SIDs for the second and so on. OID and SID order must be
 maintained as these are significant. These groupings are stored in DB in
 the same record to minimize disk accesses, and so it is best to allocate
 thema nd pass them around in this format to avoid copying and its
-potential for errors. sid\_ccount always refers to the number sids per
+potential for errors. sid_ccount always refers to the number sids per
 OID, which must be consistent in a group, and missing or failed SIDs
 must still be kept in the listing - filled my NULL if nothing else.
 
-PVFS\_object\_ref is a struct that has a pointer to one or more handles,
+PVFS_object_ref is a struct that has a pointer to one or more handles,
 and pointer to one or more SIDs, the number of OIDs and the number of
 SIDs per OID. As such it should normally be copied with an appropriate
 inline, allocated and freed in like manner.

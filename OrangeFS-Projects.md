@@ -15,19 +15,19 @@ as they are encountered. It is hoped these will also serve as a basis
 for documenting the development effort and producing future detailed
 documentation.
 
-  - \[wiki:"Server to server communication"\]
-  - \[wiki:"Access control"\]
-  - \[wiki:"Distributed directories"\]
-  - \[wiki:"Data mirroring - on immutable"\]
-  - \[wiki:"Metadata mirroring and migration"\]
-  - \[wiki:"Searchable metadata"\]
-  - \[wiki:"Distributed server-supported data indexing"\]
-  - \[wiki:"High performance user interface"\]
-  - \[wiki:"Log users accessing each server"\]
-  - \[wiki:"Support for remove and list extended attributes"\]
-  - \[wiki:"Shared client cache - D, N, and/or A"\]
-  - \[wiki:"aio/lio for direct interface"\]
-  - \[wiki:"Automated testing system"\]
+* [[Server to server communication]]
+* [[Access control]]
+* [[Distributed directories]]
+* [[Data mirroring - on immutable]]
+* [[Metadata mirroring and migration]]
+* [[Searchable metadata]]
+* [[Distributed server-supported data indexing]]
+* [[High performance user interface]]
+* [[Log users accessing each server]]
+* [[Support for remove and list extended attributes]]
+* [[Shared client cache - D, N, and/or A]]
+* [[aio/lio for direct interface]]
+* [[Automated testing system]]
 
 ## Project Ideas
 
@@ -39,76 +39,51 @@ discussion on any of these projects.
 
 Features and Performance
 
-  - \[wiki:"Atomic operations on attributes"\]
-  - \[wiki:"Gather/Scatter Broadcast/Reduce"\]
-  - Plug-ins
-  - State Machine Plug-ins
-  - Event Plug-ins
-  - Audit, MD5 Hash on File create, counters
-
-<!-- end list -->
-
-  - Background Tasks
-  - \[wiki:"Directory Level Quotas"\]
-  - Delete Issues
-  - \[wiki:"Improved fsck and related tools"\]
-  - \[wiki:"Async delete"\] - requires Atomic Ops
-  - \[wiki:"Hard link support"\] -req atomic
-  - \[wiki:"Server request to manage deleting open files"\] -req atomic
-
-<!-- end list -->
-
-  - \[wiki:"Improved monitoring and management tools"\]
-
-<!-- end list -->
-
-  - \[wiki:"Develop complete set of file utilities"\]
-  - \[wiki:"Modify cp and any related commands to keep attributes with a
-    file"\]
-  - \[wiki:"Modify tar to improve performance - readdirplus?,
-    rd/wr/create problem"\]
-  - \[wiki:"Modify ls to use readdirplus, default unsorted - other
-    improvements?"\]
-  - \[wiki:"File Views"\]
-  - \[wiki:"readdirplus"\]
-  - \[wiki:"tunable ucache"\]
-  - \[wiki:"Restore multi-lookup in security enhanced code"\]
-  - \[wiki:"Subfiles"\]
-
-<!-- end list -->
-
-  - Permissions
-  - \[wiki:"Add support for sticky bit"\]
-  - \[wiki:"Test and improve ACL support"\]
-
-<!-- end list -->
-
-  - \[wiki:"Enhanced mmap support"\]
-  - \[wiki:"Add default layout to configuration and directories"\]
-  - \[wiki:"java client/interface"\] for easy integration with Hadoop MR
-  - \[wiki:"Node.JS shim for Client"\] for easy server side javascript
+* [[Atomic operations on attributes]]
+* [[Gather/Scatter Broadcast/Reduce]]
+    * Plug-ins
+        * State Machine Plug-ins
+        * Event Plug-ins
+            * Audit, MD5 Hash on File create, counters
+      * Background Tasks
+          * [[Directory Level Quotas]]
+          * Delete Issues
+              * [[Improved fsck and related tools]]
+              * [[Async delete]] - requires Atomic Ops
+              * [[Hard link support]] -req atomic
+              * [[Server request to manage deleting open files]] -req atomic
+      * [[Improved monitoring and management tools]]
+      * [[Develop complete set of file utilities]]
+          * [[Modify cp and any related commands to keep attributes with a file]]
+          * [[Modify tar to improve performance - readdirplus?, rd/wr/create problem]]
+          * [[Modify ls to use readdirplus, default unsorted - other improvements?]]
+      * [[File Views]]
+      * [[readdirplus]]
+      * [[tunable ucache]]
+      * [[Restore multi-lookup in security enhanced code]]
+      * [[Subfiles]]
+  * Permissions
+      * [[Add support for sticky bit]]
+      * [[Test and improve ACL support]]
+  * [[Enhanced mmap support]]
+  * [[Add default layout to configuration and directories]]
+  * [[java client/interface]] for easy integration with Hadoop MR
+  * [[Node.JS shim for Client]] for easy server side javascript
     integration
-
-<!-- end list -->
-
-  - \[wiki:"Direct byte-stream implementation"\]
-  - \[wiki:"Stuffed file implementation"\]
-  - \[wiki:"Client side flash"\]
-
-<!-- end list -->
-
-  - \[wiki:"Provenance"\]
-  - \[wiki:"Attribute based search"\]
+  * [[Direct byte-stream implementation]]
+  * [[Stuffed file implementation]]
+  * [[Client side flash]]
+  * [[Provenance]]
+  * [[Attribute based search]]
 
 Code Improvement
 
-  - \[wiki:"Memory management framework (gFramework)"\]
-  - \[wiki:"Protocol Definition Language"\]
-  - \[wiki:"Remove asserts/add error handling"\]
-  - \[wiki:"Real-time logging for debugging"\]
-  - \[wiki:"Improved threading (BMI, metaops, client)\]
-  - \[wiki:"Add ability to fork clients"\] - use pthread\_atfork()
-  - \[wiki:"Compare readdirplus's way of gathering data size information
-    against tree logic. Modify readdirplus, if tree logic is faster"\]
+  * [[Memory management framework (gFramework)]]
+  * [[Protocol Definition Language]]
+  * [[Remove asserts/add error handling]]
+  * [[Real-time logging for debugging]]
+  * [[Improved threading (BMI, metaops, client)]]
+      * [[Add ability to fork clients]] - use pthread\_atfork()
+  * [[Compare readdirplus's way of gathering data size information against tree logic. Modify readdirplus, if tree logic is faster]]
 
-\[wiki:"WikiStart" Back to OrangeFS page\]
+[[Back to OrangeFS page|WikiStart]]

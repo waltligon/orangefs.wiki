@@ -23,22 +23,22 @@ team. PVFS design characteristics that are common with OrangeFS include:
 
 ## Links
 
-  - [PVFS Home Page](http://www.pvfs.org): details on characteristics
-    of PVFS/OrangeFS.
+* [PVFS Home Page](http://www.pvfs.org): details on characteristics
+of PVFS/OrangeFS.
 
-  - [[OrangeFS Overview]]: more information about the philosophy
-    and development of Orange.
+* [[OrangeFS Overview]]: more information about the philosophy
+and development of Orange.
 
-  - [[Contribute]]: information about how you can contribute to
-    the development of OrangeFS.
+* [[Contribute]]: information about how you can contribute to
+the development of OrangeFS.
 
-  - [[OrangeFS Projects]]: descriptions of the project currently
-    under development at Clemson.
+* [[OrangeFS Projects]]: descriptions of the project currently
+under development at Clemson.
 
-  - [[OrangeFS Developers Guide]]: information for code
-    developers.
+* [[OrangeFS Developers Guide]]: information for code
+developers.
 
-  - [[OrangeFS Programmers Guide]]: information for users writing
-    programs that use OrangeFS.
+* [[OrangeFS Programmers Guide]]: information for users writing
+programs that use OrangeFS.
 
-  - [[Wiki Pages|Links]]: organized links to wiki pages.
+* [[Wiki Pages|Links]]: organized links to wiki pages.

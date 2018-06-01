@@ -12,10 +12,10 @@ cumbersome and unfamiliar to most programmers. These APIs are designed
 to have user level interfaces implemented on top of them. Typical sysint
 calls are as follows:
 
-``` 
-    PVFS_sys_lookup()
-    PVFS_sys_getattr()
-    PVFS_sys_io()
+```no-highlight
+PVFS_sys_lookup()
+PVFS_sys_getattr()
+PVFS_sys_io()
 ```
 
 At this time we do not have a complete documentation of this API, other
@@ -24,20 +24,20 @@ than the headers in the source code.
 Also included in libpvfs2 are two other APIs that ARE suitable
 programmers. These are the "Posix-pvfs" and "Posix" interfaces. The
 Posix-pvfs interface works just like the Posix interface except every
-function call has "pvfs\_" appended to it, and the Posix-pvfs interface
+function call has "pvfs_" appended to it, and the Posix-pvfs interface
 ONLY works for files in an OrangeFS file system. These calls are
 familliar to most programmers as they are the same as the I/O system
 calls used with most Unix-based file system with the same names,
 arguments, and mostly the same semantics. Examples of the Posix-pvfs API
 are:
 
-``` 
-    pvfs_open()
-    pvfs_read()
-    pvfs_write()
-    pvfs_stat()
-    pvfs_truncate()
-    pvfs_mkdir()
+```no-highlight
+pvfs_open()
+pvfs_read()
+pvfs_write()
+pvfs_stat()
+pvfs_truncate()
+pvfs_mkdir()
 ```
 
 And so on. A few of these calls are modified, and these are described
@@ -64,13 +64,13 @@ use the Linux system calls directly, but prefer user-level routines that
 offer benefits such as buffering and other access methods. Examples of
 calls in this library include:
 
-``` 
-    fopen()
-    fread()
-    fwrite()
-    opendir()
-    fts_open()
-    fts_read()
+```no-highlight
+fopen()
+fread()
+fwrite()
+opendir()
+fts_open()
+fts_read()
 ```
 
 And so forth. In most cases the code included in this library is in fact
@@ -85,23 +85,23 @@ use the direct interface they should link libofs before libpvfs2.
 
 Examples of how to link with the direct (posix-like) interfaces:
 
-``` 
-    gcc -o my_prog my_prog.c -L$(OFSDIR)/lib -lofs -lpvfs2
+```no-highlight
+gcc -o my_prog my_prog.c -L$(OFSDIR)/lib -lofs -lpvfs2
 ```
 
 In this case the program is linked explicitly with libofs and libpvfs2.
 If you are using shared libraries the path the these needs to be in
-LD\_LIBRARY\_PATH.
+LD_LIBRARY_PATH.
 
 Example of running a program NOT linked to the libraries
 
-``` 
-    export LD_PRELOAD=$(OFSDIR)/lib/libofs.so:$(OVFSDIR)/lib/libpvfs2.so
+```no-highlight
+export LD_PRELOAD=$(OFSDIR)/lib/libofs.so:$(OVFSDIR)/lib/libpvfs2.so
 
-    some_program 
+some_program
 ```
 
-Rather than export the LD\_PRELOAD variable you can run the program on
+Rather than export the LD_PRELOAD variable you can run the program on
 the same line. In many cases the best thing to do is set the preload,
 run a shell (such as bash) and then run programs under that shell. Be
 aware that a few programs will not run well with these libraries. Most
@@ -116,52 +116,52 @@ call using hints. Hints are a generic method for passing information
 into a function call. Multiple hints can be used, each of which has a
 key string, and a value. Available keys include:
 
-``` 
-    PVFS_HINT_DISTRIBUTION_NAME
-    PVFS_HINT_DFILE_COUNT_NAME
-    PVFS_HINT_LAYOUT_NAME
-    PVFS_HINT_SERVERLIST_NAME
-    PVFS_HINT_CACHE_NAME
+```no-highlight
+PVFS_HINT_DISTRIBUTION_NAME
+PVFS_HINT_DFILE_COUNT_NAME
+PVFS_HINT_LAYOUT_NAME
+PVFS_HINT_SERVERLIST_NAME
+PVFS_HINT_CACHE_NAME
 ```
 
-DFILE\_COUNT specifies how many servers a file's data is distributed to.
+DFILE_COUNT specifies how many servers a file's data is distributed to.
 LAYOUT determines how those servers are selected. SERVERLIST allows a
 specific list of servers to given, and CACHE indicates if caching on the
 client is allowed. In the future additional hints will be implemented.
 
 These are used as follows:
 
-``` 
-    int fd;
-    PVFS_hint myhint = NULL;
-    int layout = PVFS_SYS_LAYOUT_RANDOM;
+```no-highlight
+int fd;
+PVFS_hint myhint = NULL;
+int layout = PVFS_SYS_LAYOUT_RANDOM;
 
-    PVFS_hint_add(&myhint, PVFS_HINT_LAYOUT_NAME, sizeof(layout), &layout);
+PVFS_hint_add(&myhint, PVFS_HINT_LAYOUT_NAME, sizeof(layout), &layout);
 
-    fd = pvfs_open( PVFS_PATH "testfile", O_CREAT|O_RDWR|O_TRUNC|O_HINTS, 0644, myhint);
+fd = pvfs_open( PVFS_PATH "testfile", O_CREAT|O_RDWR|O_TRUNC|O_HINTS, 0644, myhint);
 ```
 
 Each hint has its own expected value:
 
-  - DISTRIBUTION expects a string. At this time we do not have
-    distribution parameters available through a hint.
-  - LAYOUT is specified with an integer, generally via a macro from the
-    include files. See \[wiki:"Distributions"\] for more information on
-    distributions and layouts.
-  - DFILE\_COUNT expects an integer greater than 0 and no greater than
-    the number of servers available.
-  - SERVERLIST expects a string containing several integers separated by
-    colons ":". The first integer indicates how many more integers
-    follow and is equivalent to the DFILE\_COUNT. The remaining integers
-    select one of the available servers and must be in the range 0 ..
-    number-of-servers - 1. The exact ordering depends on the order
-    servers are specified in the global config file. Finally,
-  - CACHE expects an integer which is zero for false and non-zero for
-    true.
+* DISTRIBUTION expects a string. At this time we do not have
+distribution parameters available through a hint.
+* LAYOUT is specified with an integer, generally via a macro from the
+include files. See [[Distributions]] for more information on
+distributions and layouts.
+* DFILE_COUNT expects an integer greater than 0 and no greater than
+the number of servers available.
+* SERVERLIST expects a string containing several integers separated by
+colons ":". The first integer indicates how many more integers
+follow and is equivalent to the DFILE_COUNT. The remaining integers
+select one of the available servers and must be in the range 0 ..
+number-of-servers - 1. The exact ordering depends on the order
+servers are specified in the global config file. Finally,
+* CACHE expects an integer which is zero for false and non-zero for
+true.
 
 All of these hints except CACHE are only used if a file is created.
 OrangeFS files cannot change their distribution and layout once the file
 is created. The CACHE flag can be used on any open. Also note that hints
-can be used on pvfs\_open() and open(), but not fopen() calls. To use
+can be used on pvfs_open() and open(), but not fopen() calls. To use
 buffered io with hints, create the file with open(), then use fdopen()
 to add a stream, or close() the file and reopen it with fopen().

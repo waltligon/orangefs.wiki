@@ -4,4 +4,4 @@ field matches. Modify existing permission checking to provide this
 functionality and update request paths to allow sticky bit to be set,
 cleared, and viewed.
 
-\[wiki:"OrangeFS Projects" Back to OrangeFS projects page\]
+[[Back to OrangeFS projects page|OrangeFS Projects]]

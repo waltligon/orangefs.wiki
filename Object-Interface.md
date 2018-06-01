@@ -17,9 +17,11 @@ instead of one lump sum.
 The first modification needed make OrangeFS able to incorporate this new
 functionality is to add a new distribution
 
-    Object Distribution
-        * Called object_dist
-        * Requires no parameters
+```no-highlight
+Object Distribution
+    * Called object_dist
+    * Requires no parameters
+```
 
 The object distribution is a variation of the basic distribution with
 only one slight modification, the ability to create a file with as many
@@ -31,22 +33,24 @@ available).
 The next modification was to incorporate new sysint (sys-io.sm) function
 calls.
 
-    PVFS_sys_io_object
-         * Same parameters as PVFS_sys_io with the addition of an object number at the end
-    PVFS_isys_io_object
-         * Same parameters as PVFS_sys_io with the addition of an object number at the end
+```no-highlight
+PVFS_sys_io_object
+     * Same parameters as PVFS_sys_io with the addition of an object number at the end
+PVFS_isys_io_object
+     * Same parameters as PVFS_sys_io with the addition of an object number at the end
+```
 
-The PVFS\_sys\_io and PVFS\_isys\_io are already preexisting API
+The PVFS_sys_io and PVFS_isys_io are already preexisting API
 function calls, but in order to incorporate an object interface, there
 needed to be new function calls to also include the object number in the
 function prototype. This object number is then passed into the client
 side state machine through this function and placed in a new variable in
-the state machine pointer called object\_num. This object number is used
-in the state machine in the io\_find\_target\_datafiles function to pick
+the state machine pointer called object_num. This object number is used
+in the state machine in the io_find_target_datafiles function to pick
 out an individual data file rather than pull out all the data files.
 
-Also the functionality of PVFS\_sys\_io, PVFS\_isys\_io, PVFS\_sys\_read
-and PVFS\_sys\_write remains the same as from previous implementations.
+Also the functionality of PVFS_sys_io, PVFS_isys_io, PVFS_sys_read
+and PVFS_sys_write remains the same as from previous implementations.
 
 ## More Posix Like API's
 
@@ -54,22 +58,24 @@ Lastly the final modification to incorporate the object interface at a
 user level is the incorporation of a few more function calls for the
 user
 
-    pvfs_creat_object
-         * Takes the same parameters as pvfs_creat
-    pvfs_open_object
-         * Takes an file descriptor and object number
+```no-highlight
+pvfs_creat_object
+     * Takes the same parameters as pvfs_creat
+pvfs_open_object
+     * Takes an file descriptor and object number
+```
 
 These last few functions are used to incorporate the object interface at
-a user level. pvfs\_creat\_object is the same as the pvfs\_creat except
-that the function passes one more flag, O\_OBJ. This flag is used set
+a user level. pvfs_creat_object is the same as the pvfs_creat except
+that the function passes one more flag, O_OBJ. This flag is used set
 the distribution to object distribution and the number of data files to
 a current default (4 data files). From there the object number is set to
 a default -1, meaning that the file will be treated normally until a non
 negative integer is specified for the object number. This is where
-pvfs\_open\_object comes into play. pvfs\_open\_object allows the user
+pvfs_open_object comes into play. pvfs_open_object allows the user
 to select a specific object number for what data file needs to be
 viewed/modified (currently can only be 0-3). The other function calls,
-being pvfs\_read and pvfs\_write, should work exactly the same as if no
+being pvfs_read and pvfs_write, should work exactly the same as if no
 non-negative object number is specified.
 
 ## Notes
@@ -82,100 +88,104 @@ Below is an example implementation of how a user might write out to
 individual data files using the object interface. Be sure to include all
 headers that are in these programs to properly make use of the programs.
 
-    #define _LARGEFILE_SOURCE 1
-    #define _LARGEFILE64_SOURCE 1
-    #include <features.h>
-    #include <sys/uio.h>
-    #include <stdio.h>
-    #include <stdlib.h>
-    #include <pvfs2.h>
-    #include <pvfs2-usrint.h>
-    
-    int main(int argc, char *argv[])
-    {
-        int fd;
-        int array[256000];
-    
-        int i = 0;
-        for(;i < 256000; i++){
-            array[i] = i;   
-        }
-        fd = pvfs_creat_object("/mnt/kirbyOrange/testForC.txt", 0777);
-    
-        fd = pvfs_open_object(fd, 1);
-    
-        pvfs_write(fd, array, 256000 * sizeof(int));
-        fd = pvfs_open_object(fd, 0);
-        i = 0;
-        for(;i < 256000; i++){
-            array[i] = 1;   
-        }
-    
-        pvfs_write(fd, array, 256000 * sizeof(int));
-    
-        fd = pvfs_open_object(fd, 2);
-        i = 0;
-        for(;i < 256000; i++){
-            array[i] = 2;   
-        }
-    
-        pvfs_write(fd, array, 256000 * sizeof(int));
-    
-        fd = pvfs_open_object(fd, 3);
-        i = 0;
-        for(;i < 256000; i++){
-            array[i] = 3;   
-        }
-    
-        pvfs_write(fd, array, 256000 * sizeof(int));
-        
-    
-        pvfs_close(fd);
-        
-        return 0;
+```no-highlight
+#define _LARGEFILE_SOURCE 1
+#define _LARGEFILE64_SOURCE 1
+#include <features.h>
+#include <sys/uio.h>
+#include <stdio.h>
+#include <stdlib.h>
+#include <pvfs2.h>
+#include <pvfs2-usrint.h>
+
+int main(int argc, char *argv[])
+{
+    int fd;
+    int array[256000];
+
+    int i = 0;
+    for(;i < 256000; i++){
+        array[i] = i;
     }
+    fd = pvfs_creat_object("/mnt/kirbyOrange/testForC.txt", 0777);
+
+    fd = pvfs_open_object(fd, 1);
+
+    pvfs_write(fd, array, 256000 * sizeof(int));
+    fd = pvfs_open_object(fd, 0);
+    i = 0;
+    for(;i < 256000; i++){
+        array[i] = 1;
+    }
+
+    pvfs_write(fd, array, 256000 * sizeof(int));
+
+    fd = pvfs_open_object(fd, 2);
+    i = 0;
+    for(;i < 256000; i++){
+        array[i] = 2;
+    }
+
+    pvfs_write(fd, array, 256000 * sizeof(int));
+
+    fd = pvfs_open_object(fd, 3);
+    i = 0;
+    for(;i < 256000; i++){
+        array[i] = 3;
+    }
+
+    pvfs_write(fd, array, 256000 * sizeof(int));
+
+
+    pvfs_close(fd);
+
+    return 0;
+}
+```
 
 Next is an example implementation of how a user might read from an
 individual data file using the object interface
 
-    #define _LARGEFILE_SOURCE 1
-    #define _LARGEFILE64_SOURCE 1
-    #include <features.h>
-    #include <sys/uio.h>
-    #include <stdio.h>
-    #include <stdlib.h>
-    #include <pvfs2.h>
-    #include <pvfs2-usrint.h>
-    
-    int main(int argc, char *argv[])
+```no-highlight
+#define _LARGEFILE_SOURCE 1
+#define _LARGEFILE64_SOURCE 1
+#include <features.h>
+#include <sys/uio.h>
+#include <stdio.h>
+#include <stdlib.h>
+#include <pvfs2.h>
+#include <pvfs2-usrint.h>
+
+int main(int argc, char *argv[])
+{
+    int fd1, fd2;
+    int array[1024 * 1024];
+    int bytes_read = 1;
+
+    fd1 = pvfs_open("/mnt/kirbyOrange/testForC.txt", O_RDONLY);
+    fd1 = pvfs_open_object(fd1, 2);
+    fd2 = creat("/home/kirby/PVFSSource/testPVFS/src/testForCcopy.txt", 0777);
+
+    while(bytes_read > 0)
     {
-        int fd1, fd2;
-        int array[1024 * 1024];
-        int bytes_read = 1;
-    
-        fd1 = pvfs_open("/mnt/kirbyOrange/testForC.txt", O_RDONLY);
-        fd1 = pvfs_open_object(fd1, 2);
-        fd2 = creat("/home/kirby/PVFSSource/testPVFS/src/testForCcopy.txt", 0777);
-    
-        while(bytes_read > 0)
+        bytes_read = pvfs_read(fd1, array, (1024 * 1024 * sizeof(int)));
+        if (bytes_read < 0)
         {
-            bytes_read = pvfs_read(fd1, array, (1024 * 1024 * sizeof(int)));
-            if (bytes_read < 0)
-            {
-                fprintf(stderr, "error on read\n");
-                exit(-1);
-            }
-            if (bytes_read > 0)
-            {
-                write(fd2, array, bytes_read);
-            }
+            fprintf(stderr, "error on read\n");
+            exit(-1);
         }
-    
-        pvfs_close(fd1);
-        close(fd2);
-        
-        return 0;
+        if (bytes_read > 0)
+        {
+            write(fd2, array, bytes_read);
+        }
     }
+
+    pvfs_close(fd1);
+    close(fd2);
+
+    return 0;
+}
+```
 
 ## Get Handles State Machine
 
@@ -191,4 +201,4 @@ address of the file that they want to access where the new functionality
 will put it into acache so that the user may more instantaneously access
 information from the file system.
 
-\[wiki:"" "Return to OrangeFS Main Page"\]
+[[Return to OrangeFS Main Page|Home]]

@@ -38,4 +38,4 @@ such as local login with password or remote authentication with
 Shibboleth can be used to generate a signed credential which is then
 used by OrangeFS.
 
-\[wiki:"OrangeFS Projects" Back to OrangeFS projects page\]
+[[Back to OrangeFS projects page|OrangeFS Projects]]

@@ -28,5 +28,4 @@ to pass the remaining buffer space available so that each function can
 stop before overwritting memory. This is a relatively easy project and
 could be combined with others during a summer session.
 
-\[wiki:"Protocol Definition Language" Back to Protocol Language project
-page.\]
+[[Back to Protocol Language project page|Protocol Definition Language]]
