@@ -49,7 +49,7 @@ Features and Performance
           * Directory Level Quotas?
           * Delete Issues
               * [[Improved fsck and related tools]]
-              * [[Async delete]] - requires Atomic Ops
+              * [[Async Delete]] - requires Atomic Ops
               * [[Hard link support]] -req atomic
               * [[Server request to manage deleting open files]] -req atomic
       * [[Improved monitoring and management tools]]
