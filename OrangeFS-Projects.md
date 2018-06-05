@@ -22,7 +22,7 @@ documentation.
 * Metadata mirroring and migration?
 * [[Searchable metadata]]
 * Distributed server-supported data indexing?
-* [[High performance user interface]]
+* [[High Performance User Interface]]
 * Log users accessing each server?
 * Support for remove and list extended attributes?
 * Shared client cache - D, N, and/or A?

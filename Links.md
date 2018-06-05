@@ -40,7 +40,7 @@
 * [[Access Control]]
 * [[Data Mirroring on Immutable]]
 * [[Distributed Directories]]
-* [[High performance user interface]]
+* [[High Performance User Interface]]
 * [[Improved fsck and related tools]]
 * [[Improved monitoring and management tools]]
 * [[Searchable metadata]]
