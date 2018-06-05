@@ -70,7 +70,7 @@ Features and Performance
   * java client/interface? for easy integration with Hadoop MR
   * Node.JS shim for Client? for easy server side javascript
     integration
-  * [[Direct byte-stream implementation]]
+  * [[Direct Byte Stream Implementation]]
   * Stuffed file implementation?
   * Client side flash?
   * [[Provenance]]
