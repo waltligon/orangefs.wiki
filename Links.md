@@ -42,7 +42,7 @@
 * [[Distributed Directories]]
 * [[High Performance User Interface]]
 * [[Improved fsck and Related Tools]]
-* [[Improved monitoring and management tools]]
+* [[Improved Monitoring and Management Tools]]
 * [[Searchable metadata]]
 * [[Security]]
 
