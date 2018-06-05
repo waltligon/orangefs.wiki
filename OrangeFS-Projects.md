@@ -27,7 +27,7 @@ documentation.
 * Support for remove and list extended attributes?
 * Shared client cache - D, N, and/or A?
 * aio/lio for direct interface?
-* [[Automated testing system]]
+* [[Automated Testing System]]
 
 ## Project Ideas
 
