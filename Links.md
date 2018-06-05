@@ -28,7 +28,7 @@
 ## Other
 
 * [[Bonnie]]
-* [[ExplainFlowBuffers]]
+* [[Flow Buffers]]
 * [[ExplainPVFS2RemoveObject]]
 * [[ExplainRootSquash]]
 * [[ExplainTauSetup]]
