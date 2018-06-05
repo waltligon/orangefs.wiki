@@ -30,7 +30,7 @@
 * [[Bonnie]]
 * [[Flow Buffers]]
 * [[PVFS2 Remove Object]]
-* [[ExplainRootSquash]]
+* [[Root Squash]]
 * [[ExplainTauSetup]]
 * [[RHEL5 umount Issue]]
 
