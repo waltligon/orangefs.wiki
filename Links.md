@@ -9,7 +9,7 @@
 
 ## Development
 
-* [[C Programming Standards]]
+* [[C Programming and Style Guide]]
 * [[Compiler Flags]]
 * [[Debugging Tools]]
 * [[Intro to CVS]]

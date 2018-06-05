@@ -37,7 +37,7 @@ may not be applicable to other projects.
 * [[CVS|Intro to CVS]]
 * [[Compiler Flags|Compiler Flags]]
 * [[Debugging Tools|Debugging Tools]]
-* [[C Programming|C Programming Standards]]
+* [[C Programming|C Programming and Style Guide]]
 * Documentation with [[Doxygen|Intro to Doxygen]]
 * Specific [[PVFS Issues]]
 * [[PVFS Code Notes]]
