@@ -22,7 +22,7 @@
 ## Installation
 
 * [[Installation notes for SuSE|OrangeFSInstallOnSuSE]]
-* [[Berkeley DB version requirements|DBVersionRequired]]
+* [[Berkeley DB Version Requirements]]
 * [[Installation notes for Debian|OrangeFSInstallOnDebian]]
 
 ## Other
