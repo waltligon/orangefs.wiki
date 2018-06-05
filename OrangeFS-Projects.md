@@ -50,7 +50,7 @@ Features and Performance
           * Delete Issues
               * [[Improved fsck and related tools]]
               * [[Async Delete]] - requires Atomic Ops
-              * [[Hard link support]] -req atomic
+              * [[Hard Link Support]] -req atomic
               * [[Server request to manage deleting open files]] -req atomic
       * [[Improved monitoring and management tools]]
       * Develop complete set of file utilities?
