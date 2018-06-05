@@ -16,7 +16,7 @@ for documenting the development effort and producing future detailed
 documentation.
 
 * Server to server communication?
-* [[Access control]]
+* [[Access Control]]
 * [[Distributed directories]]
 * [[Data mirroring - on immutable]]
 * Metadata mirroring and migration?

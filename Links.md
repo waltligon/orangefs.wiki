@@ -37,7 +37,7 @@
 ## Projects
 
 * [[All OrangeFS projects|OrangeFS Projects]]
-* [[Access control]]
+* [[Access Control]]
 * [[Data mirroring - on immutable]]
 * [[Distributed directories]]
 * [[High performance user interface]]
