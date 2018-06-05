@@ -31,7 +31,7 @@
 * [[Flow Buffers]]
 * [[PVFS2 Remove Object]]
 * [[Root Squash]]
-* [[ExplainTauSetup]]
+* [[Tau Setup]]
 * [[RHEL5 umount Issue]]
 
 ## Projects
