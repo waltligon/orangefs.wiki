@@ -39,7 +39,7 @@
 * [[All OrangeFS projects|OrangeFS Projects]]
 * [[Access Control]]
 * [[Data Mirroring on Immutable]]
-* [[Distributed directories]]
+* [[Distributed Directories]]
 * [[High performance user interface]]
 * [[Improved fsck and related tools]]
 * [[Improved monitoring and management tools]]

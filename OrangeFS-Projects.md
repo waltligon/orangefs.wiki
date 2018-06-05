@@ -17,7 +17,7 @@ documentation.
 
 * Server to server communication?
 * [[Access Control]]
-* [[Distributed directories]]
+* [[Distributed Directories]]
 * [[Data Mirroring on Immutable]]
 * Metadata mirroring and migration?
 * [[Searchable metadata]]
