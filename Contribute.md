@@ -31,4 +31,4 @@ Patches and questions regarding OrangeFS can be directed to the
 PVFS2-Developers list. You can subscribe to that list at
 http://beowulf-underground.org/mailman/listinfo/pvfs2-developers
 
-[[Back to OrangeFS page|WikiStart]]
+[[Back to OrangeFS page|Home]]

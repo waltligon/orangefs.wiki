@@ -37,7 +37,7 @@
 ## Projects
 
 * [[All OrangeFS projects|OrangeFS Projects]]
-* [[control|'Access]]
+* [[Access control]]
 * [[Data mirroring - on immutable]]
 * [[Distributed directories]]
 * [[High performance user interface]]
@@ -50,4 +50,4 @@
 
 * [[GSoC2011]]
 
-[[Back to OrangeFS page|WikiStart]]
+[[Back to OrangeFS page|Home]]
