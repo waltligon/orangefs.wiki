@@ -14,7 +14,7 @@
 * [[Debugging Tools]]
 * [[Intro to CVS]]
 * [[Intro to Doxygen]]
-* [[Create OrangeFS release procedure|MakeRelease]]
+* [[How to Make an OrangeFS Release]]
 * [[List of Branches in SCM|Branches]]
 * [[OrangeFS Developers Guide]]
 * [[PVFS Issues]]
