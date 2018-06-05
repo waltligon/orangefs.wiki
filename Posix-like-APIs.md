@@ -146,7 +146,7 @@ Each hint has its own expected value:
 * DISTRIBUTION expects a string. At this time we do not have
 distribution parameters available through a hint.
 * LAYOUT is specified with an integer, generally via a macro from the
-include files. See [[Distributions]] for more information on
+include files. See [[Distributions and Layouts]] for more information on
 distributions and layouts.
 * DFILE_COUNT expects an integer greater than 0 and no greater than
 the number of servers available.

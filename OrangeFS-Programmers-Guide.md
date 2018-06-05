@@ -5,7 +5,7 @@ documentation.
 
 * [[Posix-like APIs]] - These interfaces allow programs to
 access OrangeFS bypassing the Linux kernel
-* [[Distributions]] - Distributions control how data is
+* [[Distributions and Layouts]] - Distributions control how data is
 distributed among the servers in a file system
 * [[Object Interface]] - Functionality of OrangeFS dealing with
 access to individual data files
