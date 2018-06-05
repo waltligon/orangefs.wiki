@@ -39,7 +39,7 @@ discussion on any of these projects.
 
 Features and Performance
 
-* [[Atomic operations on attributes]]
+* [[Atomic Operations on Attributes]]
 * [[Gather/Scatter Broadcast/Reduce]]
     * Plug-ins
         * State Machine Plug-ins
