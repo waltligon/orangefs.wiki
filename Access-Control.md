@@ -1,5 +1,3 @@
-# Access Control Project
-
 PVFS implements standard Posix access control in the form of a file
 owner, group, and access control list. The client library gets the user
 id and group ids from the OS on the client and sends them along with
