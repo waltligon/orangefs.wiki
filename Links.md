@@ -41,7 +41,7 @@
 * [[Data Mirroring on Immutable]]
 * [[Distributed Directories]]
 * [[High Performance User Interface]]
-* [[Improved fsck and related tools]]
+* [[Improved fsck and Related Tools]]
 * [[Improved monitoring and management tools]]
 * [[Searchable metadata]]
 * [[Security]]

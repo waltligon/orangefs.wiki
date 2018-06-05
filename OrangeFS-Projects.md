@@ -48,7 +48,7 @@ Features and Performance
       * Background Tasks
           * Directory Level Quotas?
           * Delete Issues
-              * [[Improved fsck and related tools]]
+              * [[Improved fsck and Related Tools]]
               * [[Async Delete]] - requires Atomic Ops
               * [[Hard Link Support]] -req atomic
               * [[Server request to manage deleting open files]] -req atomic
