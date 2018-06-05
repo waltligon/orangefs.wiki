@@ -29,7 +29,7 @@
 
 * [[Bonnie]]
 * [[Flow Buffers]]
-* [[ExplainPVFS2RemoveObject]]
+* [[PVFS2 Remove Object]]
 * [[ExplainRootSquash]]
 * [[ExplainTauSetup]]
 * [[ExplainRHEL5umountIssue]]
