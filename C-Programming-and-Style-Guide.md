@@ -474,7 +474,7 @@ Most unix system calls set a global variable called `errno` when an error condit
 
 The use of errno in this manner is fine for small applications, but becomes more tedious when building larger software projects.  The problem is that you must store the error value somewhere when passing the error back through multiple abstraction layers.  This tends to cause confusion in large projects.
 
-[[Back to Developer Guidelines|Developer Guidelines)
+[[Back to Developer Guidelines|Developer Guidelines]]
 
 [[Back to OrangeFS Main Page|Home]]
 
