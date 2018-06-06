@@ -23,7 +23,7 @@
 
 * [[Installation notes for SuSE|OrangeFSInstallOnSuSE]]
 * [[Berkeley DB Version Requirements]]
-* [[Installation notes for Debian|OrangeFSInstallOnDebian]]
+* [[Building the Kernel Module on Debian]]
 
 ## Other
 
