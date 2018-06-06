@@ -20,7 +20,7 @@ documentation.
 * [[Distributed Directories]]
 * [[Data Mirroring on Immutable]]
 * Metadata mirroring and migration?
-* [[Searchable metadata]]
+* [[Searchable Metadata]]
 * Distributed server-supported data indexing?
 * [[High Performance User Interface]]
 * Log users accessing each server?

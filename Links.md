@@ -43,7 +43,7 @@
 * [[High Performance User Interface]]
 * [[Improved fsck and Related Tools]]
 * [[Improved Monitoring and Management Tools]]
-* [[Searchable metadata]]
+* [[Searchable Metadata]]
 * [[Security]]
 
 ## Old
