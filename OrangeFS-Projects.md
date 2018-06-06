@@ -51,7 +51,7 @@ Features and Performance
               * [[Improved fsck and Related Tools]]
               * [[Async Delete]] - requires Atomic Ops
               * [[Hard Link Support]] -req atomic
-              * [[Server request to manage deleting open files]] -req atomic
+              * [[Server Request to Manage Deleting Open Files]] -req atomic
       * [[Improved Monitoring and Management Tools]]
       * Develop complete set of file utilities?
           * Modify cp and any related commands to keep attributes with a file?
