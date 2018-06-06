@@ -18,7 +18,7 @@ Copyright information at the top of source code in PVFS should include the Unive
  */
 ```
 
-Other organizations that have contributed to the project may be listed in the copyright line as well (See section [PVFS Copyright](https://www.orangefs.org/trac/orangefs/wiki/PVFS%20Issues#Copyrightinformation) for information on how do this in PVFS code).  If you wish to credit particular developers or provide contact information, please do so in the README file located in the top level directory.
+Other organizations that have contributed to the project may be listed in the copyright line as well (See section [[OrangeFS Copyright|OrangeFS-Issues#copyright-information]] for information on how do this in PVFS code).  If you wish to credit particular developers or provide contact information, please do so in the README file located in the top level directory.
 
 ### Other source code header information
 
@@ -240,9 +240,9 @@ PVFS_object_ref *PVSF_find_an _object (PVFS_fs_id id,    /**< file system id of 
 These are a few general guidelines for how to organize your code:
 
 * Group similar functions together into the same .c file.
-* If a function will only be called from within the .c file where it is defined, then include the prototype for the function in the same .c file near the top.  (see section [https://www.orangefs.org/trac/orangefs/wiki/C%20Programming%20Standards#Staticdeclarations Static Declarations] for information on static declarations)
+* If a function will only be called from within the .c file where it is defined, then include the prototype for the function in the same .c file near the top.  (see section [Static Declarations](#static-declarations) for information on static declarations)
 * If a function will be called from outside of the .c file in which it is declared, then put the prototype in a header file separate from the .c file.  This header should be included in any other .c file where the function will be called.
-* Put comments describing the behavior of the function just before its definition, not with the prototype  (see section [https://www.orangefs.org/trac/orangefs/wiki/C%20Programming%20Standards#Commenting Commenting] for more detailed information about commenting functions).
+* Put comments describing the behavior of the function just before its definition, not with the prototype  (see section [Commenting](#commenting) for more detailed information about commenting functions).
 * Header files should *only* contain prototypes and structures that are needed by external pieces of code.  It helps to encapsulate things by not providing extraneous information in the header files.
 
 ### Length of functions
@@ -335,7 +335,7 @@ int test_control_close();
 int test_control_read();
 ```
 
-Function and variable nameing issues specific to PVFS can be found in section [PVFS Naming](https://www.orangefs.org/trac/orangefs/wiki/PVFS%20Issues#Functionnaming).
+Function and variable nameing issues specific to PVFS can be found in section [[OrangeFS Naming|OrangeFS-Issues#function-naming]].
 
 ## Advanced topics
 
@@ -474,7 +474,7 @@ Most unix system calls set a global variable called `errno` when an error condit
 
 The use of errno in this manner is fine for small applications, but becomes more tedious when building larger software projects.  The problem is that you must store the error value somewhere when passing the error back through multiple abstraction layers.  This tends to cause confusion in large projects.
 
-[Back to Developer Guidelines](https://www.orangefs.org/trac/orangefs/wiki/OrangeFS%20Developers%20Guide#OrangeFSDevelopmentTeamDeveloperGuidelines)
+[[Back to Developer Guidelines|Developer Guidelines)
 
 [[Back to OrangeFS Main Page|Home]]
 

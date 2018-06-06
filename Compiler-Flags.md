@@ -20,6 +20,6 @@ will be removed in order to reduce binary size or increase
 optimization, but it is invaluable during the development
 cycle.
 
-[Back to Developer Guidelines](https://www.orangefs.org/trac/orangefs/wiki/OrangeFS%20Developers%20Guide#OrangeFSDevelopmentTeamDeveloperGuidelines)
+[[Back to Developer Guidelines|Developer Guidelines]]
 
 [[Back to OrangeFS Main Page|Home]]

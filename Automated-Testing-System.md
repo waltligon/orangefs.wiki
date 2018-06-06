@@ -75,9 +75,8 @@ Command Line:'''
 
 The most powerful option for running OrangeFS test is the command line.
 
-Download the current version of OrangeFS from svn.
-
-http://www.orangefs.org/svn/orangefs/branches/OFSTest
+Download the current version of OrangeFS from GitHub:
+https://github.com/waltligon/orangefs
 
 The script "start_test" will start the test. The syntax is as follows:
 

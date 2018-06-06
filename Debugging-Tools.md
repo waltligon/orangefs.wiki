@@ -195,6 +195,6 @@ the call was made, etc. An analysis tool can parse the data and match up
 allocations and frees, gather statistics,
 etc.
 
-[Back to Developer Guidelines](https://www.orangefs.org/trac/orangefs/wiki/OrangeFS%20Developers%20Guide#OrangeFSDevelopmentTeamDeveloperGuidelines)
+[[Back to Developer Guidelines|Developer Guidelines]]
 
 [[Back to OrangeFS Main Page|Home]]

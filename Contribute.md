@@ -4,24 +4,15 @@ design and development this is a great project to get involved with!
 ### Project Ideas
 
 For now, look at the
-[active tickets](http://www.orangefs.org/trac/orangefs/report/1) in Trac.
+[active issues](https://github.com/waltligon/orangefs/issues) in GitHub.
 We'll have more general listed here soon.
 
 ### Getting Started
 
 Source code is available for download in release format at
-http://www.orangefs.org/download/
+http://www.orangefs.org/#downloadlinks-1-section
 
-You can also access the source code via CVS:
-
-```no-highlight
-cvs -d :pserver:anonymous@cvs.parl.clemson.edu:/anoncvs login
-(use any password)
-cvs -d :pserver:anonymous@cvs.parl.clemson.edu:/anoncvs co -r Orange-Branch pvfs2
-cvs -d :pserver:anonymous@cvs.parl.clemson.edu:/anoncvs logout
-```
-
-OrangeFS is currently maintained in the `Orange-Branch` revision in CVS.
+You can also access the source code via GitHub at https://github.com/waltligon/orangefs.
 
 ### How to Contribute
 

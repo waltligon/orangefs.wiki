@@ -111,6 +111,6 @@ is that any given entity will only ultimately be linked to one module,
 so the scheme should be thought out clearly before groups are
 implemented.
 
-[Back to Developer Guidelines](https://www.orangefs.org/trac/orangefs/wiki/OrangeFS%20Developers%20Guide#OrangeFSDevelopmentTeamDeveloperGuidelines)
+[[Back to Developer Guidelines|Developer Guidelines]]
 
 [[Back to OrangeFS Main Page|Home]]

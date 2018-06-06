@@ -67,7 +67,7 @@ and global variables.
 ### Brackets and Indentation
 
 PVFS code should adhere to the guidelines presented in the
-[General Guide](https://www.orangefs.org/trac/orangefs/wiki/C%20Programming%20Standards#BracketsIndentationandSpacing).
+[[General Guide|C-Programming-and-Style-Guide#brackets-indentation-and-spacing]]
 In addition, PVFS code should be indented with 4
 spaces, no tabs. Brackets should be on a line by themselves and matching
 brackets should be indented evenly.
@@ -215,6 +215,6 @@ back through multiple abstraction layers. This tends to cause confusion
 in large
 projects.
 
-[Back to Developer Guidelines](https://www.orangefs.org/trac/orangefs/wiki/OrangeFS%20Developers%20Guide#OrangeFSDevelopmentTeamDeveloperGuidelines)
+[[Back to Developer Guidelines|Developer Guidelines]]
 
 [[Back to OrangeFS Main Page|Home]]
