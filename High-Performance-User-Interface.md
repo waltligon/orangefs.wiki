@@ -1,5 +1,3 @@
-# High Performance User Interface
-
 PVFS provides two different user interfaces:
 
 * A Linux kernel interface

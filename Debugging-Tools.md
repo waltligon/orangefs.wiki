@@ -1,5 +1,3 @@
-## Debugging tutorial
-
 [PageOutline](PageOutline)
 
 ### GDB Tutorial

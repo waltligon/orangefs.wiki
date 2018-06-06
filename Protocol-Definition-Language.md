@@ -1,5 +1,3 @@
-# Protocol Definition Language
-
 This project includes and subsumes this older one: [[Improved
 encode/decode routines]]
 

@@ -1,5 +1,3 @@
-## OrangeFS Automated Testing System
-
 **Problem:**
 
 While various OrangeFS testing systems have been designed in the past,

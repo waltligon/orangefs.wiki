@@ -1,5 +1,3 @@
-## OrangeFS Testing
-
 OrangeFS is tested with the OrangeFS test program and buildbot. The
 OrangeFS test program is a series of python scripts that (1) create a
 series of instances via Openstack or AWS (2) Build, install, and

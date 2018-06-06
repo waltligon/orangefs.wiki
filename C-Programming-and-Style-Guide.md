@@ -1,4 +1,3 @@
-# C Programming and Style Guide
 [[PageOutline]]
 ## Formatting
 

@@ -1,5 +1,3 @@
-## Contribute to OrangeFS
-
 This is an open source project! If you're interested in filesystem
 design and development this is a great project to get involved with!
 

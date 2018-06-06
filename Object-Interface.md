@@ -1,5 +1,3 @@
-# Object Interface
-
 With the introduction of the posix-like OrangeFS API, there has become
 an ability to expand upon these concepts into more features with even
 more specific and helpful functions. Typically when OrangeFS interacts

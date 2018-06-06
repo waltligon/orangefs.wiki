@@ -1,5 +1,3 @@
-Provenance
-
 * could include OS support for automated generation
 * who/what contributed
 * what based on

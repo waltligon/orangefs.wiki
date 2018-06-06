@@ -1,5 +1,3 @@
-## Compiler flags
-
 Gcc is the standard c compiler used for OrangeFS. The general use of gcc
 is beyond the scope of this document, but there are a few guidelines
 that should be followed when building software with gcc:

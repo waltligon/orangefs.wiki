@@ -1,5 +1,3 @@
-# Editing Improved encode/decode routines
-
 PVFS communicates between client and sever over a network using a
 specific protocol. Rather than work with data exactly as it passes over
 the network, the PVFS code allows requests and responses to be access

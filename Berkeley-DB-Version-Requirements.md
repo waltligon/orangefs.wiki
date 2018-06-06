@@ -1,5 +1,3 @@
-# Berkeley DB Version for OrangeFS
-
 ## Background
 
 OrangeFS support staff have identified an issue with OrangeFS when

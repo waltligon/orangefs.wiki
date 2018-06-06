@@ -1,5 +1,3 @@
-## Building the OrangeFS Kernel Module on Debian
-
 NOTE: These instructions are for OrangeFS 2.8.5. Later versions may
 build on Debian with no custom modification.
 

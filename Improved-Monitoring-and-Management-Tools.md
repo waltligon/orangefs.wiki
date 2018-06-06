@@ -1,5 +1,3 @@
-# Improved Monitoring and Management Tools
-
 ## Improved Management Tools
 
 ### Configuration

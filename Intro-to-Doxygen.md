@@ -1,5 +1,3 @@
-## Introduction to Doxygen
-
 [PageOutline](PageOutline)
 
 OrangeFS uses Doxygen to automatically generate HTML documentation.

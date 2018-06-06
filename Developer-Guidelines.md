@@ -1,5 +1,3 @@
-# OrangeFS Development Team Developer Guidelines
-
 ## May 10, 2011
 
 ## Introduction

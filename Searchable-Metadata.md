@@ -1,5 +1,3 @@
-# Searchable Metadata Project
-
 Currently, most users encode metadata about their files in a hierarchy
 of directories. This allows users to organize data in a meaningful,
 albeit limited, way. This method also causes metadata that cannot be

@@ -1,5 +1,3 @@
-# How to Make an OrangeFS Release
-
 1. **Create a release tag in SVN**
 
 * Prerequisites

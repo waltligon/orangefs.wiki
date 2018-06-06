@@ -1,5 +1,3 @@
-### Directory Hints that control file creation
-
 A new utility has been provided that allows users to easily set hints on
 directories that control creation of files in that directory. The new
 utility is

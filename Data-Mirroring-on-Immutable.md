@@ -1,5 +1,3 @@
-Data mirroring - on immutable
-
 The redundancy project provides a system administrator with the tools to
 add or remove servers and to move meta data objects from one server to
 another. The administrator may take servers offline for backup or

@@ -1,5 +1,3 @@
-# OrangeFS Overview
-
 There are a number of specific areas where Orange development has been
 focused over the last couple of years including:
 

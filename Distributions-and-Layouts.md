@@ -1,5 +1,3 @@
-# Distributions and Layouts
-
 Distributions are algorithms that determine how a logical file which is
 a sequence of bytes is mapped to multiple datafile objects on the
 servers. Distributions are specified as a set of methods that are used

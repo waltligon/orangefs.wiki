@@ -1,5 +1,3 @@
-# Client Core Readahead Cache
-
 The readahead cache buffers read data for all OrangeFS files. All reads
 less than about 1/2 the buffer size are translated into a block read.
 Note that the kernel module prevents requests larger than the I/O buffer

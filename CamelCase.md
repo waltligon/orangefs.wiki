@@ -1,5 +1,3 @@
-# !CamelCase
-
 New words created by smashing together capitalized words.
 
 CamelCase is the original wiki convention for creating hyperlinks, with

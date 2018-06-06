@@ -1,5 +1,3 @@
-Installing OrangeFS on SUSE
-
 The client kernel interface is the only portion that is different than
 other distributions.
 

@@ -1,5 +1,3 @@
-# OrangeFS Projects
-
 This is a dynamic list of projects recently conducted, currently under
 way, and/or planned for the near future. Each project page describes the
 project, technical issues involved, and progress. This is both a place

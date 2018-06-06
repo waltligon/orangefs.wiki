@@ -1,5 +1,3 @@
-# Request to Manage Open Files
-
 Problem: currently OFS is not Posix compliant in that if a file is
 unlinked while open by another process, the process with the file open
 sees the file "disappear." According to Posix the file should remain,

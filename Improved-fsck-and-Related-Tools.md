@@ -1,5 +1,3 @@
-# Improved fsck and related tools
-
 ## FSCK
 
 * currently takes too long to fsck a large FS

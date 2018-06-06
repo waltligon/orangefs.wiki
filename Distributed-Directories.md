@@ -1,5 +1,3 @@
-# Distributed Directories
-
 Traditionally in PVFS, all entries for a given directory are stored on
 the server holding the metadata for the directory itself. The
 distributed directories project will allow directory entries for a given
