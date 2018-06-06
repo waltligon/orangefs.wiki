@@ -84,4 +84,4 @@ This forces files created in the "my_dir" directory to have 2 dfiles
 using the (numbered from zero) 2nd and 4th server listed in the config
 file.
 
-[[Return to OrangeFS Programmers Guide|OrangeFS Programmers Guide]]
+[[Return to OrangeFS Programming Guide|Programming Guide]]

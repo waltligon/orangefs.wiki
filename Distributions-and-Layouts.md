@@ -153,4 +153,4 @@ parameters separated by a plus "+". Hints can be added in any order and
 unrecognized hints are ignored silently. Erroneous hint values (the hint
 is recognized but the value is wrong) cause an EINVAL to be returned.
 
-[[Return to OrangeFS Programmers Guide|OrangeFS Programmers Guide]]
+[[Return to OrangeFS Programming Guide|Programming Guide]]

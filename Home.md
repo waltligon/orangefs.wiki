@@ -38,7 +38,7 @@ under development at Clemson.
 * [[Developer Guidelines]]: information for code
 developers.
 
-* [[OrangeFS Programmers Guide]]: information for users writing
+* [[Programming Guide]]: information for users writing
 programs that use OrangeFS.
 
 * [[Wiki Pages|Links]]: organized links to wiki pages.
