@@ -16,7 +16,7 @@
 * [[Intro to Doxygen]]
 * [[How to Make an OrangeFS Release]]
 * [[List of Branches in SCM|Branches]]
-* [[OrangeFS Developers Guide]]
+* [[Developer Guidelines]]
 * [[PVFS Issues]]
 
 ## Installation

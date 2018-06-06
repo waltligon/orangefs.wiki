@@ -35,7 +35,7 @@ the development of OrangeFS.
 * [[OrangeFS Projects]]: descriptions of the project currently
 under development at Clemson.
 
-* [[OrangeFS Developers Guide]]: information for code
+* [[Developer Guidelines]]: information for code
 developers.
 
 * [[OrangeFS Programmers Guide]]: information for users writing
