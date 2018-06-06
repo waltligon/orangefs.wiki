@@ -59,7 +59,7 @@ Features and Performance
           * Modify ls to use readdirplus, default unsorted - other improvements?
       * File Views?
       * readdirplus?
-      * [[tunable ucache]]
+      * [[Tunable ucache]]
       * Restore multi-lookup in security enhanced code?
       * [[Subfiles]]
   * Permissions
