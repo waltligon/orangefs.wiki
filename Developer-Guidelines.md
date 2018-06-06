@@ -40,7 +40,7 @@ may not be applicable to other projects.
 * [[C Programming|C Programming and Style Guide]]
 * Documentation with [[Doxygen|Intro to Doxygen]]
 * Specific [[PVFS Issues]]
-* [[PVFS Code Notes]]
+* [[OrangeFS Code Notes]]
 * [[Buildbot Testing|Testing]]
 
 [[Back to OrangeFS page|Home]]
