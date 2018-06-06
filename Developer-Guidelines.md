@@ -39,7 +39,7 @@ may not be applicable to other projects.
 * [[Debugging Tools|Debugging Tools]]
 * [[C Programming|C Programming and Style Guide]]
 * Documentation with [[Doxygen|Intro to Doxygen]]
-* Specific [[PVFS Issues]]
+* Specific [[OrangeFS Issues]]
 * [[OrangeFS Code Notes]]
 * [[Buildbot Testing|Testing]]
 

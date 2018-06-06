@@ -17,7 +17,7 @@
 * [[How to Make an OrangeFS Release]]
 * [[List of Branches in SCM|Branches]]
 * [[Developer Guidelines]]
-* [[PVFS Issues]]
+* [[OrangeFS Issues]]
 
 ## Installation
 
