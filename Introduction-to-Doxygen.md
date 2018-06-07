@@ -1,4 +1,12 @@
-[PageOutline](PageOutline)
+## Contents
+
+1. [Introduction to Doxygen](#introduction-to-doxygen)
+2. [Documenting Code Entities](#documenting-code-entities)
+    1.  [Documenting Files](#documenting-files)
+    2. [Documenting Function Arguments](#documenting-function-arguments)
+3. [Documenting Modules](#documenting-modules)
+
+## Introduction to Doxygen
 
 OrangeFS uses Doxygen to automatically generate HTML documentation.
 Using Doxygen only requires that code be commented in a particular style

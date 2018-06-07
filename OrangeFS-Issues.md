@@ -1,6 +1,14 @@
 NOTE: add sections on Makefile structure and CVS branch conventions
 
-[PageOutline](PageOutline)
+## Contents
+
+1. [Copyright Information](#copyright-information)
+2. [Function Commenting](#function-commenting)
+3. [Function Naming](#function-naming)
+4. [Brackets and Indentation](#brackets-and-indentation)
+5. [Error Logging with Gossip](#error-logging-with-gossip)
+6. [Suggested Error Handling](#suggested-error-handling)
+    1. [Traditional Application Error Handling with Errno](#traditional-application-error-handling-with-errno)
 
 ### Copyright information
 

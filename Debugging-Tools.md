@@ -1,4 +1,12 @@
-[PageOutline](PageOutline)
+## Contents
+
+1. [GDB Tutorial](#gdb-tutorial)
+    1. [Starting GDB](#starting-gdb)
+    2. [Common GDB Commands](#common-gdb-commands)
+2. [Electric Fence Tutorial](#electric-fence-tutorial)
+    1. [Using Electric Fence](#using-electric-fence)
+    2. [Electric Fence Options](#electric-fence-options)
+    3. [Debugging Malloc](#debugging-malloc)
 
 ### GDB Tutorial
 

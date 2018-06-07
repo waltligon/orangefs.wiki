@@ -1,4 +1,35 @@
-[[PageOutline]]
+## Contents
+
+1. [Formatting](#formatting)
+    1. [GPL](#gpl)
+    2. [Other source code header information](#other-source-code-header-information)
+    3. [Footer information](#footer-information)
+    4. [Commenting](#commenting)
+2. [Function naming](#function-naming)
+    1. [Brackets, Indentation, and Spacing](#brackets-indentation-and-spacing)
+3. [Hints for writing maintainable code](#hints-for-writing-maintainable-code)
+    1. [General code layout](#general-code-layout)
+    2. [Length of functions](#length-of-functions)
+    3. [Preventing double inclusion](#preventing-double-inclusion)
+    4. [Static declarations](#static-declarations)
+    5. [Initializing variables](#initializing-variables)
+    6. [Allocating and deallocating complex structures](#allocating-and-deallocating-complex-structures)
+    7. [Keeping up with work in progress](#keeping-up-with-work-in-progress)
+    8. [Choosing good variable and function names](#choosing-good-variable-and-function-names)
+4. [Advanced topics](#advanced-topics)
+    1. [Checking for interrupted system calls](#checking-for-interrupted-system-calls)
+    2. [Constant arguments](#constant-arguments)
+    3. [Obscure coding practices](#obscure-coding-practices)
+    4. [Locking data structures](#locking-data-structures)
+    5. [Select vs. poll](#select-vs-poll)
+    6. [String parsing](#string-parsing)
+    7. [Abstraction](#abstraction)
+    8. [Function pointers](#function-pointers)
+    9. [Typedefs and opaque types](#typedefs-and-opaque-types)
+5. [Error logging with Gossip](#error-logging-with-gossip)
+6. [Suggested error handling](#suggested-error-handling)
+    1. [Traditional application error handling with errno](#traditional-application-error-handling-with-errno)
+
 ## Formatting
 
 This section was originally developed for incoming graduate students in ECE by some senior PhD students who were developing major codes.  It later evolved into guidelines for PVFS (now OrangeFS).  Some sections of this guide may be so simple as to not be of concern, or may be dated (it was begun in the early 90's).  The style rules are still in force, though a tour of the code will show they have not always been followed.  The overall concept is improve readability and understandability, and keep the as code consistent as possible.  Many of these rules are similar to those for the Linux kernel, while others are completely opposite.  The history of the choices is not known, but we try to keep the code as close to the guide as we can.
