@@ -36,7 +36,7 @@ may not be applicable to other projects.
 * [[Compiler Flags|Compiler Flags]]
 * [[Debugging Tools|Debugging Tools]]
 * [[C Programming|C Programming and Style Guide]]
-* Documentation with [[Doxygen|Intro to Doxygen]]
+* Documentation with [[Doxygen|Introduction to Doxygen]]
 * Specific [[OrangeFS Issues]]
 * [[OrangeFS Code Notes]]
 * [[Buildbot Testing|Testing]]

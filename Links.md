@@ -13,7 +13,7 @@
 * [[Compiler Flags]]
 * [[Debugging Tools]]
 * [[Intro to CVS]]
-* [[Intro to Doxygen]]
+* [[Introduction to Doxygen]]
 * [[How to Make an OrangeFS Release]]
 * [[List of Branches in SCM|Branches]]
 * [[Developer Guidelines]]
