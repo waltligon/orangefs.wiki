@@ -10,7 +10,7 @@ NOTE: add sections on Makefile structure and CVS branch conventions
 6. [Suggested Error Handling](#suggested-error-handling)
     1. [Traditional Application Error Handling with Errno](#traditional-application-error-handling-with-errno)
 
-### Copyright information
+## Copyright information
 
 Copyright information at the top of source code in PVFS should include
 the University of Chicago. (The University of Chicago is affiliated with
@@ -23,7 +23,7 @@ Argonne National Lab, where several key PVFS developers are located).
  */
 ```
 
-### Function commenting
+## Function commenting
 
 See the section on Doxygen comment formatting All program entities such
 as functions, structs, global variables, typedefs, etc. should have a
@@ -49,7 +49,7 @@ command `\file`
  */
 ```
 
-### Function naming
+## Function naming
 
 Interface functions and global variables in PVFS should use a standard
 naming convention for clarity. Here are a few guidelines:
@@ -72,7 +72,7 @@ and `METH_tcp_recv`.
 listed above as well. This naming convention is for both functions
 and global variables.
 
-### Brackets and Indentation
+## Brackets and Indentation
 
 PVFS code should adhere to the guidelines presented in the
 [[General Guide|C-Programming-and-Style-Guide#brackets-indentation-and-spacing]]
@@ -129,7 +129,7 @@ PVFS_object_ref *PVSF_find_an _object (PVFS_fs_id id,    /**< file system id of 
 }
 ```
 
-### Error logging with Gossip
+## Error logging with Gossip
 
 Gossip is a simple library for logging both errors and debugging
 messages. It allows you to send logging messages to either stderr,
@@ -201,9 +201,9 @@ will be a bitwise OR of values specified in pvfs2-debug.h. For more
 information on setting the kernel or client debug mask, see
 doc/pvfs2-logging.txt in the PVFS source tree.
 
-### Suggested error handling
+## Suggested error handling
 
-#### Traditional application error handling with errno
+### Traditional application error handling with errno
 
 Most unix system calls set a global variable called `errno` when an
 error condition occurs. Since this is a global variable, it is

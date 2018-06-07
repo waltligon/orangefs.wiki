@@ -1,5 +1,3 @@
-## May 10, 2011
-
 ## Introduction
 
 This document is intended to serve as an introduction and set of

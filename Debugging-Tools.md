@@ -8,7 +8,7 @@
     2. [Electric Fence Options](#electric-fence-options)
     3. [Debugging Malloc](#debugging-malloc)
 
-### GDB Tutorial
+## GDB Tutorial
 
 Gdb is a debugger for c and c++ programs. I lets you control the
 execution of a program, see what line of source code is being executed
@@ -16,7 +16,7 @@ at any given time, and inspect data structures while the program is
 running. There are several other debuggers or interfaces built on top of
 gdb, but gdb is still one of the most popular and most flexible.
 
-#### Starting gdb
+### Starting gdb
 
 In order to use gdb, the code in question must have been compiled with
 the debugging option turned on. For the gcc compiler (see section
@@ -55,7 +55,7 @@ middle of execution but will have stopped running. In order to make it
 continue where it left off you must use the `continue` command outlined
 below.
 
-#### Common gdb commands
+### Common gdb commands
 
 This is a short list of the most common commands that you may wish to
 use with gdb. You can find out more specific information by using the
@@ -115,7 +115,7 @@ surrounding the current instruction. You can also use it to list
 source code surrounding a particular line number or function
 definition.
 
-### Electric Fence tutorial
+## Electric Fence tutorial
 
 Electric Fence is a tool used for debugging buffer overruns and
 underruns that can occur when manipulating dynamically allocated memory.
@@ -131,7 +131,7 @@ Take note that Electric Fence does not help at all with problems that
 occur with staticly allocated memory. It also does not indicate memory
 leaks. Other tools should be used for debugging those types of problems.
 
-#### Using Electric Fence
+### Using Electric Fence
 
 To use Electric Fence, you just need to link in the efence library
 during the last stage of linking (or compilation, if you do not have a
@@ -146,7 +146,7 @@ indicating that Electric Fence is in use. If your program segfaults, it
 will not show you where it occurred, but you can then debug the program
 with gdb to determine this information (section \\ref{sec:gdb}).
 
-#### Electric Fence options
+### Electric Fence options
 
 There are several helpful Electric Fence options that can be controlled
 by way of environment variables. The following list summarizes the most
@@ -172,7 +172,7 @@ problems. Note that using Electric Fence (especially with the stricter
 options) will cau se the memory utilization of your application to
 increase dramatically.
 
-#### Debugging Malloc
+### Debugging Malloc
 
 All code internal to OrangeFS includes pint-internal.h which in turn
 includes pint-malloc.h. This file redefines all calls to malloc, free,

@@ -3,7 +3,7 @@
 1. [State Machines](#state-machines)
 2. [OIDs and SIDs](#oids-and-sids)
 
-### State Machines
+## State Machines
 
 When editing state machines make sure that the client state frame
 (sm_p), protocol, and server state frame (s_op) are all consistent
@@ -27,7 +27,7 @@ them.
 protocol req and resp structs are normally freed in a function in
 src/proto/PINT-le-bytefield.c lebf_decode_release().
 
-### OIDs and SIDs
+## OIDs and SIDs
 
 OIDs and SIDs should normally be stored contiguously in memory with all
 OIDs followed by all SIDS arranged with the SIDs for the first OID

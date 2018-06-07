@@ -16,7 +16,7 @@ OrangeFS project primarily uses one of these methods. See the Doxygen
 home page at http://www.stack.nl/~dimitri/doxygen/index.html for a
 complete description of its features and capabilities.
 
-### Documenting Code Entities
+## Documenting Code Entities
 
 The primary method for documenting code entities including functions,
 variables, structs, macros, etc. is to place a special comment
@@ -36,7 +36,7 @@ int32_t some_func ()
 
 Note that the two asterisks are what identify a comment to doxygen.
 
-#### Documenting Files
+### Documenting Files
 
 The only entity that does not work this way are files. There is no way
 to put a comment "before" a file, it must go inside the file, thus we
@@ -56,7 +56,7 @@ by doxygen. Comments that are really just intended for someone reading
 the code should be left with a single asterisk. We normally configure
 doxygen to include the source of each function.
 
-#### Documenting Function Arguments
+### Documenting Function Arguments
 
 Function arguments are documented using an inline comment started with
 "/\**<"
@@ -72,7 +72,7 @@ int32_t another_func (int argument_one,  /**< this is a description of an argume
 		 );
 ```
 
-### Documenting Modules
+## Documenting Modules
 
 The other doxygen feature we used is the ability to group entities into
 "modules." A module can be any collection of code entities that form a
