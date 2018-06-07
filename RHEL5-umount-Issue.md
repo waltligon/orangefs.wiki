@@ -9,7 +9,7 @@ Example:
 
 ```no-highlight
 mount -t pvfs2 tcp:*myNode:3334/pvfs2-fs /mnt/pvfs2*
-mkdir /mnt/pvfs2/foo[BR](BR)
+mkdir /mnt/pvfs2/foo
 echo "bar" \> /mnt/pvfs2/foo/bar
 umount /mnt/pvfs2
 ```

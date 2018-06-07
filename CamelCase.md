@@ -13,7 +13,7 @@ users with different preferences:
 * There's an option (`ignore_missing_pages` in `[wiki]`) to
 simply ignore links to missing pages when the link is written using
 the CamelCase style, instead of that word being replaced by a gray
-link followed by a question mark.[BR](BR) That can be useful when
+link followed by a question mark. That can be useful when
 CamelCase style is used to name code artifacts like class names and
 there's no corresponding page for them.
 * There's an option (`split_page_names` in `[wiki]`) to

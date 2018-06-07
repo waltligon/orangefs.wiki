@@ -17,17 +17,17 @@ followed by the current date and time instead of the rev number.
 in PVFS2_VERSION_PRE in *configure.ac*, after v.2.9.x is
 updated.
 
-  * create a tag in SVN: [BR](BR) ''svn copy
-https://dev.orangefs.org/svn/orangefs/branches/v.2.9.x
-https://dev.orangefs.org/svn/orangefs/tags/<tag name>'', where
+  * create a tag in SVN:
+*svn copy https://dev.orangefs.org/svn/orangefs/branches/v.2.9.x
+https://dev.orangefs.org/svn/orangefs/tags/<tag name>*, where
 <tag name> is *v.<major>.<minor>.<sub>*
 
 2. **Working with files in the release tag**
 
 * Check out a working copy of the release tag created in the first
-step: [BR](BR) ''svn co
-http://dev.orangefs.org/svn/orangefs/tags/<tag name>
-orangefs-<major>.<minor>.<sub>''
+step:
+*svn co http://dev.orangefs.org/svn/orangefs/tags/<tag name>
+orangefs-<major>.<minor>.<sub>*
 
 * Run *./prepare* from the working copy directory. Then,
 run *./prepare.sh* from the src/client/webpack directory.
@@ -39,10 +39,10 @@ not sure on the minimum acceptable version.
 3. **Create tarball of release tag**
 
 * Change into the directory above orangefs-<major>.<minor>.<sub>
-* Create tarball using this command: [BR](BR) *tar --exclude=.svn
--czvf orangefs-<major>.<minor>.<sub>.tar.gz
-orangefs-<major>.<minor>.<sub>* [BR](BR)(e.g. *tar
---exclude=.svn -czf orangefs-2.8.4.tar.gz orangefs-2.8.4*)
+* Create tarball using this command:
+*tar --exclude=.svn -czvf orangefs-<major>.<minor>.<sub>.tar.gz
+orangefs-<major>.<minor>.<sub>*
+(e.g. *tar --exclude=.svn -czf orangefs-2.8.4.tar.gz orangefs-2.8.4*)
 
 4. **Upload files to amazon**
 

@@ -110,7 +110,7 @@ case, the test machine has 4GB.
 * data and meta directories are in the same subdirectory
 * Bonnie++ version 1.03e
 
-- Output[BR](BR)
+- Output
 
 ```no-highlight
 Writing with putc()...done
@@ -145,7 +145,7 @@ case, the test machine has 4GB.
 * data and meta directories are in the same subdirectory
 * Bonnie64 version 1
 
-* Output[BR](BR)
+* Output
 
 ```no-highlight
 File './Bonnie.32140', size: 4294967296
