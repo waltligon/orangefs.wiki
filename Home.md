@@ -1,10 +1,8 @@
-# OrangeFS
-
-## This is the OrangeFS Wiki
+## What is OrangeFS?
 
 Orange File System is a branch of the Parallel Virtual File System. Like
-PVFS, Orange is a parallel file system designed for use on high end
-computing (HEC) systems that provides very high performance access to
+PVFS, Orange is a parallel file system designed for use on high-end
+computing (HEC) systems that provides very high-performance access to
 disk storage for parallel applications. OrangeFS is different from PVFS
 in that we have developed features for OrangeFS that are not presently
 available in the PVFS main distribution. While PVFS development tends to
@@ -23,8 +21,8 @@ team. PVFS design characteristics that are common with OrangeFS include:
 
 ## Links
 
-* [OrangeFS Website](http://www.orangefs.org): more information about
-the project, including downloads and full documentation.
+* [OrangeFS Website](http://www.orangefs.org): more information, 
+including downloads and full documentation.
 
 * [[OrangeFS Overview]]: more information about the philosophy
 and development of Orange.
