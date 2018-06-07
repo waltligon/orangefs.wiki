@@ -1,10 +1,10 @@
 ## Contents
 
 1. [Introduction](#introduction)
-2. [Background & Downloads](#background-&-downloads)
+2. [Background & Downloads](#background--downloads)
 3. [Summary of Tests](#summary-of-tests)
 4. [Test Details](#test-details)
-5. [Example Test Results for Bonnie++](#example-test-results-for-bonnie++)
+5. [Example Test Results for Bonnie++](#example-test-results-for-bonnie)
 6. [Example Test Results for Bonnie-64](#example-test-results-for-bonnie-64)
 7. [Comparison](#comparison)
 
