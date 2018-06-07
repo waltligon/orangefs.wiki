@@ -1,10 +1,10 @@
 PVFS files communicate with servers via FDs - when a process forks, that
 FD is shared between the child and parent. If they attempt to
 communicate with the same server in an interleaved manner they will
-likely confused the server. Generally, all FDs should be closed. They
+likely confuse the server. Generally, all FDs should be closed. They
 should be automatically reopened when the client tries to communicate.
-There is a list in BMI of open connections, but no means to easily
-iterate through the list - this would need to be added. Should be
+There is a list of open connections in BMI but no means to easily
+iterate through the list - this would need to be added. It should be
 relatively easy, once the correct structures are located.
 
 POSIX says when processes fork, the child and parent SHOULD share open
