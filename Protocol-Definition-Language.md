@@ -1,5 +1,4 @@
-This project includes and subsumes this older one: [[Improved
-Encode and Decode Routines]]
+This project includes and subsumes this older one: [[Improved Encode and Decode Routines]]
 
 This project is to find an utilize or develop a protocol definition
 language or system to simplify the definition of the PVFS protocol.
