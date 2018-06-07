@@ -1,4 +1,4 @@
-**Problem:**
+## Problem
 
 While various OrangeFS testing systems have been designed in the past,
 currently, no single system allows developers to easily test the system
@@ -8,7 +8,7 @@ of functionality, too cumbersome for developers to use, not scalable to
 different possible test cases or environments, or too difficult to
 maintain and expand functionality.
 
-**Goals:**
+## Goals
 
 The goal of the OrangeFS Automated Testing System (OFSTest) is to create
 a single testing suite that meets the following goals:
@@ -30,7 +30,7 @@ code.
 
 6. Automated, to allow for continuous integration testing.
 
-**What is OFSTest?:**
+## What is OFSTest?
 
 The OFSTest system is a series of Python scripts that does the
 following:
@@ -50,9 +50,9 @@ or a directory on the cluster.
 
 6. Log results of the functionality tests.
 
-**Requirements:**
+## Requirements
 
-What you need to run OFSTest from the command line. (as of 10/16/2013)
+What you need to run OFSTest from the command line (as of 10/16/2013)
 
 On the machine running OFSTest:
 
@@ -68,16 +68,14 @@ user.
 
 2. Passwordless sudo access for that user.
 
-'''Running OFSTest:
-
-Command Line:'''
+## Running OFSTest from the Command Line
 
 The most powerful option for running OrangeFS test is the command line.
 
 Download the current version of OrangeFS from GitHub:
 https://github.com/waltligon/orangefs
 
-The script "start_test" will start the test. The syntax is as follows:
+The script `start_test` will start the test. The syntax is as follows:
 
 ```no-highlight
 ./start_test -f <configuration file> -d <output directory>
@@ -90,7 +88,7 @@ here.
 The output directory is created if it does not exist. All output is
 stored in the output directory.
 
-**Results:**
+## Results
 
 The results of the tests are printed to the OFSTest.log file. The output
 of each individual test is printed to it's own log file. The output logs
@@ -104,7 +102,7 @@ contain:
 
 4. stderr
 
-**Web Interface**
+## Web Interface
 
 Developers who do not need the power and flexibility of the command line
 may prefer the web interface. The web interface is designed with
