@@ -17,14 +17,14 @@ Currently, the OrangeFS team has implemented the infrastructure that
 creates copies of physical data files amongst the network of servers and
 automatically reads from any of the servers if the primary source is
 unobtainable. Creation of the copies occurs when the user marks a file
-as immutable, either by calling chattr in Linux (or something similar in
-other unix systems) or by calling the OrangeFS application pvfs2-xattr.
+as immutable, either by calling `chattr` in Linux (or something similar in
+other Unix systems) or by calling the OrangeFS application `pvfs2-xattr`.
 Prior to setting the file immutable, the user must set two other
 extended attributes, the number of copies and the mirroring mode, by
-using pvfs2-setmattr. The mirroring mode allows the user to turn
+using `pvfs2-setmattr`. The mirroring mode allows the user to turn
 failover on and off at will but must be active when immutable is set to
 trigger the creation process. The user may view his failover settings
-for a particular file by calling pvfs2-getmattr.
+for a particular file by calling `pvfs2-getmattr`.
 
 This implementation is limited in scope but provides the basic steps
 upon which to build a fully functional failover system. In the future,
