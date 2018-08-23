@@ -10,14 +10,14 @@ We'll have more general listed here soon.
 ## Getting Started
 
 Source code is available for download in release format at
-http://www.orangefs.org/#downloadlinks-1-section
+[http://www.orangefs.org](http://www.orangefs.org/#downloadlinks-1-section).
 
 You can also access the source code via GitHub at https://github.com/waltligon/orangefs.
 
 ## How to Contribute
 
 Patches and questions regarding OrangeFS can be directed to the
-PVFS2-Developers list. You can subscribe to that list at
-http://beowulf-underground.org/mailman/listinfo/pvfs2-developers
+Developer's mailing list. You can subscribe to that list at
+http://lists.orangefs.org/mailman/listinfo/devel_lists.orangefs.org.
 
 [[Back to OrangeFS page|Home]]
