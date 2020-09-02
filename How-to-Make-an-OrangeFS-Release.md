@@ -7,20 +7,22 @@
 (https://github.com/waltligon/orangefs) should be updated
 with release information and version number, respectively.
     * v.2.9.x branch should be updated with the changes to *ChangeLog*
-and *configure.ac* from trunk.
+and *configure.ac* from master.
     * *configure.ac* was changed so the release information now looks
-    like this: 2.9.5-orangefs-REV-12402, where rev is the svn revision
+    like this: 2.9.5-orangefs-REV-65ab0d2, where rev is the git revision
 of v.2.9.x at the time the code was released to the public. In
-trunk, the version information says DEV instead of REV and is
+master, the version information says DEV instead of REV and is
 followed by the current date and time instead of the rev number.
-    * the SVN rev number for v.2.9.x should correspond to the value given
+    * the git rev number for v.2.9.x should correspond to the value given
 in PVFS2_VERSION_PRE in *configure.ac*, after v.2.9.x is
 updated.
 
-  * create a tag in SVN:
-*svn copy https://dev.orangefs.org/svn/orangefs/branches/v.2.9.x
-https://dev.orangefs.org/svn/orangefs/tags/<tag name>*, where
+  * create a tag in git:
+*git tag -a <tag name>*, where
 <tag name> is *v.<major>.<minor>.<sub>*
+
+ * push the tag to the server:
+*git push --tags*
 
 2. **Working with files in the release tag**
 
