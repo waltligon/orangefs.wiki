@@ -21,7 +21,7 @@ updated.
 *git tag -a <tag name>*, where
 <tag name> is *v.<major>.<minor>.<sub>*
 
- * push the tag to the server:
+  * push the tag to the server:
 *git push --tags*
 
 2. **Working with files in the release tag**
