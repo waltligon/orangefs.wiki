@@ -42,9 +42,9 @@ not sure on the minimum acceptable version.
 
 * Change into the directory above orangefs-<major>.<minor>.<sub>
 * Create tarball using this command:
-*tar --exclude=.svn -czvf orangefs-<major>.<minor>.<sub>.tar.gz
+*tar --exclude=.git -czvf orangefs-<major>.<minor>.<sub>.tar.gz
 orangefs-<major>.<minor>.<sub>*
-(e.g. *tar --exclude=.svn -czf orangefs-2.8.4.tar.gz orangefs-2.8.4*)
+(e.g. *tar --exclude=.git -czf orangefs-2.8.4.tar.gz orangefs-2.8.4*)
 
 4. **Upload files to amazon**
 
