@@ -1,4 +1,4 @@
-1. **Create a release tag in SVN**
+1. **Create a release tag in Git**
 
 * Prerequisites
     * code to be released should be the HEAD of v.2.9.x
